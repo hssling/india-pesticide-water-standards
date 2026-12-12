@@ -1,19 +1,19 @@
 pesticide,family,is10500_ug_l,is14543_ug_l,who_gv_ug_l,who_hbv_ug_l,ratio_is14543_to_is10500,ratio_is10500_to_who_gv,ratio_is10500_to_who_hbv,note,active_keys,indian_status
-Alachlor,alachlor,20.0,0.1,20.0,,0.005,1.0,,IS 10500 followed WHO's third edition (2008); WHO values are from the current edition,alachlor,banned
-Atrazine,atrazine,2.0,0.1,100.0,,0.05,0.02,,WHO value is for the parent with its metabolites; IS 10500 followed WHO's third edition (2008); WHO values are from the current edition,atrazine,registered
-Aldrin/ Dieldrin,aldrin,0.03,0.1,0.03,,3.3333333333333335,1.0,,IS 10500 followed WHO's third edition (2008); WHO values are from the current edition,aldrin;dieldrin,banned
+Alachlor,alachlor,20.0,0.1,20.0,,0.005,1.0,,IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition,alachlor,banned
+Atrazine,atrazine,2.0,0.1,100.0,,0.05,0.02,,WHO value is for the parent with its metabolites; IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition,atrazine,registered
+Aldrin/ Dieldrin,aldrin,0.03,0.1,0.03,,3.3333333333333335,1.0,,IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition,aldrin;dieldrin,banned
 Alpha HCH,hch,0.01,0.1,,,10.0,,,,hch,banned
 Beta HCH,hch,0.04,0.1,,,2.5,,,,hch,banned
 Butachlor,butachlor,125.0,0.1,,,0.0008,,,,butachlor,registered
-Chlorpyrifos,chlorpyrifos,30.0,0.1,30.0,,0.0033333333333333335,1.0,,IS 10500 followed WHO's third edition (2008); WHO values are from the current edition,chlorpyrifos,restricted_registered
+Chlorpyrifos,chlorpyrifos,30.0,0.1,30.0,,0.0033333333333333335,1.0,,IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition,chlorpyrifos,restricted_registered
 Delta HCH,hch,0.04,0.1,,,2.5,,,,hch,banned
-"2,4-D","2,4-d",30.0,0.1,30.0,,0.0033333333333333335,1.0,,IS 10500 followed WHO's third edition (2008); WHO values are from the current edition,"2,4-d",registered
-DDT,ddt,1.0,0.1,1.0,,0.1,1.0,,WHO value is for the parent with its metabolites; IS 10500 followed WHO's third edition (2008); WHO values are from the current edition,ddt,restricted_registered
-Endosulfan,endosulfan,0.4,0.1,,20.0,0.25,,0.02,IS 10500 followed WHO's third edition (2008); WHO values are from the current edition,endosulfan,banned
+"2,4-D","2,4-d",30.0,0.1,30.0,,0.0033333333333333335,1.0,,IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition,"2,4-d",registered
+DDT,ddt,1.0,0.1,1.0,,0.1,1.0,,WHO value is for the parent with its metabolites; IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition,ddt,restricted_registered
+Endosulfan,endosulfan,0.4,0.1,,20.0,0.25,,0.02,IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition,endosulfan,banned
 Ethion,ethion,3.0,0.1,,,0.03333333333333333,,,,ethion,registered
-Lindane (gamma-HCH),lindane,2.0,0.1,2.0,,0.05,1.0,,IS 10500 followed WHO's third edition (2008); WHO values are from the current edition,lindane,banned
-Isoproturon,isoproturon,9.0,0.1,9.0,,0.011111111111111112,1.0,,IS 10500 followed WHO's third edition (2008); WHO values are from the current edition,isoproturon,registered
-Malathion,malathion,190.0,0.1,,900.0,0.0005263157894736842,,0.2111111111111111,IS 10500 followed WHO's third edition (2008); WHO values are from the current edition,malathion,restricted_registered
-Methyl parathion,parathion-methyl,0.3,0.1,,9.0,0.33333333333333337,,0.03333333333333333,IS 10500 followed WHO's third edition (2008); WHO values are from the current edition,parathion-methyl,banned
+Lindane (gamma-HCH),lindane,2.0,0.1,2.0,,0.05,1.0,,IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition,lindane,banned
+Isoproturon,isoproturon,9.0,0.1,9.0,,0.011111111111111112,1.0,,IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition,isoproturon,registered
+Malathion,malathion,190.0,0.1,,900.0,0.0005263157894736842,,0.2111111111111111,IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition,malathion,restricted_registered
+Methyl parathion,parathion-methyl,0.3,0.1,,9.0,0.33333333333333337,,0.03333333333333333,IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition,parathion-methyl,banned
 Monocrotophos,monocrotophos,1.0,0.1,,,0.1,,,,monocrotophos,restricted_registered
 Phorate,phorate,2.0,0.1,,,0.05,,,,phorate,banned

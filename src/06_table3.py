@@ -20,7 +20,7 @@ def main():
     lim["indian_status"] = ["; ".join(sorted({uni.at[k, "status"] for k in ks})) for ks in t5["active_keys"]]
     lim["note"] = [n or "" for n in lim["note"]]
     lim.loc[lim["who_gv_ug_l"].notna() | lim["who_hbv_ug_l"].notna(), "note"] = [
-        (n + "; " if n else "") + "IS 10500 followed WHO's third edition (2008); WHO values are from the current edition" for n in lim.loc[
+        (n + "; " if n else "") + "IS 10500 listed WHO's third edition (2008) among its references; WHO values are from the current edition" for n in lim.loc[
             lim["who_gv_ug_l"].notna() | lim["who_hbv_ug_l"].notna(), "note"]]
     lim = lim.fillna("")
     lim.to_csv(OUT / "table3.csv", index=False)
