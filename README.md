@@ -2,7 +2,7 @@
 
 Code and derived outputs for a study by Siddalingaiah H S.
 
-**Status:** version 1.0.0 released 12 December 2026, with the code, coverage tables, consumption shares, deviations log and the author check (docs/AUTHOR_CHECK.md). The analysis plan was frozen on 12 December 2026 before any outcome was analysed (v0.1.0, doi 10.5281/zenodo.25130030). The BIS standards are not redistributed; only transcribed tables are archived.
+**Status:** version 1.0.0 released 12 December 2026 (doi 10.5281/zenodo.25133225), with the code, coverage tables, consumption shares, deviations log and the author check (docs/AUTHOR_CHECK.md). The analysis plan was frozen on 12 December 2026 before any outcome was analysed (v0.1.0, doi 10.5281/zenodo.25130030). The BIS standards are not redistributed; only transcribed tables are archived.
 
 ## Data
 
