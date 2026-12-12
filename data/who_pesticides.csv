@@ -1,0 +1,82 @@
+entry,table,state,value_ug_l,printed_value,reason,page,remarks,metabolite_or_group,biological
+Alachlor,8.14,guideline_value,20,20a,,31,,0,0
+Aldicarb and its sulfoxide and sulfone metabolites,8.14,guideline_value,10,10,,31,,1,0
+Aldrin and dieldrin,8.14,guideline_value,0.03,0.03,,31,,1,0
+Atrazine and its chloro-s-triazine metabolites,8.14,guideline_value,100,100,,31,,1,0
+Carbofuran,8.14,guideline_value,7,7,,31,,0,0
+Chlordane,8.14,guideline_value,0.2,0.2,,31,,0,0
+Chlorotoluron,8.14,guideline_value,30,30,,31,,0,0
+Chlorpyrifos,8.14,guideline_value,30,30,,31,,0,0
+Cyanazine,8.14,guideline_value,0.6,0.6,,31,,0,0
+"2,4-D",8.14,guideline_value,30,30,,31,,0,0
+"2,4-DB",8.14,guideline_value,90,90,,31,,0,0
+"1,2-Dibromo-3-chloropropane",8.14,guideline_value,1,1a,,31,,0,0
+"1,2-Dibromoethane",8.14,guideline_value,0.4,0.4a (P),,31,provisional,0,0
+"1,2-Dichloropropane",8.14,guideline_value,40,40 (P),,31,provisional,0,0
+"1,3-Dichloropropene",8.14,guideline_value,20,20a,,31,,0,0
+Dichlorprop,8.14,guideline_value,100,100,,31,,0,0
+Dimethoate,8.14,guideline_value,6,6,,31,,0,0
+Endrin,8.14,guideline_value,0.6,0.6,,31,,0,0
+Fenoprop,8.14,guideline_value,9,9,,31,,0,0
+Hydroxyatrazine,8.14,guideline_value,200,200,,31,atrazine metabolite,1,0
+Isoproturon,8.14,guideline_value,9,9,,31,,0,0
+Lindane,8.14,guideline_value,2,2,,31,,0,0
+Mecoprop,8.14,guideline_value,10,10,,31,,0,0
+Methoxychlor,8.14,guideline_value,20,20,,31,,0,0
+Metolachlor,8.14,guideline_value,10,10,,31,,0,0
+Molinate,8.14,guideline_value,6,6,,32,,0,0
+Pendimethalin,8.14,guideline_value,20,20,,32,,0,0
+Simazine,8.14,guideline_value,2,2,,32,,0,0
+"2,4,5-T",8.14,guideline_value,9,9,,32,,0,0
+Terbuthylazine,8.14,guideline_value,7,7,,32,,0,0
+Trifluralin,8.14,guideline_value,20,20,,32,,0,0
+DDT and metabolites,8.19,guideline_value,1,1,,43,previously used for public health purposes,1,0
+Amitraz,8.12,excluded,,,Degrades rapidly in the environment and is not expected to occur at measurable concentrations in drinking-water supplies,29,,0,0
+Chlorobenzilate,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Chlorothalonil,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Cypermethrin,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Deltamethrin,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Diazinon,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Dinoseb,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Ethylene thiourea,8.12,excluded,,,Unlikely to occur in drinking-water,29,,1,0
+Fenamiphos,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Formothion,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Hexachlorocyclohexanes (mixed isomers),8.12,excluded,,,Unlikely to occur in drinking-water,29,,1,0
+MCPB,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Methamidophos,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Methomyl,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Mirex,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Monocrotophos,8.12,excluded,,,Has been withdrawn from use in many countries and is unlikely to occur in drinking-water,29,,0,0
+Oxamyl,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Phorate,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Propoxur,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Pyridate,8.12,excluded,,,Not persistent and only rarely found in drinking-water,29,,0,0
+Pyriproxyfen,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Quintozene,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Toxaphene,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Triazophos,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Trichlorfon,8.12,excluded,,,Unlikely to occur in drinking-water,29,,0,0
+Bentazone,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,0,0
+Carbaryl,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,0,0
+"1,3-Dichloropropane",8.13,no_value_established,,,Available data inadequate to permit derivation of health-based guideline value,30,,0,0
+Dichlorvos,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,0,0
+Dicofol,8.13,no_value_established,,,Unlikely to occur in drinking-water or drinking-water sources,30,,0,0
+Diquat,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,0,0
+Endosulfan,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,0,0
+Fenitrothion,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,0,0
+Glyphosate and AMPA,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,1,0
+Heptachlor and heptachlor epoxide,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,1,0
+Malathion,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,0,0
+MCPA,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,0,0
+Methyl parathion,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,0,0
+Parathion,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,0,0
+2-Phenylphenol and its sodium salt,8.13,no_value_established,,,Occurs in drinking-water at concentrations well below those of health concern,30,,0,0
+Propanil,8.13,no_value_established,,,Readily transformed into metabolites that are more toxic; a guideline value for the parent compound is considered inappropriate,30,,0,0
+Bacillus thuringiensis israelensis (Bti),8.18,no_value_established,,,Not considered appropriate to set guideline values for pesticides potentially used for vector control in drinking-water,41,vector control,0,1
+Diflubenzuron,8.18,no_value_established,,,Not considered appropriate to set guideline values for pesticides potentially used for vector control in drinking-water,41,vector control,0,0
+Methoprene,8.18,no_value_established,,,Not considered appropriate to set guideline values for pesticides potentially used for vector control in drinking-water,41,vector control,0,0
+Novaluron,8.18,no_value_established,,,Not considered appropriate to set guideline values for pesticides potentially used for vector control in drinking-water,41,vector control,0,0
+Pirimiphos-methyl,8.18,no_value_established,,,Not considered appropriate to set guideline values for pesticides potentially used for vector control in drinking-water,41,vector control,0,0
+Pyriproxyfen,8.18,no_value_established,,,Not considered appropriate to set guideline values for pesticides potentially used for vector control in drinking-water,41,vector control,0,0
+Spinosad,8.18,no_value_established,,,Not considered appropriate to set guideline values for pesticides potentially used for vector control in drinking-water,41,vector control,0,0
+Temephos,8.18,no_value_established,,,Not considered appropriate to set guideline values for pesticides potentially used for vector control in drinking-water,41,vector control,0,0
