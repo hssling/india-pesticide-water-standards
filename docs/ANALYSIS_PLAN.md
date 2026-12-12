@@ -11,8 +11,8 @@ Which registered active ingredients (CIB&RC section 9(3) list, 31 March 2026; ba
 named limit in India's drinking-water standard IS 10500, in the packaged-water standard IS 14543 and in FSSAI's packaged-water rule, and what the current
 WHO guidelines say about each; what share of national chemical-pesticide consumption falls in each coverage state; which registered actives used in
 volume are covered by neither a named Indian limit nor a WHO assessment; and how the limits compare for the named pesticides. This is a census of standards. It
-uses no water data and makes no claim that any water is contaminated or that any pesticide needs a limit: WHO states that routine monitoring of pesticides
-is generally not considered necessary. Wording is "named limit", "coverage" and "gap", never "unsafe", "contaminated", "exposure" or "risk".
+uses no water data and makes no claim that any water is contaminated or that any pesticide needs a limit: WHO states that
+routine monitoring of pesticides is generally not considered necessary. Wording is "named limit", "coverage" and "gap", never "unsafe", "contaminated", "exposure" or "risk".
 
 ## Instruments and the two readings of the packaged-water limit
 
