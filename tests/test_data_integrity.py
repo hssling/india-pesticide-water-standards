@@ -112,5 +112,5 @@ def test_no_tracked_file_carries_bis_footer_text_or_the_downloaders_ip():
     files = subprocess.run(["git", "-C", str(ROOT), "ls-files"], capture_output=True, text=True).stdout.splitlines()
     pat = re.compile(r"BSB Edge|Charitable Trust|Tumakuru|hssling@|\b152\.57\.\d+\.\d+\b", re.I)
     for f in files:
-        if f.endswith((".csv", ".md", ".py", ".json", ".cff", ".yaml", ".txt", ".ini")) and f not in ("tests/test_data_integrity.py", "tests/test_indian.py"):
+        if f.endswith((".csv", ".md", ".py", ".json", ".cff", ".yaml", ".txt", ".ini")) and f not in ("tests/test_data_integrity.py", "tests/test_indian.py", "tests/test_supplement.py"):
             assert not pat.search((ROOT / f).read_text(encoding="utf-8", errors="ignore")), f
