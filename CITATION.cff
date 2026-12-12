@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, its outputs or its analysis plan, please cite it as below."
 title: "India's registered pesticides against its drinking-water standards: a census of named limits and WHO coverage"
 type: software
-version: "0.1.0"
-doi: "10.5281/zenodo.25130030"
+version: "1.0.0"
 authors:
   - family-names: "Siddalingaiah"
     given-names: "H S"

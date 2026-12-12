@@ -1,0 +1,51 @@
+{
+ "title": "India's registered pesticides against its drinking-water standards: a census of named limits and WHO coverage - code, coverage tables and deviations log",
+ "upload_type": "software",
+ "version": "1.0.0",
+ "publication_date": "2026-12-12",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "pesticides",
+  "drinking water standards",
+  "IS 10500",
+  "WHO guidelines",
+  "pesticide regulation",
+  "One Health",
+  "India"
+ ],
+ "description": "<p>Code, coverage tables, consumption shares, figures and deviations log for a census of India's registered pesticide active ingredients against IS 10500, IS 14543, FSSAI's packaged-water wording and the WHO drinking-water guidelines. Version 1.0.0 follows the analysis plan registered as v0.1.0 (doi 10.5281/zenodo.25130030); every change is logged in docs/DEVIATIONS.md, and the author check is in docs/AUTHOR_CHECK.md.</p><p>Code: MIT licence. The BIS standards are not redistributed; only transcribed tables are archived. Source addresses and SHA-256 hashes are in data/source_register.csv.</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-pesticide-water-standards/tree/v1.0.0",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.25091533",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25126447",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25130030",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  }
+ ]
+}
