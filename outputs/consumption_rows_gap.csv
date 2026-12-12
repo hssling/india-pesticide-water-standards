@@ -1,0 +1,239 @@
+name,gap_families,single_active_row,2022-23,2023-24,2024-25,2025-26,2021-22
+Abamectin,abamectin,True,14.001,8.0,5.001,12.963000000000001,
+Acephate,acephate,True,333.484,355.938,435.508,417.28999999999996,348.109
+Acephate + Buprofezin,acephate; buprofezin,False,,,5.71,5.71,
+Acephate + Imidacloprid,acephate; imidacloprid,False,,,7.4,7.4,
+Acetamiprid,acetamiprid,True,111.053,121.43079999999999,191.26999999999998,166.61599999999999,104.904
+Afidopyropen,afidopyropen,True,0.004,,0.0,0.0,
+Allethrin,allethrin,True,31.1,22.122,14.04,10.104,104.0
+Alpha Napthyl Acetic Acid,1-naphthylacetic acid,True,11.029,12.403,15.004999999999999,6.7330000000000005,7.9030000000000005
+Aluminium Phosphide,aluminium phosphide,True,131.402,127.73,128.61,124.67999999999999,156.22
+Ametryn,ametryn,True,25.0,25.0,34.0,31.0,25.0
+Anilophos,anilofos,True,138.0,132.0,117.0,122.0,29.0
+Azoxystrobin,azoxystrobin,True,40.353,39.249,47.494,44.165,38.687
+Azoxystrobin + Difenconazole,azoxystrobin; difenoconazole,False,0.008,0.007,7.2989999999999995,5.328,0.325
+Azoxystrobin + Mancozeb,azoxystrobin; mancozeb,False,,0.008,0.053,0.028,
+Azoxystrobin + Tebuconazole,azoxystrobin; tebuconazole,False,0.026,,7.074,6.938,0.703
+Barium Carbonate,barium carbonate,True,3.0,5.0,8.04,8.04,7.0
+Bensulfuron+Pretilachlor,bensulfuron-methyl; pretilachlor,False,,,0.0,0.095,25.286
+Beta Cyfluthrin,beta-cyfluthrin,True,7.265,9.344000000000001,11.731000000000002,13.565000000000001,248.0
+Beta Cyfluthrin + Imidacloprid,beta-cyfluthrin; imidacloprid,False,0.003,0.01,0.123,6.049,0.004
+Bifenthrin,bifenthrin,True,49.260999999999996,33.661,40.416,47.150999999999996,43.012
+Bispyribac Sodium,bispyribac-sodium,True,33.672,39.075,67.07,42.7,33.900999999999996
+Broflanilide,broflanilide,True,,0.009,0.0,0.002,
+Bromadiolone,bromadiolone,True,26.677999999999997,54.059619999999995,29.003,22.003999999999998,25.663999999999998
+Buprofezin,buprofezin,True,141.0,193.369,153.0,207.0,81.0
+Captan,captan,True,76.38900000000001,64.676,62.351,83.566,528.241
+Captan+Hexaconazole,captan; hexaconazole,False,0.525,,0.15,7.045,46.146
+Carbendazim,carbendazim,True,663.687,683.9172,643.453,795.681,536.893
+Carbendazim + Hexaconazole,carbendazim; hexaconazole,False,,0.001,0.0,0.0,
+Carbendazim+Mancozeb,carbendazim; mancozeb,False,62.342,50.663,38.482,51.935,29.736
+Carbosulfan,carbosulfan,True,24.701,24.902,36.74,29.714,26.287
+Carboxin,carboxin,True,2.0,2.0,3.0,3.0,2.0
+Carboxin+Thiram,carboxin; thiram,False,,,14.02,14.0,
+Carfentrazole,carfentrazone-ethyl,True,,,0.0,0.0,13.0
+Carfentrazone Ethyl,carfentrazone-ethyl,True,13.214,13.192,17.45,16.529,16.751
+Cartap Hydrochloride,cartap hydrochloride,True,370.582,389.606,466.45799999999997,516.783,369.039
+Chlodinafop Propargyl + Metribuzin,clodinafop-propargyl; metribuzin,False,0.777,1.125,0.69,1.179,0.225
+Chlodinafop-Propargyl,clodinafop-propargyl,True,160.66500000000002,172.132,183.456,217.269,69.68
+Chlodinafop-Propargyl + Sodium Acifluorfen,acifluorfen-sodium; clodinafop-propargyl,False,11.0,11.0,18.0,0.0,11.0
+Chlorantraniliprole,chlorantraniliprole,True,148.588,149.43300000000002,185.34300000000002,189.38000000000002,132.329
+Chlorfenapyr,chlorfenapyr,True,1.0,1.0,13.18,13.0,
+Chlorfluazuron,chlorfluazuron,True,0.697,0.89,1.879,1.374,
+Chlorimuron Ethyle,chlorimuron-ethyl,True,12.001,12.0,15.24,10.24,12.0
+Chlormequat chloride,chlormequat chloride,True,13.0,13.0,13.0,12.0,11.0
+Chlorpyriphos + Bifenthrin,bifenthrin,False,0.005,0.012,0.0,0.02,0.008
+Chlorpyriphos Methyl,chlorpyrifos-methyl,True,,,0.0,765.0,
+Chlorrophalonil+Difenoconazole,difenoconazole,False,,,0.0,2.57,
+Clethodim EC,clethodim,True,,,0.0,27.42,
+Clothianidin,clothianidin,True,13.0,3.001,3.001,30.448999999999998,15.0
+Copper Hydroxide,copper hydroxide,True,12.618,13.929,16.217,14.302,5.390000000000001
+Copper Oxychloride,copper oxychloride,True,268.684,267.48900000000003,303.111,315.09700000000004,319.87700000000007
+Copper Sulphate,copper sulfate,True,30.393,44.219,44.044000000000004,35.287,51.119
+Copper Sulphate + Mancozeb,copper sulfate; mancozeb,False,,,0.0,0.0,0.416
+Coumachlor,coumachlor,True,3.0,3.0,7.04,7.04,4.0
+Cuprous Oxide,cuprous oxide,True,4.0,4.0,0.0,0.0,2.0
+Cyantraniliprole,cyantraniliprole,True,1.11,2.29,2.0,11.572,1.32
+Cyantraniliprole+Thiamethoxam,cyantraniliprole; thiamethoxam,False,,,0.0,0.18,
+Cyazofamid,cyazofamid,True,1.0,1.0,2.12,2.12,
+Cyfluthrin,cyfluthrin,True,3.0,5.01,0.0,0.0,
+Cyhalofop,cyhalofop-butyl,True,,,0.0,0.0,1.0
+Cyhalofop-N-Butyl,cyhalofop-butyl,True,4.339,3.228,6.25,5.285,5.484
+Cymoxanil,cymoxanil,True,4.0,4.0,5.0,5.0,4.0
+Cypermethrin+Quinalophos,quinalphos,False,2.633,,0.0,5.782,
+Cyphenothrin,cyphenothrin,True,5.0,7.0,0.0,0.0,7.0
+D-trans Allethrin,bioallethrin,True,19.054,22.277,21.676,21.91,21.496000000000002
+Dazomate,dazomet,True,3.0,3.0,0.0,0.0,
+Diafenthiuron,diafenthiuron,True,49.003,49.010000000000005,62.89,65.926,44.0
+Diafenthiuron + Bifenthrin,bifenthrin; diafenthiuron,False,0.014,,0.0,0.0,
+Diclofop Methyl,diclofop-methyl,True,3.011,3.0,8.0,8.0,
+Diclosulam,diclosulam,True,,,2.3,2.3,
+Difenoconazole,difenoconazole,True,22.505000000000003,19.54,22.191000000000003,26.458,75.667
+Difenthiuron,diafenthiuron,True,,,0.0,8.0,
+Difenthiuron + Pyriproxifen,diafenthiuron,False,,,0.0,0.011,
+Dimethomorph,dimethomorph,True,1.143,1.015,2.979,2.9699999999999998,
+Dimpropyridaz,dimpropyridaz,True,,,0.0,2.65,
+Dinotefuran,dinotefuran,True,4.0,4.0,15.472999999999999,19.488,4.0
+Diuron,diuron,True,50.907,31.249,25.84,36.329,5.9830000000000005
+Dodine,dodine,True,,20.0,0.0,0.0,233.33
+Edifenphos,edifenphos,True,,,0.0,4.0,
+Emamection Benzoate,emamectin benzoate,True,115.185,131.12069999999997,113.62500000000001,135.611,184.039
+Emamection Benzoate + Fipronil,emamectin benzoate; fipronil,False,0.003,,0.003,0.002,
+Emazithaper,imazethapyr,True,,,0.0,0.0,
+Epoxyconazole,epoxiconazole,True,5.0,5.0,5.0,0.0,
+Ethepon,ethephon,True,51.278999999999996,51.730000000000004,51.082,54.991,18.545
+Ethiprole,ethiprole,True,1.0,1.0,2.0,2.0,1.0
+Ethofenprox,etofenprox,True,3.0,5.0,2.0,0.0,3.0
+Ethoxysulfuron,ethoxysulfuron,True,1.005,1.0,1.0,1.0,
+Fenazaquin,fenazaquin,True,4.0009999999999994,4.005,5.26,5.26,2.0
+Fenobucarb(BPMC),fenobucarb,True,174.001,230.0,181.0,229.0,46.0
+Fenopropathrin,fenpropathrin,True,8.0,8.0,7.0,7.0,5.0
+Fenoxaprop-P- Ethyl,fenoxaprop-p-ethyl,True,12.0,12.01,22.181,20.195,12.0
+Fenpyroximate,fenpyroximate,True,4.133,4.367999999999999,10.68,12.192,16.199
+Fenvalerate,fenvalerate,True,382.111,537.772,383.87700000000007,533.5240000000001,138.92399999999998
+Fipronil,fipronil,True,452.371,597.1340000000001,503.715,642.171,239.99099999999999
+Fipronil + Imidacloprid,fipronil; imidacloprid,False,,,0.0,0.027,
+Flonicamid,flonicamid,True,5.981,5.96,3.261,4.563000000000001,7.339
+Florpyrauxifen Benzyl+ Cyhalofop Vutyle,cyhalofop-butyl; florpyrauxifen-benzyl,False,,,0.0,0.223,
+Fluazifop-p-butyl + Fomesafen,fluazifop-p-butyl; fomesafen,False,,,0.0,,2.0
+Flubendiamide,flubendiamide,True,20.455,20.619999999999997,17.372999999999998,31.894000000000002,12.333
+Flubendiamide + Propamocarb Hydrochloride,flubendiamide; propamocarb hydrochloride,False,,,0.0,,0.018
+Flubendiamide + Thiaocloprid,flubendiamide; thiacloprid,False,,,0.0,0.02,
+Flubendiamide+Deltamethrin,flubendiamide,False,,,0.0,0.023,
+Fluchloralin,fluchloralin,True,9.0,4.0,1.0,,14.0
+Flufenoxuron,flufenoxuron,True,7.0,6.0,5.0,5.0,
+Fluoaxifop P-Butyl,fluazifop-p-butyl,True,1.0,1.0,2.0,,
+Fluopicolide  + Fosetyl Aluminium,fluopicolide; fosetyl-aluminium,False,,,0.0,0.021,4.0
+Fluopicolide + Propamocarb Hydrochloride,fluopicolide; propamocarb hydrochloride,False,0.129,0.007,0.059,0.7170000000000001,
+Fluopyram,fluopyram,True,,0.01,0.0,,
+Fluopyram + Tebuconazole,fluopyram; tebuconazole,False,,5.0,0.0,,
+Fluopyram+Trifloxystrobin,fluopyram; trifloxystrobin,False,,,0.0,0.049,
+Flusilazole,flusilazole,True,1.0,1.0,2.0,2.0,5.632
+Flusilazole + Carbendazim,carbendazim; flusilazole,False,,,0.0,0.0,7.0
+Fluvalinate,fluvalinate,True,3.0,3.0,0.0,0.0,
+Fluxapyroxad + Epoxiconazole,epoxiconazole; fluxapyroxad,False,,,0.0,0.0,5.0
+Fluxapyroxad + Pyraclostrobin,fluxapyroxad; pyraclostrobin,False,7.0,7.0,10.629999999999999,11.629999999999999,
+Fomesafen,fomesafen,True,2.0,2.0,4.0,3.0,
+Fosetyl-Al,fosetyl-aluminium,True,2.007,2.0,3.067,3.09,2.0
+Giberrilic acid,gibberellic acid,True,9.715,8.803,5.021,10.849,6.651
+Glufosinate-Ammonium,glufosinate-ammonium,True,1.0,1.0,2.45,1.0,
+Halosulfuron Methyl,halosulfuron-methyl,True,16.025,16.0,19.0,23.005,16.0
+Haloxyfop R Methyl,haloxyfop-p-methyl,True,1.0,1.0,2.0,1.003,1.0
+Hexaconazole,hexaconazole,True,136.204,131.64239999999998,136.88600000000002,147.622,124.141
+Hexaconazole+Zineb,hexaconazole; zineb,False,,11.34,0.0,0.0,106.95
+Imazamox,imazamox,True,1.0,1.0,2.0,1.0,1.0
+Imazethatyr,imazethapyr,True,77.043,82.277,100.66,99.919,84.055
+Imidachloprid,imidacloprid,True,331.443,353.123,384.123,377.39300000000003,311.37100000000004
+Imidacloprid + Ethiprole,ethiprole; imidacloprid,False,,,0.0,0.0,2.311
+Imiprothrin,imiprothrin,True,2.0,3.0,0.0,0.0,2.0
+Indoxacarb,indoxacarb,True,79.03399999999999,79.137,113.34899999999999,113.337,106.012
+Iprobenofos,iprobenfos,True,,,0.2,0.221,
+Iprovalicarb,iprovalicarb,True,,,0.0,0.0,
+Iprovalicarb + Propineb,iprovalicarb; propineb,False,,,0.0,0.021,
+Isoprothiolane,isoprothiolane,True,11.0,11.0,12.0,10.0,11.0
+Kasugamycin,kasugamycin,True,6.006,6.0,7.0,8.002,6.0
+Kitazine,iprobenfos,True,0.705,4.67,0.0,4.562,1.843
+Kresoxim Methyl,kresoxim-methyl,True,,,0.0,0.0,2.232
+Lamda-cyhalothrin,lambda-cyhalothrin,True,166.096,175.608,214.351,212.651,151.973
+Lamda-cyhalothrin + Chlorantraniliprole,chlorantraniliprole; lambda-cyhalothrin,False,0.045,0.064,3.527,3.521,
+Lamda-cyhalothrin + Thiamethoxam,lambda-cyhalothrin; thiamethoxam,False,,,0.015,6.0040000000000004,
+Lime Sulphur,lime sulfur,True,8.0,8.0,0.0,0.0,9.0
+Mancozeb,mancozeb,True,953.6220000000001,845.125,739.351,897.1270000000001,2200.531
+Mancozeb+Carbendazim,carbendazim; mancozeb,False,,,0.0,0.0,320.996
+Mancozeb+Metalaxyl,mancozeb; metalaxyl,False,34.202,14.04,3.639,12.283,20.282999999999998
+Mepiquate Chloride,mepiquat chloride,True,2.0,2.0,2.0,2.0,2.0
+Mesosulfuron + Chlorimuron Ethyl,chlorimuron-ethyl; mesosulfuron-methyl,False,,,0.061,0.0,
+Mesosulfuron + Idosulfuron,iodosulfuron-methyl-sodium; mesosulfuron-methyl,False,,,0.0,,12.0
+Mesosulfuron Methyl,mesosulfuron-methyl,True,,1.0,0.0,,
+Mesosulfuron Methyl + Idosulfuron Methyl Sodium,iodosulfuron-methyl-sodium; mesosulfuron-methyl,False,12.039,12.002,0.012,0.0,
+Mesotrione + Atrazine,mesotrione,False,0.001,,0.0,3.14,
+Metal Dehyde,metaldehyde,True,0.009,0.001,0.013,0.0,
+Metalaxyl,metalaxyl,True,56.0,49.0,78.31,81.43,51.0
+Metalaxyl Methyl + Chlorothalonil,metalaxyl,False,,,0.0,,0.043
+Metalaxyl+Carbendazim,carbendazim; metalaxyl,False,,,0.0,0.0,
+Metalaxyl+Mancozeb,mancozeb; metalaxyl,False,,6.6758,0.0,0.0,
+Methabenzthiazuron,methabenzthiazuron,True,3.0,3.0,3.0,3.0,
+Methyl bromide,methyl bromide,True,87.525,78.676,66.08,49.08,88.496
+Metiram,metiram,True,14.0,12.0,16.117,12.181000000000001,23.922
+Metiram + Pyraclostrobin,metiram; pyraclostrobin,False,0.019,11.0,0.126,9.639999999999999,16.372
+Metribuzin,metribuzin,True,120.588,122.824,124.364,138.05700000000002,70.434
+Metribuzin+Chlorimuronethyl,chlorimuron-ethyl; metribuzin,False,,,0.0,0.525,
+Metsulfuron + Chlorimuron,chlorimuron-ethyl; metsulfuron-methyl,False,0.005,0.118,0.0,,0.004
+Metsulfuron Methyl,metsulfuron-methyl,True,51.885,46.505,50.0,70.367,48.045
+Metsulfuron+Chlorimuron,chlorimuron-ethyl; metsulfuron-methyl,False,,,0.0,0.114,
+Metsulfuron+Iodosulfuron,iodosulfuron-methyl-sodium; metsulfuron-methyl,False,,,17.0,0.008,0.042
+Metsulfuron+Sufosulfuron,metsulfuron-methyl; sulfosulfuron,False,,,0.0,,0.93
+Myclobutanil,myclobutanil,True,10.356,14.0,5.0,5.001,48.322
+Novaluron + Emamectin Benzoate,emamectin benzoate,False,0.008,,5.81,5.81,
+Oxadiargyl,oxadiargyl,True,4.0,4.0,4.0,4.0,
+Oxydemeton methyl,oxydemeton-methyl,True,25.060000000000002,17.0,2.0,2.0,21.0
+Oxyfluorfen,oxyfluorfen,True,27.435000000000002,27.835,22.05,46.123999999999995,27.557000000000002
+Paclobutrazole,paclobutrazol,True,18.0,18.0,25.0,19.0,18.0
+Paraquat Dichloride,paraquat,True,97.693,105.062,111.374,104.953,104.971
+Pencycuron,pencycuron,True,31.0,31.0,38.0,37.0,31.0
+Pendimethalin + Imazethapyr,imazethapyr,False,0.059,,0.0,8.16,
+Penoxsulam,penoxsulam,True,,,0.0,,4.0
+Permethrin,permethrin,True,5.0,4.0,1.0,1.0,3.0
+Phenthoate,phenthoate,True,13.08,20.127000000000002,10.713000000000001,11.969999999999999,31.525
+Phosalone,phosalone,True,37.0,39.0,35.0,35.0,4.0
+Picoxystrobin,picoxystrobin,True,2.0,2.0,3.0,2.0,
+Picoxystrobin + Tricyclazole,picoxystrobin; tricyclazole,False,,,6.59,6.59,2.0
+Pinoxaden,pinoxaden,True,4.029,4.0,5.0,5.001,0.003
+Pretilachlor,pretilachlor,True,696.559,679.1320000000001,695.31,753.197,32.284
+Prochloraz,prochloraz,True,,,0.0,1.08,
+Profenofos + Cypermethrin,profenofos,False,2.236,3.125,9.946,9.589,0.513
+Profenophos,profenofos,True,427.16200000000003,428.1,482.76,493.69000000000005,455.18
+Propaquizafop,propaquizafop,True,29.006,28.081,37.638,27.642,6.0
+Propatamphos,propetamphos,True,2.0,2.0,0.0,0.0,
+Propergite,propargite,True,20.137,19.180000000000003,27.43,28.288999999999998,24.66
+Propiconazole,propiconazole,True,112.395,121.231,149.622,148.872,113.13
+Propiconazole + Difenoconazole,difenoconazole; propiconazole,False,,,0.0,0.005,6.368
+Propineb,propineb,True,188.727,158.274,170.506,199.307,611.1790000000001
+Propineb+Iprovalicarb,iprovalicarb; propineb,False,,,0.0,0.0,
+Pymetrozine,pymetrozine,True,10.001,10.0,19.23,17.304000000000002,10.0
+Pyrachlostrobin,pyraclostrobin,True,8.0,8.0,10.0,16.0,8.0
+Pyrachlostrobin + Boscalid,boscalid; pyraclostrobin,False,,,0.0,0.0,1.951
+Pyrazosulfuron Ethyl,pyrazosulfuron-ethyl,True,5.689,4.583,7.109999999999999,,6.52
+Pyrazosulfuron Ethyl + Pretilachlor,pretilachlor; pyrazosulfuron-ethyl,False,,,0.0,,626.0
+Pyriproxyfen + Fenpropathrin,fenpropathrin,False,0.001,,0.0,0.0,0.026
+Pyrithioback Sodium + Quizalafop Ethyl,pyrithiobac-sodium; quizalofop-ethyl,False,,,0.0,,5.0
+Quinalphos,quinalphos,True,488.00399999999996,491.75899999999996,522.748,543.071,347.282
+Quinalphos + Cypermethrin,quinalphos,False,,6.78,0.0,,
+Quizalofop Ethyl,quizalofop-ethyl,True,31.0,33.0,36.006,49.232,31.0
+Sodium Paranitro Phinolate,sodium p-nitrophenolate,True,6.0,6.0,7.0,7.0,
+Spinetoram,spinetoram,True,40.26,12.33,28.33,28.130000000000003,41.75
+Spiromesifen,spiromesifen,True,16.512,21.683,23.643,28.335,1.2730000000000001
+Spirotetramat,spirotetramat,True,,,0.0,0.0,16.0
+Streptomycin + Tetracycline,streptomycin; tetracycline,False,13.0,13.0,21.0,21.0,13.0
+Sulfosulfuron,sulfosulfuron,True,85.417,83.725,109.378,109.425,63.557
+Sulfosulfuron + Metsulfuron Methyl,metsulfuron-methyl; sulfosulfuron,False,0.206,0.614,0.0,0.007,
+Sulphur,sulfur,True,3963.2309999999998,3896.3540000000003,4283.991,4165.698,4338.84
+Tebuconazole,tebuconazole,True,81.77,76.735,126.78200000000001,133.15800000000002,89.697
+Tebuconazole + Captan,captan; tebuconazole,False,,4.027,0.0,0.273,18.51
+Tebuconazole + Fluopyram,fluopyram; tebuconazole,False,,,0.0,0.034,
+Tebuconazole + Sulphur,sulfur; tebuconazole,False,0.309,0.051,0.339,14.809,37.492
+Tebuconazole + Tryfloxystrobin,tebuconazole; trifloxystrobin,False,,0.756,0.279,0.314,17.913
+Tembotrione,tembotrione,True,1.006,3.554,5.98,7.478000000000001,0.564
+Tetraconazole,tetraconazole,True,,,1.689,0.0,
+Tetraniliprole,tetraniliprole,True,0.107,,0.0,0.017,
+Thiacloprid,thiacloprid,True,18.0,18.0,23.0,23.053,19.986
+Thiamethoxam,thiamethoxam,True,155.732,166.15499999999997,196.769,198.761,242.75
+Thiamethoxam + Lambda Cyhalothrin,lambda-cyhalothrin; thiamethoxam,False,,,0.13,0.0,
+Thiodicarb,thiodicarb,True,30.0,23.0,30.35,30.35,33.0
+Thiophanate-Methyl,thiophanate-methyl,True,205.001,192.813,219.597,298.8,198.316
+Thiophanate-Methyl+Pyroclostrobin,pyraclostrobin; thiophanate-methyl,False,,,0.0,8.48,
+Thiram,thiram,True,104.14999999999999,107.05,105.08000000000001,113.92999999999999,113.44999999999999
+Tolfenpyrad,tolfenpyrad,True,0.108,,0.0,0.0,
+Topramezone,topramezone,True,,0.14,0.203,8.0,
+Transfluthrin,transfluthrin,True,7.122,9.462,1.407,3.563,10.538
+Triacontanol,triacontanol,True,15.143,15.251999999999999,16.0,17.615000000000002,8.082
+Triadimefon,triadimefon,True,,,0.0,0.0,1.0
+Triafamone,triafamone,True,1.0,1.0,2.0,1.0,
+Triallate,tri-allate,True,3.0,3.0,5.0,5.0,3.0
+Triasulfuron,triasulfuron,True,14.0,,19.0,19.0,
+Tricyclazole,tricyclazole,True,86.33500000000001,84.242,91.187,143.84400000000002,77.744
+Trifloxystrobin,trifloxystrobin,True,6.0,6.0,11.0,12.0,6.0
+Validamycin,validamycin,True,16.0,13.0,18.0,16.0,12.0
+Zinc Phosphide,zinc phosphide,True,129.062,130.702,121.82100000000001,155.183,79.186
+Zineb,zineb,True,130.833,157.168,115.0,120.358,250.337
+Ziram,ziram,True,60.0,49.0,50.0,95.0,588.202
