@@ -47,5 +47,14 @@ def families(universe, synonyms):
     return {k: sorted(v) for k, v in out.items()}
 
 
-def registered_families(universe, synonyms):
-    return {parent_key(k, synonyms) for k in registered_set(universe)}
+def family_of(key, synonyms, via=None):
+    """The family an active is assessed under: its curated assess-via key if it has one, then its parent_for_mrl."""
+    key = str(key).lower()
+    if via is not None and len(via):
+        mapped = dict(zip(via["active_key"], via["via_key"]))
+        key = mapped.get(key, key)
+    return parent_key(key, synonyms)
+
+
+def registered_families(universe, synonyms, via=None):
+    return {family_of(k, synonyms, via) for k in registered_set(universe)}

@@ -1,7 +1,8 @@
 """Comparison of the limits for the pesticides named in IS 10500 Table 5 (study 32, Table 3).
 
-One row per Table 5 row. IS 14543 and FSSAI apply 0.1 ug/L to each Annex D pesticide. WHO columns use the strongest numeric WHO state for the
-named parent: a guideline value, else a health-based value (kind recorded). A WHO group row (atrazine with its metabolites) is noted.
+One row per Table 5 row. IS 14543 and FSSAI apply 0.1 ug/L to each Annex D pesticide. WHO columns use the numeric WHO states for the
+named parent, in separate columns for the guideline value and the health-based value (the ratio to WHO uses the guideline value; a health-based ratio is
+given apart). A WHO group row (atrazine with its metabolites) is noted.
 """
 from pathlib import Path
 
@@ -26,14 +27,16 @@ def limits(is10500, annexd, who_entries, synonyms):
         e = fam_entries.get(fam, [])
         gv = [x for x in e if x["state"] == "guideline_value"]
         hb = [x for x in e if x["state"] == "health_based_value_only"]
-        pick = (gv or hb or [None])[0]
         lim = float(r["limit_ug_l"])
         in_packaged = fam in ad
+        g = float(gv[0]["value_ug_l"]) if gv else float("nan")
+        h = float(hb[0]["value_ug_l"]) if hb else float("nan")
+        group = any("metabolites" in x["entry"] for x in (gv or hb))
         out.append({"pesticide": r["pesticide"], "family": fam, "is10500_ug_l": lim,
                     "is14543_ug_l": PACKAGED_UG_L if in_packaged else float("nan"),
-                    "who_value_ug_l": float(pick["value_ug_l"]) if pick else float("nan"),
-                    "who_kind": ("guideline_value" if gv else "health_based_value") if pick else "",
+                    "who_gv_ug_l": g, "who_hbv_ug_l": h,
                     "ratio_is14543_to_is10500": PACKAGED_UG_L / lim if in_packaged else float("nan"),
-                    "ratio_is10500_to_who": lim / float(pick["value_ug_l"]) if pick else float("nan"),
-                    "note": ("WHO value is for the parent with its metabolites" if pick and "metabolites" in pick["entry"] else "")})
+                    "ratio_is10500_to_who_gv": lim / g if gv else float("nan"),
+                    "ratio_is10500_to_who_hbv": lim / h if hb else float("nan"),
+                    "note": "WHO value is for the parent with its metabolites" if group else ""})
     return pd.DataFrame(out)

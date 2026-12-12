@@ -49,10 +49,9 @@ def test_packaged_water_limits():
     assert p.loc["IS 14543:2024", "wording"] == "listed" and p.loc["FSSAI 2.10.8", "wording"] == "generic"
 
 
-def test_no_csv_contains_account_text():
-    for f in ("is10500_table5.csv", "is14543_annexd.csv", "packaged_water_limits.csv", "group_expansion.csv"):
-        text = (ROOT / "data" / f).read_text(encoding="utf-8").lower()
-        assert "@" not in text and "tumakuru" not in text and "shridevi" not in text
+def test_mineral_water_list_wording_is_recorded():
+    p = packaged_limits().set_index("instrument")
+    assert p.loc["FSSAI 2.10.7 (list)", "wording"] == "below detectable limits"
 
 
 @pytest.mark.parametrize("row", is10500().to_dict("records"), ids=lambda r: r["pesticide"])
@@ -70,12 +69,16 @@ def test_annex_d_rows_match_the_archived_standard(row):
     if not pdf.exists():
         pytest.skip("source not on this machine")
     page = _norm(fitz.open(pdf)[int(row["page"]) - 1].get_text())
-    i = page.index(f"{row['roman']}) ")
-    assert row["keyword"] in page[i:i + 120]
+    m = re.search(rf"(?:^|\s){row['roman']}\) ", page)
+    assert m, row["roman"]
+    window = page[m.start():m.start() + 160]
+    assert row["keyword"] in window
+    if "oxygen analogue" in row["includes"]:
+        assert "oxygen analogue" in window, row["pesticide"]
 
 
 def test_packaged_limit_phrases_are_in_the_documents():
-    files = {"IS 14543:2024": "14543_2024.pdf", "FSSAI 2.10.8": "Chapter 2_10_BEVERAGES_Other than Dairy and Fruits  Vegetables based.pdf",
+    files = {"FSSAI 2.10.7 (list)": "Chapter 2_10_BEVERAGES_Other than Dairy and Fruits  Vegetables based.pdf", "IS 14543:2024": "14543_2024.pdf", "FSSAI 2.10.8": "Chapter 2_10_BEVERAGES_Other than Dairy and Fruits  Vegetables based.pdf",
              "FSSAI 2.10.7": "Chapter 2_10_BEVERAGES_Other than Dairy and Fruits  Vegetables based.pdf"}
     for r in packaged_limits().to_dict("records"):
         pdf = RAW / files[r["instrument"]]

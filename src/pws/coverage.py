@@ -8,7 +8,7 @@ assessed through a curated alias (data/assess_via.csv) and never by widening.
 """
 import pandas as pd
 
-from pws.universe import parent_key
+from pws.universe import family_of, parent_key
 from pws.who import strongest
 
 STATES = {"is10500": {"named_limit", "not_covered", "not_classified"},
@@ -27,17 +27,17 @@ def coverage(universe, synonyms, is10500, annexd, who_entries, entry_map, assess
     limit = {}
     for r in is10500.to_dict("records"):
         for k in r["active_keys"]:
-            limit.setdefault(parent_key(k, synonyms), float(r["limit_ug_l"]))
+            fk = parent_key(k, synonyms)
+            limit[fk] = min(limit.get(fk, float(r["limit_ug_l"])), float(r["limit_ug_l"]))  # lowest named limit in the family
     emap = {r["entry"]: [k for k in str(r["active_keys"]).split(";") if k] for r in entry_map.to_dict("records")}
     who = {}
     for r in who_entries.to_dict("records"):
         for k in emap.get(r["entry"], []):
             who.setdefault(parent_key(k, synonyms), []).append(r)
-    via = dict(zip(assess_via["active_key"], assess_via["via_key"]))
     rows = []
     for u in universe.to_dict("records"):
         key = u["active_key"]
-        fam = parent_key(via.get(key, key), synonyms)
+        fam = family_of(key, synonyms, assess_via)
         bio = u["kind"] == "biological"
         entries_ = who.get(fam, [])
         value = None

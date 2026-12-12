@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from pws.universe import parent_key, resolve
+from pws.universe import family_of, parent_key, resolve
 
 DATA = Path(__file__).resolve().parents[2] / "data"
 HEADLINE_YEARS = ["2021-22", "2022-23", "2023-24", "2024-25"]
@@ -23,19 +23,20 @@ def _parts(name):
     return [p.strip() for p in str(name).split("+") if p.strip()]
 
 
-def _family(part, synonyms, overrides, aliases=None):
+def _family(part, synonyms, overrides, aliases=None, via=None):
     n = " ".join(part.casefold().split())
     hit = overrides[overrides["name_raw"].astype(str).map(lambda x: " ".join(x.casefold().split())) == n]
     if len(hit):
-        return parent_key(str(hit.iloc[0]["active_key"]).lower(), synonyms)
-    return resolve(part, synonyms, pd.DataFrame(columns=["name", "active_key", "reason"]) if aliases is None else aliases)
+        return family_of(str(hit.iloc[0]["active_key"]).lower(), synonyms, via)
+    found = resolve(part, synonyms, pd.DataFrame(columns=["name", "active_key", "reason"]) if aliases is None else aliases)
+    return None if found is None else family_of(found, synonyms, via)
 
 
-def share_by_state(table, states, registered_families, synonyms, overrides=None, aliases=None):
+def share_by_state(table, states, registered_families, synonyms, overrides=None, aliases=None, via=None):
     """One row per state and year; `states` maps a label to a set of family keys."""
     overrides = load_overrides() if overrides is None else overrides
     chem = table[(table["section"] == "chemical") & table["reported"]]
-    fam = {n: [_family(p, synonyms, overrides, aliases) for p in _parts(n)] for n in chem["name"].unique()}
+    fam = {n: [_family(p, synonyms, overrides, aliases, via) for p in _parts(n)] for n in chem["name"].unique()}
     out = []
     for year, rows in chem.groupby("year"):
         total = float(rows["value"].sum())

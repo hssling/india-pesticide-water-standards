@@ -10,19 +10,21 @@ def test_plan_names_every_output_state_and_rule():
                  "excluded", "not_classified", "strongest state", "parent and metabolite rule", "parent_for_mrl", "IS 10500 is the headline",
                  "lower bound", "upper bound", "unregistered", "unidentified", "2021-22 to 2024-25", "provisional", "product tonnage",
                  "not in the census", "never \"unsafe\"", "routine monitoring of pesticides is generally not considered necessary",
-                 "Annex D", "oxygen analogues", "18 rows", "17 actives"):
+                 "Annex D", "oxygen analogues", "18 rows", "17 actives", "341 coverage families", "mixture row is in no lower bound",
+                 "Tables 8.10 and 8.11", "upper-bound product tonnage", "not active-ingredient tonnage"):
         assert rule in PLAN, rule
 
 
 def test_plan_pins_source_versions_and_the_bis_handling():
-    for v in ("IS 10500:2012", "reaffirmed 2023", "Amendments 1 to 4", "IS 14543:2024", "Version 2", "4 November 2024", "17 December 2025",
+    for v in ("printed page 4", "below detectable limits", "IS 10500:2012", "reaffirmed 2023", "Amendments 1 to 4", "IS 14543:2024", "Version 2", "4 November 2024", "17 December 2025",
               "fourth edition", "third addenda", "v1.0.2", "v1.0.0", "never committed", "account details"):
         assert v in PLAN, v
 
 
 def test_plan_discloses_what_had_been_seen():
     seen = PLAN.split("## What had been seen before registration")[1].split("\n## ")[0]
-    for value in ("18", "Tables 8.12", "8.19", "study 30", "feasibility", "18 to 19%", "rule tests", "atrazine", "IS 14543"):
+    for value in ("18", "Tables 8.12", "8.19", "study 30", "feasibility", "18 to 19%", "rule tests", "atrazine", "IS 14543", "80 WHO entries", "8 of the 18 rows",
+                  "no consumption shares by state"):
         assert value in seen, value
 
 

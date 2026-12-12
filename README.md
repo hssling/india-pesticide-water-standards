@@ -1,6 +1,6 @@
-# Registered pesticides without drinking-water limits or monitoring in India
+# India's registered pesticides against its drinking-water standards: a census of named limits and WHO coverage
 
-Code and derived outputs for a study by Siddalingaiah H S and Preethi Ashok Masali.
+Code and derived outputs for a study by Siddalingaiah H S.
 
 **Status:** in preparation. The analysis plan is released here before any outcome is analysed; that
 release carries a Zenodo DOI and serves as the pre-registration. Code and outputs follow in later releases.

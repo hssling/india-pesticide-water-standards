@@ -29,20 +29,23 @@ def test_packaged_water_is_looser_for_four_rows_and_tighter_for_chlorpyrifos():
 
 def test_atrazine_who_value_is_for_the_group_and_differs_from_is_10500():
     r = _lim().loc["Atrazine"]
-    assert r["is10500_ug_l"] == 2 and r["who_value_ug_l"] == 100 and r["who_kind"] == "guideline_value"
-    assert round(r["ratio_is10500_to_who"], 2) == 0.02 and "metabolites" in r["note"]
+    assert r["is10500_ug_l"] == 2 and r["who_gv_ug_l"] == 100 and pd.isna(r["who_hbv_ug_l"])
+    assert round(r["ratio_is10500_to_who_gv"], 2) == 0.02 and "metabolites" in r["note"]
 
 
 def test_health_based_values_are_marked_as_such():
     t = _lim()
-    assert t.loc["Methyl parathion", "who_kind"] == "health_based_value" and t.loc["Methyl parathion", "who_value_ug_l"] == 9
-    assert t.loc["Endosulfan", "who_value_ug_l"] == 20 and t.loc["Malathion", "who_value_ug_l"] == 900
-    assert pd.isna(t.loc["Monocrotophos", "who_value_ug_l"]) and pd.isna(t.loc["Butachlor", "who_value_ug_l"])
+    assert t.loc["Methyl parathion", "who_hbv_ug_l"] == 9 and pd.isna(t.loc["Methyl parathion", "who_gv_ug_l"])
+    assert t.loc["Endosulfan", "who_hbv_ug_l"] == 20 and t.loc["Malathion", "who_hbv_ug_l"] == 900
+    assert pd.isna(t.loc["Methyl parathion", "ratio_is10500_to_who_gv"])          # health-based values never enter the guideline-value ratio
+    assert round(t.loc["Methyl parathion", "ratio_is10500_to_who_hbv"], 4) == round(0.3 / 9, 4)
+    for p in ("Monocrotophos", "Butachlor"):
+        assert pd.isna(t.loc[p, "who_gv_ug_l"]) and pd.isna(t.loc[p, "who_hbv_ug_l"])
 
 
 def test_eight_rows_have_a_who_guideline_value():
     t = _lim()
-    assert (t["who_kind"] == "guideline_value").sum() == 8
+    assert t["who_gv_ug_l"].notna().sum() == 8
 
 
 def test_food_uses_distinguishes_not_in_census_from_zero_pairs():

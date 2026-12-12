@@ -11,8 +11,8 @@ Cyanazine,,not in the register or the synonym table
 "2,4-D","2,4-d",name resolves through the synonym table
 "2,4-DB",,not in the register or the synonym table
 "1,2-Dibromo-3-chloropropane",dibromochloropropane,same substance (DBCP)
-"1,2-Dibromoethane",,not in the register or the synonym table
-"1,2-Dichloropropane",,not in the register or the synonym table
+"1,2-Dibromoethane",ethylene dibromide,same substance (EDB; ethylene dibromide)
+"1,2-Dichloropropane",,not a register active; the synonym table holds it only as a component of another entry
 "1,3-Dichloropropene","1,3-dichloropropene",name resolves through the synonym table
 Dichlorprop,,not in the register or the synonym table
 Dimethoate,dimethoate,name resolves through the synonym table
@@ -43,7 +43,7 @@ Fenamiphos,,not in the register or the synonym table
 Formothion,formothion,name resolves through the synonym table
 Hexachlorocyclohexanes (mixed isomers),hch,technical mixture; group row for the HCH family (lindane has its own row)
 MCPB,,not in the register or the synonym table
-Methamidophos,,not in the register or the synonym table
+Methamidophos,,not a register active; the synonym table holds it only as a metabolite of acephate
 Methomyl,methomyl,name resolves through the synonym table
 Mirex,,not in the register or the synonym table
 Monocrotophos,monocrotophos,name resolves through the synonym table

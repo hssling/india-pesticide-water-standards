@@ -68,3 +68,10 @@ def test_2025_26_is_provisional_and_outside_the_headline(tmp_path):
     s = share_by_state(read_table(_book(tmp_path)), {"named": {"alpha"}}, REG, SYN, OVR)
     assert s.set_index("year").loc["2025-26", "provisional"]
     assert list(headline(s)["year"]) == ["2021-22", "2022-23", "2023-24", "2024-25"]
+
+
+def test_a_mixture_row_is_in_no_state_lower_bound_even_when_one_part_is_in_the_state(tmp_path):
+    s = _s(tmp_path, {"named": {"alpha"}, "beta_only": {"beta"}})
+    # "Alpha + Beta" (5 t) is in both upper bounds and in neither lower bound
+    assert s.loc[("beta_only", "2021-22"), "upper_t"] == 5 + 100 and s.loc[("beta_only", "2021-22"), "lower_t"] == 100
+    assert s.loc[("named", "2021-22"), "upper_t"] - s.loc[("named", "2021-22"), "lower_t"] == 5
