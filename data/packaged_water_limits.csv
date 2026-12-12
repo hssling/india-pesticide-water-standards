@@ -1,0 +1,4 @@
+instrument,scope,individual_ug_l,total_ug_l,wording,locator,phrase
+IS 14543:2024,pesticides given in Annex D,0.1,0.5,listed,"clause 5.4, PDF p. 4",Pesticide residues considered individually Not more than 0.000 1 mg/l
+FSSAI 2.10.8,packaged drinking water,0.1,0.5,generic,"Table 6, PDF p. 24",Pesticide residues considered individually Not more than 0.0001 mg/l
+FSSAI 2.10.7,natural mineral water,0.1,0.5,generic,PDF p. 20,Pesticide residues considered individually Not more than 0.0001 mg/l

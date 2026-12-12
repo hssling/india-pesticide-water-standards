@@ -1,0 +1,20 @@
+row_name,active_key,reason
+Alachlor,alachlor,names the active
+Atrazine,atrazine,names the active
+Aldrin/ Dieldrin,aldrin,one limit for the sum of aldrin and dieldrin
+Aldrin/ Dieldrin,dieldrin,one limit for the sum of aldrin and dieldrin
+Alpha HCH,hch,HCH isomer; the register holds the technical mixture as hch
+Beta HCH,hch,HCH isomer; the register holds the technical mixture as hch
+Butachlor,butachlor,names the active
+Chlorpyrifos,chlorpyrifos,names the active
+Delta HCH,hch,HCH isomer; the register holds the technical mixture as hch
+"2,4-D","2,4-d",names the active
+DDT,ddt,"IS 10500 counts DDT, DDE and DDD together; DDT is the active"
+Endosulfan,endosulfan,names the active
+Ethion,ethion,names the active
+Lindane (gamma-HCH),lindane,names the active
+Isoproturon,isoproturon,names the active
+Malathion,malathion,names the active
+Methyl parathion,parathion-methyl,names the active
+Monocrotophos,monocrotophos,names the active
+Phorate,phorate,names the active
