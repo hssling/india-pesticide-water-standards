@@ -1,0 +1,81 @@
+entry,active_keys,reason
+Alachlor,alachlor,name resolves through the synonym table
+Aldicarb and its sulfoxide and sulfone metabolites,aldicarb,group row: assesses the named parent aldicarb
+Aldrin and dieldrin,aldrin;dieldrin,one value for the sum of two named actives
+Atrazine and its chloro-s-triazine metabolites,atrazine,group row: assesses the named parent atrazine
+Carbofuran,carbofuran,name resolves through the synonym table
+Chlordane,chlordane,name resolves through the synonym table
+Chlorotoluron,,not in the register or the synonym table
+Chlorpyrifos,chlorpyrifos,name resolves through the synonym table
+Cyanazine,,not in the register or the synonym table
+"2,4-D","2,4-d",name resolves through the synonym table
+"2,4-DB",,not in the register or the synonym table
+"1,2-Dibromo-3-chloropropane",dibromochloropropane,same substance (DBCP)
+"1,2-Dibromoethane",,not in the register or the synonym table
+"1,2-Dichloropropane",,not in the register or the synonym table
+"1,3-Dichloropropene","1,3-dichloropropene",name resolves through the synonym table
+Dichlorprop,,not in the register or the synonym table
+Dimethoate,dimethoate,name resolves through the synonym table
+Endrin,endrin,name resolves through the synonym table
+Fenoprop,,not in the register or the synonym table
+Hydroxyatrazine,,metabolite row: assesses no other active (not atrazine)
+Isoproturon,isoproturon,name resolves through the synonym table
+Lindane,lindane,name resolves through the synonym table
+Mecoprop,,not in the register or the synonym table
+Methoxychlor,,not in the register or the synonym table
+Metolachlor,metolachlor,name resolves through the synonym table
+Molinate,,not in the register or the synonym table
+Pendimethalin,pendimethalin,name resolves through the synonym table
+Simazine,simazine,name resolves through the synonym table
+"2,4,5-T","2,4,5-t",name resolves through the synonym table
+Terbuthylazine,,not in the register or the synonym table
+Trifluralin,trifluralin,name resolves through the synonym table
+DDT and metabolites,ddt,group row: assesses the parent DDT
+Amitraz,,not in the register or the synonym table
+Chlorobenzilate,chlorbenzilate,spelling variant in the register
+Chlorothalonil,chlorothalonil,name resolves through the synonym table
+Cypermethrin,cypermethrin,name resolves through the synonym table
+Deltamethrin,deltamethrin,name resolves through the synonym table
+Diazinon,diazinon,name resolves through the synonym table
+Dinoseb,,not in the register or the synonym table
+Ethylene thiourea,,metabolite row: assesses no other active (not mancozeb)
+Fenamiphos,,not in the register or the synonym table
+Formothion,formothion,name resolves through the synonym table
+Hexachlorocyclohexanes (mixed isomers),hch,technical mixture; group row for the HCH family (lindane has its own row)
+MCPB,,not in the register or the synonym table
+Methamidophos,,not in the register or the synonym table
+Methomyl,methomyl,name resolves through the synonym table
+Mirex,,not in the register or the synonym table
+Monocrotophos,monocrotophos,name resolves through the synonym table
+Oxamyl,,not in the register or the synonym table
+Phorate,phorate,name resolves through the synonym table
+Propoxur,propoxur,name resolves through the synonym table
+Pyridate,,not in the register or the synonym table
+Pyriproxyfen,pyriproxyfen,name resolves through the synonym table
+Quintozene,quintozene,name resolves through the synonym table
+Toxaphene,camphechlor,toxaphene is camphechlor
+Triazophos,triazophos,name resolves through the synonym table
+Trichlorfon,trichlorfon,name resolves through the synonym table
+Bentazone,bentazone,name resolves through the synonym table
+Carbaryl,carbaryl,name resolves through the synonym table
+"1,3-Dichloropropane",,not in the register or the synonym table
+Dichlorvos,dichlorvos,name resolves through the synonym table
+Dicofol,dicofol,name resolves through the synonym table
+Diquat,,not in the register or the synonym table
+Endosulfan,endosulfan,name resolves through the synonym table
+Fenitrothion,fenitrothion,name resolves through the synonym table
+Glyphosate and AMPA,glyphosate,group row: assesses the named parent glyphosate; AMPA is a metabolite
+Heptachlor and heptachlor epoxide,heptachlor,group row: assesses the parent heptachlor
+Malathion,malathion,name resolves through the synonym table
+MCPA,mcpa,name resolves through the synonym table
+Methyl parathion,parathion-methyl,name resolves through the synonym table
+Parathion,parathion,name resolves through the synonym table
+2-Phenylphenol and its sodium salt,,not in the register or the synonym table
+Propanil,propanil,name resolves through the synonym table
+Bacillus thuringiensis israelensis (Bti),bacillus thuringiensis var. israelensis,same organism; biological product
+Diflubenzuron,diflubenzuron,name resolves through the synonym table
+Methoprene,,not in the register or the synonym table
+Novaluron,novaluron,name resolves through the synonym table
+Pirimiphos-methyl,pirimiphos-methyl,name resolves through the synonym table
+Spinosad,spinosad,name resolves through the synonym table
+Temephos,temephos,name resolves through the synonym table

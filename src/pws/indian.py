@@ -20,7 +20,10 @@ def is10500():
 
 def annex_d():
     """The 16 entries of IS 14543:2024 Annex D (names of the pesticides to which clause 5.4 applies)."""
-    return pd.read_csv(DATA / "is14543_annexd.csv", keep_default_na=False, dtype=str)
+    t = pd.read_csv(DATA / "is14543_annexd.csv", keep_default_na=False, dtype=str)
+    ex = pd.read_csv(DATA / "annexd_expansion.csv", dtype=str)
+    t["active_keys"] = [ex.loc[ex["row_name"] == p, "active_keys"].iloc[0].split(";") for p in t["pesticide"]]
+    return t
 
 
 def packaged_limits():
