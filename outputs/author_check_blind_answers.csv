@@ -1,0 +1,60 @@
+active_key,question,state,value,locator,note
+parathion-methyl,who,health_based_value_only,9,WHO full pdf p485; Table 8.13 chemical_aspects p30,methyl parathion HBV 9 ug/l; no formal GV
+endrin,who,guideline_value,0.6,WHO GDWQ 4th ed+add chemical_aspects p31 (Table 8.14),endrin 0.6 ug/l
+propoxur,who,excluded,,WHO GDWQ 4th ed+add chemical_aspects p29 (Table 8.12),Table 8.12
+cyclanilide,is10500,not_covered,,absent (Table 5 PDF p6),not named in IS 10500 Table 5
+ethylene dibromide,is10500,not_covered,,absent (Table 5 PDF p6),"1,2-dibromoethane (EDB); not in IS 10500 Table 5"
+propanil,who,no_value_established,,WHO GDWQ 4th ed+add chemical_aspects p30 (Table 8.13); full pdf p513,Table 8.13; fact sheet says HBV can be derived but was not derived (toxic metabolites) so no numeric value
+heptachlor,who,health_based_value_only,0.03,WHO full pdf p467; Table 8.13 chemical_aspects p30,heptachlor and heptachlor epoxide HBV 0.03 ug/l; 8.13 group row names heptachlor
+afidopyropen,is10500,not_covered,,absent (Table 5 PDF p6),not named in IS 10500 Table 5
+atrazine,who,guideline_value,100,WHO GDWQ 4th ed+add chemical_aspects p31 (Table 8.14),row 'atrazine and its chloro-s-triazine metabolites' 100 ug/l assesses parent atrazine (hydroxyatrazine row 200 not used)
+bentazone,who,health_based_value_only,500,WHO full pdf p405; Table 8.13 chemical_aspects p30,HBV 0.5 mg/l = 500 ug/l
+endosulfan,who,health_based_value_only,20,WHO full pdf p455; Table 8.13 chemical_aspects p30,HBV 20 ug/l
+alpha-cypermethrin,who,excluded,,WHO GDWQ 4th ed+add chemical_aspects p29 (Table 8.12),alpha-cypermethrin is a stereoisomer mixture of cypermethrin (Table 8.12 'Cypermethrin'); judgement: UNSURE whether isomer counts
+bifenazate,is10500,not_covered,,absent (Table 5 PDF p6),not named in IS 10500 Table 5
+cyproconazole,is10500,not_covered,,absent (Table 5 PDF p6),not named in IS 10500 Table 5
+"1,3-dichloropropene",who,guideline_value,20,WHO GDWQ 4th ed+add chemical_aspects p31 (Table 8.14),"1,3-dichloropropene 20 ug/l (carcinogen 1e-5 risk); distinct from 1,3-dichloropropane in 8.13"
+boscalid,is10500,not_covered,,absent (Table 5 PDF p6),not named in IS 10500 Table 5
+dichlorvos,who,health_based_value_only,20,WHO full pdf p446-447; Table 8.13 chemical_aspects p30,HBV 0.02 mg/l = 20 ug/l
+phorate,is10500,named_limit,2,IS 10500 PDF p6 Table 5,phorate 2 ug/l
+s-bioallethrin,is10500,not_covered,,absent (Table 5 PDF p6),not named in IS 10500 Table 5
+carbaryl,who,health_based_value_only,50,WHO full pdf p412; Table 8.13 chemical_aspects p30,HBV 50 ug/l
+spinosad,who,no_value_established,,WHO GDWQ 4th ed+add chemical_aspects p41 (Table 8.18),"vector-control larvicide, no GV"
+dieldrin,who,guideline_value,0.03,WHO GDWQ 4th ed+add chemical_aspects p31 (Table 8.14),'aldrin and dieldrin' combined 0.03 ug/l; dieldrin named
+triticonazole,who,not_covered,,absent,not named in WHO Tables 8.12/8.13/8.14/8.18/8.19
+triazophos,who,excluded,,WHO GDWQ 4th ed+add chemical_aspects p29 (Table 8.12),Table 8.12
+"2,4-d",who,guideline_value,30,WHO GDWQ 4th ed+add chemical_aspects p31 (Table 8.14),"2,4-D free acid 30 ug/l"
+camphechlor,who,excluded,,WHO GDWQ 4th ed+add chemical_aspects p29 (Table 8.12),camphechlor = toxaphene (Table 8.12 'Toxaphene')
+diflubenzuron,who,no_value_established,,WHO GDWQ 4th ed+add chemical_aspects p41 (Table 8.18),"vector-control, no GV"
+malathion,who,health_based_value_only,900,WHO full pdf p476; Table 8.13 chemical_aspects p30,HBV 0.9 mg/l = 900 ug/l
+cypermethrin,who,excluded,,WHO GDWQ 4th ed+add chemical_aspects p29 (Table 8.12),Table 8.12
+florasulam,is10500,not_covered,,absent (Table 5 PDF p6),not named in IS 10500 Table 5
+parathion,who,health_based_value_only,10,WHO full pdf p505; Table 8.13 chemical_aspects p30,parathion HBV 10 ug/l; (ethyl) parathion
+hch,is10500,named_limit,0.01,IS 10500 PDF p6 Table 5,"HCH isomers named: alpha 0.01, beta 0.04, delta 0.04, gamma/lindane 2; lowest 0.01"
+pirimiphos-methyl,who,no_value_established,,WHO GDWQ 4th ed+add chemical_aspects p41 (Table 8.18),"vector-control, no GV"
+ethylene dibromide,who,guideline_value,0.4,WHO GDWQ 4th ed+add chemical_aspects p31 (Table 8.14),"1,2-dibromoethane = ethylene dibromide; 0.4 ug/l provisional (P)"
+"2,4-d-sodium",is10500,named_limit,30,IS 10500 PDF p6 Table 5,"sodium salt of 2,4-D; parent 2,4-D named 30 ug/l"
+propargite,who,not_covered,,absent,not named in WHO Tables 8.12/8.13/8.14/8.18/8.19
+ddt,is10500,named_limit,1,IS 10500 PDF p6 Table 5,"DDT (o,p and p,p isomers, DDE, DDD) 1 ug/l"
+lambda-cyhalothrin,is10500,not_covered,,absent (Table 5 PDF p6),not named in IS 10500 Table 5
+butachlor,is10500,named_limit,125,IS 10500 PDF p6 Table 5,butachlor 125 ug/l
+isoproturon,is10500,named_limit,9,IS 10500 PDF p6 Table 5,isoproturon 9 ug/l
+florpyrauxifen-benzyl,who,not_covered,,absent,not named in WHO Tables 8.12/8.13/8.14/8.18/8.19
+temephos,who,no_value_established,,WHO GDWQ 4th ed+add chemical_aspects p41 (Table 8.18),"vector-control, no GV (TDI only)"
+tetracycline,who,not_covered,,absent,not named in WHO Tables 8.12/8.13/8.14/8.18/8.19
+oxycarboxin,who,not_covered,,absent,not named in WHO Tables 8.12/8.13/8.14/8.18/8.19
+dimethoate,who,guideline_value,6,WHO GDWQ 4th ed+add chemical_aspects p31 (Table 8.14),dimethoate 6 ug/l
+pyriproxyfen,who,no_value_established,,WHO GDWQ 4th ed+add chemical_aspects p41 (Table 8.18); also 29 (Table 8.12),in both Table 8.18 (no value) and 8.12 (excluded); no_value_established taken as stronger per ordering
+quizalofop-p-tefuryl,who,not_covered,,absent,not named in WHO Tables 8.12/8.13/8.14/8.18/8.19
+endrin,is10500,not_covered,,absent (Table 5 PDF p6),not named in IS 10500 Table 5
+quinclorac,who,not_covered,,absent,not named in WHO Tables 8.12/8.13/8.14/8.18/8.19
+myclobutanil,is10500,not_covered,,absent (Table 5 PDF p6),not named in IS 10500 Table 5
+dibromochloropropane,who,guideline_value,1,WHO GDWQ 4th ed+add chemical_aspects p31 (Table 8.14),"1,2-dibromo-3-chloropropane (DBCP) 1 ug/l"
+novaluron,who,no_value_established,,WHO GDWQ 4th ed+add chemical_aspects p41 (Table 8.18),"vector-control, no GV"
+metolachlor,who,guideline_value,10,WHO GDWQ 4th ed+add chemical_aspects p31 (Table 8.14),metolachlor 10 ug/l
+fenarimol,is10500,not_covered,,absent (Table 5 PDF p6),not named in IS 10500 Table 5
+"2,4-d",is10500,named_limit,30,IS 10500 PDF p6 Table 5,"2,4-D 30 ug/l"
+chinomethionat,who,not_covered,,absent,not named in WHO Tables 8.12/8.13/8.14/8.18/8.19
+aldicarb,who,guideline_value,10,WHO GDWQ 4th ed+add chemical_aspects p31 (Table 8.14),'aldicarb and its sulfoxide and sulfone metabolites' 10 ug/l assesses parent
+monocrotophos,is10500,named_limit,1,IS 10500 PDF p6 Table 5,monocrotophos 1 ug/l
+methomyl,who,excluded,,WHO GDWQ 4th ed+add chemical_aspects p29 (Table 8.12),Table 8.12
