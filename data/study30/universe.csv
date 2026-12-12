@@ -1,0 +1,444 @@
+active_key,on_registered,banned_category,kind,status
+"1,3-dichloropropene",True,,active,registered
+1-methylcyclopropene,True,,active,registered
+1-naphthylacetic acid,True,,active,registered
+"2,4,5-t",False,refused,active,refused
+"2,4-d",True,,active,registered
+"2,4-d-ethyl",True,,active,registered
+"2,4-d-sodium",True,,active,registered
+2-methoxyethylmercury chloride,False,banned,active,banned
+6-benzyladenine,True,,active,registered
+abamectin,True,,active,registered
+acephate,True,,active,registered
+acequinocyl,True,,active,registered
+acetamiprid,True,,active,registered
+acifluorfen-sodium,True,,active,registered
+aclonifen,True,,active,registered
+acynonapyr,True,,active,registered
+afidopyropen,True,,active,registered
+alachlor,False,banned,active,banned
+aldicarb,False,banned,active,banned
+aldrin,False,banned,active,banned
+allethrin,True,,active,registered
+alpha-cypermethrin,True,,active,registered
+aluminium phosphide,True,restricted,active,restricted_registered
+ametoctradin,True,,active,registered
+ametryn,True,,active,registered
+amisulbrom,True,,active,registered
+ammonium sulfamate,False,refused,active,refused
+ampelomyces quisqualis,True,,biological,registered
+anilofos,True,,active,registered
+atrazine,True,,active,registered
+aureofungin,True,,active,registered
+azadirachtin,True,,biological,registered
+azimsulfuron,True,,active,registered
+azinphos-ethyl,False,refused,active,refused
+azinphos-methyl,False,refused,active,refused
+azoxystrobin,True,,active,registered
+bacillus firmus,True,,biological,registered
+bacillus sphaericus,True,,biological,registered
+bacillus subtilis,True,,biological,registered
+bacillus thuringiensis var. galleriae,True,,biological,registered
+bacillus thuringiensis var. israelensis,True,,biological,registered
+bacillus thuringiensis var. kurstaki,True,,biological,registered
+barium carbonate,True,,active,registered
+beauveria bassiana,True,,biological,registered
+beflubutamid,True,,active,registered
+benalaxyl,True,,active,registered
+benalaxyl-m,True,,active,registered
+bendiocarb,True,,active,registered
+benfuracarb,True,,active,registered
+benomyl,False,banned,active,banned
+bensulfuron-methyl,True,,active,registered
+bentazone,True,,active,registered
+benzpyrimoxan,True,,active,registered
+beta-cyfluthrin,True,,active,registered
+bifenazate,True,,active,registered
+bifenthrin,True,,active,registered
+binapacryl,False,refused,active,refused
+bioallethrin,True,,active,registered
+bispyribac-sodium,True,,active,registered
+bistrifluron,True,,active,registered
+bitertanol,True,,active,registered
+bixlozone,True,,active,registered
+boscalid,True,,active,registered
+brodifacoum,True,,active,registered
+broflanilide,True,,active,registered
+bromadiolone,True,,active,registered
+bupirimate,True,,active,registered
+buprofezin,True,,active,registered
+butachlor,True,,active,registered
+calcium arsenate,False,refused,active,refused
+calcium cyanide,False,banned,active,banned
+camphechlor,False,banned,active,banned
+captafol,False,banned_formulation;restricted,active,restricted_registered
+captan,True,,active,registered
+carbaryl,False,banned,active,banned
+carbendazim,True,,active,registered
+carbofuran,True,restricted,active,restricted_registered
+carbophenothion,False,refused,active,refused
+carbosulfan,True,,active,registered
+carboxin,True,,active,registered
+carfentrazone-ethyl,True,,active,registered
+carpropamid,True,,active,registered
+cartap hydrochloride,True,,active,registered
+chinomethionat,False,refused,active,refused
+chlorantraniliprole,True,,active,registered
+chlorbenzilate,False,banned,active,banned
+chlordane,False,banned,active,banned
+chlorfenapyr,True,,active,registered
+chlorfenvinphos,False,banned,active,banned
+chlorfluazuron,True,,active,registered
+chlorimuron-ethyl,True,,active,registered
+chlormequat chloride,True,,active,registered
+chlorothalonil,True,,active,registered
+chlorpropham,True,,active,registered
+chlorpyrifos,True,restricted,active,restricted_registered
+chlorpyrifos-methyl,True,,active,registered
+chromafenozide,True,,active,registered
+cinmethylin,True,,active,registered
+clethodim,True,,active,registered
+clodinafop-propargyl,True,,active,registered
+clomazone,True,,active,registered
+clothianidin,True,,active,registered
+copper acetoarsenite,False,banned,active,banned
+copper hydroxide,True,,active,registered
+copper oxychloride,True,,active,registered
+copper sulfate,True,,active,registered
+copper sulfate tribasic,True,,active,registered
+coumachlor,True,,active,registered
+coumatetralyl,True,,active,registered
+cuprous oxide,True,,active,registered
+cyanamide,True,,active,registered
+cyantraniliprole,True,,active,registered
+cyazofamid,True,,active,registered
+cyclanilide,True,,active,registered
+cyclaniliprole,True,,active,registered
+cyclobutrifluram,True,,active,registered
+cyenopyrafen,True,,active,registered
+cyflufenamid,True,,active,registered
+cyflumetofen,True,,active,registered
+cyfluthrin,True,,active,registered
+cyhalofop-butyl,True,,active,registered
+cymoxanil,True,,active,registered
+cypermethrin,True,restricted,active,restricted_registered
+cyphenothrin,True,,active,registered
+cyproconazole,True,,active,registered
+dalapon,False,withdrawn,active,withdrawn
+dazomet,True,restricted,active,restricted_registered
+ddt,True,restricted,active,restricted_registered
+deltamethrin,True,,active,registered
+diafenthiuron,True,,active,registered
+diazinon,False,banned,active,banned
+dibromochloropropane,False,banned,active,banned
+dicamba,True,,active,registered
+dichlormate,False,withdrawn,active,withdrawn
+dichlorvos,False,banned;banned_formulation,active,banned
+diclofop-methyl,True,,active,registered
+diclosulam,True,,active,registered
+dicofol,False,banned,active,banned
+dicrotophos,False,refused,active,refused
+dieldrin,False,banned,active,banned
+difenoconazole,True,,active,registered
+diflovidazin,True,,active,registered
+diflubenzuron,True,,active,registered
+diflufenican,True,,active,registered
+dimethenamid-p,True,,active,registered
+dimethoate,True,restricted,active,restricted_registered
+dimethomorph,True,,active,registered
+dimpropyridaz,True,,active,registered
+dinocap,False,banned,active,banned
+dinotefuran,True,,active,registered
+disulfoton,False,refused,active,refused
+dithianon,True,,active,registered
+diuron,True,,active,registered
+dodine,True,,active,registered
+edifenphos,True,,active,registered
+emamectin benzoate,True,,active,registered
+endosulfan,False,banned,active,banned
+endrin,False,banned,active,banned
+epn,False,refused,active,refused
+epoxiconazole,True,,active,registered
+ethalfluralin,True,,active,registered
+ethephon,True,,active,registered
+ethion,True,,active,registered
+ethiprole,True,,active,registered
+ethoxysulfuron,True,,active,registered
+ethylene dibromide,False,banned,active,banned
+ethylene dichloride,True,,active,registered
+ethylmercury chloride,False,banned,active,banned
+etofenprox,True,,active,registered
+etoxazole,True,,active,registered
+famoxadone,True,,active,registered
+fenamidone,True,,active,registered
+fenarimol,False,banned,active,banned
+fenazaquin,True,,active,registered
+fenitrothion,True,restricted,active,restricted_registered
+fenmezoditiaz,True,,active,registered
+fenobucarb,True,,active,registered
+fenoxanil,True,,active,registered
+fenoxaprop-p-ethyl,True,,active,registered
+fenpropathrin,True,,active,registered
+fenpyroximate,True,,active,registered
+fenthion,False,banned,active,banned
+fentin acetate,False,refused,active,refused
+fentin hydroxide,False,refused,active,refused
+fenvalerate,True,,active,registered
+ferbam,False,withdrawn,active,withdrawn
+fipronil,True,,active,registered
+flazasulfuron,True,,active,registered
+flocoumafen,True,,active,registered
+flometoquin,True,,active,registered
+flonicamid,True,,active,registered
+florasulam,True,,active,registered
+florpyrauxifen-benzyl,True,,active,registered
+fluazaindolizine,True,,active,registered
+fluazifop-p-butyl,True,,active,registered
+flubendiamide,True,,active,registered
+flucetosulfuron,True,,active,registered
+fluchloralin,True,,active,registered
+fludioxonil,True,,active,registered
+fluensulfone,True,,active,registered
+flufenacet,True,,active,registered
+flufenoxuron,True,,active,registered
+fluindapyr,True,,active,registered
+flumioxazin,True,,active,registered
+fluopicolide,True,,active,registered
+fluopyram,True,,active,registered
+fluoxapiprolin,True,,active,registered
+flupyradifurone,True,,active,registered
+flupyrimin,True,,active,registered
+flurochloridone,True,,active,registered
+fluroxypyr-meptyl,True,,active,registered
+flusilazole,True,,active,registered
+fluthiacet-methyl,True,,active,registered
+flutriafol,True,,active,registered
+fluvalinate,True,,active,registered
+fluxametamide,True,,active,registered
+fluxapyroxad,True,,active,registered
+fomesafen,True,,active,registered
+forchlorfenuron,True,,active,registered
+formothion,False,withdrawn,active,withdrawn
+fosetyl-aluminium,True,,active,registered
+gibberellic acid,True,,active,registered
+glufosinate-ammonium,True,,active,registered
+glyphosate-ammonium,True,,active,registered
+glyphosate-isopropylammonium,True,,active,registered
+glyphosate-potassium,True,,active,registered
+gossyplure,True,,biological,registered
+halauxifen-methyl,True,,active,registered
+halosulfuron-methyl,True,,active,registered
+haloxyfop-p-methyl,True,,active,registered
+hch,False,banned,active,banned
+helicoverpa armigera nucleopolyhedrovirus,True,,biological,registered
+heptachlor,False,banned,active,banned
+hexaconazole,True,,active,registered
+hexazinone,True,,active,registered
+hexythiazox,True,,active,registered
+imazamox,True,,active,registered
+imazapic,True,,active,registered
+imazapyr,True,,active,registered
+imazethapyr,True,,active,registered
+imazosulfuron,True,,active,registered
+imidacloprid,True,,active,registered
+imiprothrin,True,,active,registered
+indaziflam,True,,active,registered
+indoxacarb,True,,active,registered
+inpyrfluxam,True,,active,registered
+iodosulfuron-methyl-sodium,True,,active,registered
+ipfencarbazone,True,,active,registered
+ipflufenoquin,True,,active,registered
+iprobenfos,True,,active,registered
+iprodione,True,,active,registered
+iprovalicarb,True,,active,registered
+isaria fumosorosea,True,,biological,registered
+isocycloseram,True,,active,registered
+isoprothiolane,True,,active,registered
+isoproturon,True,,active,registered
+isopyrazam,True,,active,registered
+kasugamycin,True,,active,registered
+kresoxim-methyl,True,,active,registered
+lambda-cyhalothrin,True,,active,registered
+lead arsenate,False,refused,active,refused
+lecanicillium lecanii,True,,biological,registered
+leptophos,False,refused,active,refused
+lime sulfur,True,,active,registered
+lindane,False,banned,active,banned
+linuron,False,banned,active,banned
+lufenuron,True,,active,registered
+magnesium phosphide,True,,active,registered
+malathion,True,restricted,active,restricted_registered
+maleic hydrazide,False,banned,active,banned
+mancozeb,True,restricted,active,restricted_registered
+mandipropamid,True,,active,registered
+mcpa,True,,active,registered
+mefentrifluconazole,True,,active,registered
+menazon,False,banned,active,banned
+mephosfolan,False,refused,active,refused
+mepiquat chloride,True,,active,registered
+meptyldinocap,True,,active,registered
+mesosulfuron-methyl,True,,active,registered
+mesotrione,True,,active,registered
+metaflumizone,True,,active,registered
+metalaxyl,True,,active,registered
+metalaxyl-m,True,,active,registered
+metaldehyde,True,,active,registered
+metamifop,True,,active,registered
+metamitron,True,,active,registered
+metarhizium anisopliae,True,,biological,registered
+metazosulfuron,True,,active,registered
+methabenzthiazuron,True,,active,registered
+methomyl,False,banned,active,banned
+methoxyfenozide,True,,active,registered
+methyl bromide,True,restricted,active,restricted_registered
+metiram,True,,active,registered
+metofluthrin,True,,active,registered
+metolachlor,True,,active,registered
+metoxuron,False,banned,active,banned
+metrafenone,True,,active,registered
+metribuzin,True,,active,registered
+metsulfuron-methyl,True,,active,registered
+mevinphos,False,refused,active,refused
+milbemectin,True,,active,registered
+monocrotophos,True,restricted,active,restricted_registered
+myclobutanil,True,,active,registered
+nickel chloride,False,withdrawn,active,withdrawn
+nicotine,False,banned_formulation,active,banned_formulation_only
+nitenpyram,True,,active,registered
+nitrobenzene,True,,active,registered
+nitrofen,False,banned,active,banned
+novaluron,True,,active,registered
+orthosulfamuron,True,,active,registered
+oxadiargyl,True,,active,registered
+oxadiazon,True,,active,registered
+oxathiapiprolin,True,,active,registered
+oxycarboxin,True,,active,registered
+oxydemeton-methyl,True,,active,registered
+oxyfluorfen,True,restricted,active,restricted_registered
+paclobutrazol,True,,active,registered
+paradichlorobenzene,False,withdrawn,active,withdrawn
+paraquat dichloride,True,banned,active,registered
+paraquat dimetilsulfate,False,banned,active,banned
+parathion,False,banned,active,banned
+parathion-methyl,False,banned,active,banned
+penconazole,True,,active,registered
+pencycuron,True,,active,registered
+pendimethalin,True,,active,registered
+penflufen,True,,active,registered
+penoxsulam,True,,active,registered
+pentachlorophenol,False,banned,active,banned
+permethrin,True,,active,registered
+phenthoate,True,,active,registered
+phenylmercury acetate,False,banned,active,banned
+phorate,False,banned;banned_formulation,active,banned
+phosalone,True,,active,registered
+phosmet,True,,active,registered
+phosphamidon,False,banned,active,banned
+picarbutrazox,True,,active,registered
+picoxystrobin,True,,active,registered
+pinoxaden,True,,active,registered
+pirimiphos-methyl,True,,active,registered
+polyoxorim-zinc,True,,active,registered
+prallethrin,True,,active,registered
+pretilachlor,True,,active,registered
+prochloraz,True,,active,registered
+profenofos,True,,active,registered
+prohexadione-calcium,True,,active,registered
+propamocarb hydrochloride,True,,active,registered
+propanil,True,,active,registered
+propaquizafop,True,,active,registered
+propargite,True,,active,registered
+propetamphos,True,,active,registered
+propiconazole,True,,active,registered
+propineb,True,,active,registered
+propoxur,True,,active,registered
+propyrisulfuron,True,,active,registered
+pseudomonas fluorescens,True,,biological,registered
+pydiflumetofen,True,,active,registered
+pymetrozine,True,,active,registered
+pyraclostrobin,True,,active,registered
+pyraflufen-ethyl,True,,active,registered
+pyrazosulfuron-ethyl,True,,active,registered
+pyrethrins,True,,biological,registered
+pyribenzoxim,True,,active,registered
+pyridaben,True,,active,registered
+pyridalyl,True,,active,registered
+pyrifluquinazon,True,,active,registered
+pyriftalid,True,,active,registered
+pyriofenone,True,,active,registered
+pyriproxyfen,True,,active,registered
+pyrithiobac-sodium,True,,active,registered
+pyroxasulfone,True,,active,registered
+quinalphos,True,restricted,active,restricted_registered
+quinclorac,True,,active,registered
+quintozene,False,banned,active,banned
+quizalofop-ethyl,True,,active,registered
+quizalofop-p-tefuryl,True,,active,registered
+renofluthrin,True,,active,registered
+s-bioallethrin,True,,active,registered
+saflufenacil,True,,active,registered
+sedaxane,True,,active,registered
+simazine,False,withdrawn,active,withdrawn
+sodium cyanide,False,banned,active,banned
+sodium methanearsonate,False,banned,active,banned
+sodium p-nitrophenolate,True,,active,registered
+spinetoram,True,,active,registered
+spinosad,True,,active,registered
+spiromesifen,True,,active,registered
+spiropidion,True,,active,registered
+spirotetramat,True,,active,registered
+spodoptera litura nucleopolyhedrovirus,True,,biological,registered
+streptomycin,True,,active,registered
+sulfentrazone,True,,active,registered
+sulfosulfuron,True,,active,registered
+sulfoxaflor,True,,active,registered
+sulfur,True,,active,registered
+tca,False,banned,active,banned
+tebuconazole,True,,active,registered
+tebufenozide,True,,active,registered
+tebufenpyrad,True,,active,registered
+teflubenzuron,True,,active,registered
+tembotrione,True,,active,registered
+temephos,True,,active,registered
+tetraconazole,True,,active,registered
+tetracycline,True,,active,registered
+tetradifon,False,banned,active,banned
+tetraniliprole,True,,active,registered
+thiacloprid,True,,active,registered
+thiamethoxam,True,,active,registered
+thifluzamide,True,,active,registered
+thiobencarb,True,,active,registered
+thiocyclam hydrogen oxalate,True,,active,registered
+thiodicarb,True,,active,registered
+thiometon,False,banned,active,banned
+thiophanate-methyl,True,,active,registered
+thiram,True,,active,registered
+tolfenpyrad,True,,active,registered
+topramezone,True,,active,registered
+transfluthrin,True,,active,registered
+tri-allate,True,,active,registered
+triacontanol,True,,active,registered
+triadimefon,True,,active,registered
+triafamone,True,,active,registered
+triasulfuron,True,,active,registered
+triazophos,False,banned;banned_formulation,active,banned
+trichlorfon,False,banned,active,banned
+trichoderma harzianum,True,,biological,registered
+trichoderma viride,True,,biological,registered
+tricyclazole,True,,active,registered
+tridemorph,False,banned,active,banned
+trifloxystrobin,True,,active,registered
+trifloxysulfuron-sodium,True,,active,registered
+triflumezopyrim,True,,active,registered
+triflumizole,True,,active,registered
+trifluralin,True,restricted,active,restricted_registered
+triticonazole,True,,active,registered
+validamycin,True,,active,registered
+valifenalate,True,,active,registered
+vamidothion,False,refused,active,refused
+verticillium chlamydosporium,True,,biological,registered
+warfarin,False,withdrawn,active,withdrawn
+zinc phosphide,True,,active,registered
+zineb,True,,active,registered
+ziram,True,,active,registered
+zoxamide,True,,active,registered
