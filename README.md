@@ -2,7 +2,7 @@
 
 Code and derived outputs for a study by Siddalingaiah H S.
 
-**Status:** in preparation. The analysis plan is released here before any outcome is analysed; that
+**Status:** protocol frozen 12 December 2026 (v0.1.0, doi 10.5281/zenodo.25130030). The analysis plan is released here before any outcome is analysed; that
 release carries a Zenodo DOI and serves as the pre-registration. Code and outputs follow in later releases.
 
 ## Data
