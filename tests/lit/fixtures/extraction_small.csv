@@ -1,0 +1,7 @@
+study_id,pmid_or_doi,state,district,sampling_start,sampling_end,water_type,n_samples,analytes_tested,analyte_reported,lod_value,lod_unit,detected,detection_frequency,central_value,central_type,max_value,value_unit,per_sample_counts_above_0_1,appraisal_sampling,appraisal_lod,appraisal_qaqc,appraisal_units
+S1,PMID:1,Punjab,Ludhiana,2005,2006,handpump_borewell,40,3,total HCH,0.01,ug/L,yes,0.5,0.08,mean,0.9,ug/L,,yes,yes,no,yes
+S1,PMID:1,Punjab,Ludhiana,2005,2006,handpump_borewell,40,3,"p,p'-DDE",0.01,ug/L,yes,0.3,0.2,mean,2.5,ug/L,6,yes,yes,no,yes
+S1,PMID:1,Punjab,Ludhiana,2005,2006,handpump_borewell,40,3,Chlorpyriphos,0.5,ug/L,no,0,,,,ug/L,,yes,yes,no,yes
+S2,PMID:2,Uttar Pradesh,Kanpur,2017,2017,surface,12,2,Chlorpyrifos,0.005,ug/L,yes,0.25,0.04,median,0.3,ug/L,2,yes,yes,yes,yes
+S2,PMID:2,Uttar Pradesh,Kanpur,2017,2017,surface,12,2,Atrazine,0.005,ug/L,no,0,,,,ug/L,0,yes,yes,yes,yes
+S3,PMID:3,Punjab,Bathinda,2016,2016,tap,20,1,Chlorpyrifos,10,ng/L,yes,0.1,50,mean,80,ng/L,,yes,yes,yes,yes
