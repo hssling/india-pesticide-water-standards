@@ -1,0 +1,61 @@
+{
+ "title": "India's registered pesticides against its drinking-water standards: census, and registered analysis plan v0.2 for measured pesticide concentrations in Indian water",
+ "upload_type": "software",
+ "version": "1.1.0",
+ "publication_date": "2026-12-18",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "pesticides",
+  "drinking water standards",
+  "IS 10500",
+  "WHO guidelines",
+  "pesticide regulation",
+  "One Health",
+  "India",
+  "groundwater",
+  "exposure",
+  "systematic review protocol",
+  "NFHS-5"
+ ],
+ "description": "<p>Version 1.1.0 registers analysis plan v0.2 (docs/ANALYSIS_PLAN_v0.2.md), an extension of the v1.0.0 census of India's registered pesticides against IS 10500, IS 14543, FSSAI and WHO drinking-water limits. Plan v0.2 adds a structured review of published measurements of pesticides in Indian drinking water and its sources (sampling from 2000), set against the named limits, a 0.1 ug/L benchmark and WHO guideline values, with NFHS-5 and DPPQS State context. It was frozen before any search record was retrieved: only count queries were sent (PubMed 149, Europe PMC 342 on 18 December 2026). The new rules (name resolution, units, detection states, benchmark flags, summary tables) are tested on fixtures; v1 outputs are unchanged. Changes from v1 are logged in docs/DEVIATIONS.md (DEV-3) and the plan's 'Changed before registration' section.</p><p>Code: MIT licence; plan and aggregate tables: CC BY 4.0. The BIS standards are not redistributed; only transcribed tables are archived. Source addresses and SHA-256 hashes are in data/source_register.csv. Literature modules are adapted from study 27 v0.1.0 (doi 10.5281/zenodo.25323584).</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-pesticide-water-standards/tree/v1.1.0",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.25133225",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25130030",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25091533",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25323584",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  }
+ ]
+}
