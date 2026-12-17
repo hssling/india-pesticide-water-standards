@@ -1,0 +1,49 @@
+name,parent_key,kind,is10500_row,reason
+alpha-hch,hch,isomer,Alpha HCH,HCH isomer with its own IS 10500 row
+a-hch,hch,isomer,Alpha HCH,HCH isomer with its own IS 10500 row
+beta-hch,hch,isomer,Beta HCH,HCH isomer with its own IS 10500 row
+b-hch,hch,isomer,Beta HCH,HCH isomer with its own IS 10500 row
+delta-hch,hch,isomer,Delta HCH,HCH isomer with its own IS 10500 row
+d-hch,hch,isomer,Delta HCH,HCH isomer with its own IS 10500 row
+gamma-hch,lindane,parent,Lindane (gamma-HCH),gamma-HCH is lindane; never merged into hch
+g-hch,lindane,parent,Lindane (gamma-HCH),gamma-HCH is lindane; never merged into hch
+lindane,lindane,parent,Lindane (gamma-HCH),names the active
+hch,hch,sum,,HCH reported without isomer is read as a sum; IS 10500 has no row for the HCH sum
+total hch,hch,sum,,sum of HCH isomers; IS 10500 has no row for the HCH sum
+sum hch,hch,sum,,sum of HCH isomers; IS 10500 has no row for the HCH sum
+σhch,hch,sum,,sum of HCH isomers; IS 10500 has no row for the HCH sum
+hchs,hch,sum,,sum of HCH isomers; IS 10500 has no row for the HCH sum
+bhc,hch,sum,,benzene hexachloride (technical HCH) read as a sum
+total bhc,hch,sum,,benzene hexachloride (technical HCH) read as a sum
+ddt,ddt,parent,DDT,names the active; the IS 10500 row is the sum of DDT isomers with DDE and DDD
+"p,p'-ddt",ddt,isomer,DDT,DDT isomer; included in the IS 10500 DDT row
+"o,p'-ddt",ddt,isomer,DDT,DDT isomer; included in the IS 10500 DDT row
+"p,p'-dde",ddt,metabolite,DDT,DDE is included in the IS 10500 DDT row
+"o,p'-dde",ddt,metabolite,DDT,DDE is included in the IS 10500 DDT row
+"p,p'-ddd",ddt,metabolite,DDT,DDD is included in the IS 10500 DDT row
+"o,p'-ddd",ddt,metabolite,DDT,DDD is included in the IS 10500 DDT row
+dde,ddt,metabolite,DDT,DDE is included in the IS 10500 DDT row
+ddd,ddt,metabolite,DDT,DDD is included in the IS 10500 DDT row
+total ddt,ddt,sum,DDT,sum of DDT isomers and metabolites; the IS 10500 DDT row
+sum ddt,ddt,sum,DDT,sum of DDT isomers and metabolites; the IS 10500 DDT row
+σddt,ddt,sum,DDT,sum of DDT isomers and metabolites; the IS 10500 DDT row
+ddts,ddt,sum,DDT,sum of DDT isomers and metabolites; the IS 10500 DDT row
+endosulfan,endosulfan,parent,Endosulfan,names the active; the IS 10500 row is alpha + beta + sulphate
+alpha-endosulfan,endosulfan,isomer,Endosulfan,included in the IS 10500 endosulfan row
+endosulfan i,endosulfan,isomer,Endosulfan,alpha-endosulfan; included in the IS 10500 endosulfan row
+beta-endosulfan,endosulfan,isomer,Endosulfan,included in the IS 10500 endosulfan row
+endosulfan ii,endosulfan,isomer,Endosulfan,beta-endosulfan; included in the IS 10500 endosulfan row
+endosulfan sulphate,endosulfan,metabolite,Endosulfan,included in the IS 10500 endosulfan row
+endosulfan sulfate,endosulfan,metabolite,Endosulfan,included in the IS 10500 endosulfan row
+total endosulfan,endosulfan,sum,Endosulfan,alpha + beta + sulphate; the IS 10500 endosulfan row
+sum endosulfan,endosulfan,sum,Endosulfan,alpha + beta + sulphate; the IS 10500 endosulfan row
+σendosulfan,endosulfan,sum,Endosulfan,alpha + beta + sulphate; the IS 10500 endosulfan row
+aldrin + dieldrin,aldrin,sum,Aldrin/ Dieldrin,one IS 10500 limit for the sum of aldrin and dieldrin
+aldrin and dieldrin,aldrin,sum,Aldrin/ Dieldrin,one IS 10500 limit for the sum of aldrin and dieldrin
+aldrin/dieldrin,aldrin,sum,Aldrin/ Dieldrin,one IS 10500 limit for the sum of aldrin and dieldrin
+aldrin,aldrin,parent,Aldrin/ Dieldrin,part of the IS 10500 aldrin/dieldrin sum
+dieldrin,dieldrin,parent,Aldrin/ Dieldrin,part of the IS 10500 aldrin/dieldrin sum
+heptachlor epoxide,heptachlor,metabolite,,metabolite; IS 10500 has no heptachlor row
+malaoxon,malathion,metabolite,,oxygen analogue; IS 10500 Table 5 does not include it (only the packaged-water Annex D does)
+paraoxon-methyl,parathion-methyl,metabolite,,oxygen analogue; not in IS 10500 Table 5
+methyl paraoxon,parathion-methyl,metabolite,,oxygen analogue; not in IS 10500 Table 5
