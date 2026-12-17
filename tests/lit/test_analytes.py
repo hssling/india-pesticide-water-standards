@@ -70,7 +70,7 @@ def test_census_state_reads_v1_coverage():
 
 
 def test_census_state_of_an_active_outside_the_census():
-    assert census_state("not-an-active") == "not_registered"
+    assert census_state("not-an-active") == "not_in_census"
     assert v1_status("not-an-active") == "not_in_census"
     with pytest.raises(ValueError):
         census_state(None)

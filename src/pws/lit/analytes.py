@@ -1,15 +1,21 @@
 """Measured-analyte names resolved to the v1 census (study 32 extension, plan v0.2).
 
-Water studies report isomers, metabolites and sums ("p,p'-DDE", "total HCH", "endosulfan sulphate"). The curated table
-`data/lit/analyte_aliases.csv` is read first; it says which parent each measured name belongs to, whether it is the parent,
-an isomer, a metabolite or a sum, and which IS 10500 Table 5 row (if any) its definition falls under. A metabolite counts
-under a row only where the row's own definition includes it. Any other name goes through v1's resolver (v1 curated aliases,
-then the study 24 synonym table's parent) and is a parent; a name neither knows is `unmatched`, never guessed.
+Water studies report isomers, metabolites and sums ("p,p'-DDE", "total HCH", "endosulfan sulphate"). A name is normalised
+(case, Greek letters, primes and accents, BHC = HCH, 4,4'/2,4' = p,p'/o,p', "(total)" and "x total" = "total x", sums joined
+with "+", "&" or "and" put in a fixed order) and then looked up, in this order:
+1. the curated table `data/lit/analyte_aliases.csv` (parent, kind, IS 10500 row, reason);
+2. v1's resolver (v1 curated aliases, then the study 24 synonym table's parent);
+3. a census key itself (an `active_key` or a `family` of v1 `outputs/coverage.csv`).
+A name none of these knows is `unmatched`, never guessed. Kinds: parent, isomer, metabolite, sum, class_total (a total over a
+class, such as "Total OCPs", which matches no single active) and unmatched. A metabolite counts under an IS 10500 row only
+where the row's own definition includes it.
 
-Census states come from v1 `outputs/coverage.csv`, unchanged: `named_is10500`, `who_only` (WHO assessed in any form:
-guideline value, health-based value, no value established, excluded), `neither`, `not_registered` (banned, refused,
-withdrawn, or not in the census at all) and `not_classified` (biological products, which v1 lists but does not classify).
+Census states are family-level (an active and its salts, esters and folded isomers share one family in v1):
+`named_is10500`, `who_only` (WHO assessed in any form), `neither`, `not_registered` (no member on the registered list),
+`not_classified` (biologicals) and `not_in_census` (a key v1 never listed). `v1_status` gives the family's most current
+status (registered before restricted, before banned).
 """
+import re
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -20,9 +26,10 @@ import pandas as pd
 from pws.universe import resolve
 
 ROOT = Path(__file__).resolve().parents[3]
-Kind = Literal["parent", "isomer", "sum", "metabolite", "unmatched"]
-_GREEK = {"α": "alpha", "β": "beta", "γ": "gamma", "δ": "delta", "∑": "σ"}
-_PRIMES = {"’": "'", "′": "'", "‘": "'", "`": "'"}
+Kind = Literal["parent", "isomer", "sum", "metabolite", "class_total", "unmatched"]
+_CHARS = {"α": "alpha", "β": "beta", "γ": "gamma", "δ": "delta", "∑": "σ", "’": "'", "′": "'", "‘": "'", "`": "'",
+          "´": "'", "ʹ": "'", "−": "-", "–": "-", "—": "-"}
+_STATUS_ORDER = ("registered", "restricted_registered", "banned_formulation_only", "withdrawn", "refused", "banned")
 
 
 @dataclass(frozen=True)
@@ -33,17 +40,28 @@ class AnalyteMatch:
     is10500_row: str | None
 
 
-def _norm(name: str) -> str:
+def _norm(name) -> str:
     text = str(name).strip().casefold()
-    for k, v in {**_GREEK, **_PRIMES}.items():
+    for k, v in _CHARS.items():
         text = text.replace(k, v)
+    text = re.sub(r"\bbhc\b", "hch", text)
+    text = re.sub(r"\b4,4'-", "p,p'-", text)
+    text = re.sub(r"\b2,4'-", "o,p'-", text)
+    text = re.sub(r"\b(p|o)p'-", lambda m: f"{m[1]},p'-", text)
+    text = re.sub(r"\b(p|o),p-", lambda m: f"{m[1]},p'-", text)
     text = " ".join(text.split())
-    text = text.replace(" - ", "-")
-    for greek in ("alpha", "beta", "gamma", "delta"):           # "gamma hch" and "gamma-hch" are the same name
-        text = text.replace(f"{greek} hch", f"{greek}-hch").replace(f"{greek} endosulfan", f"{greek}-endosulfan")
-    for prefix in ("σ ", "sum of ", "total of "):
-        if text.startswith(prefix):
-            text = ("sum " if prefix != "σ " else "σ") + text[len(prefix):]
+    text = re.sub(r"\s*-\s*", "-", text)
+    text = re.sub(r"^σ-?", "σ", text)
+    for greek in ("alpha", "beta", "gamma", "delta"):
+        text = re.sub(rf"\b{greek} (hch|endosulfan)\b", rf"{greek}-\1", text)
+    m = re.fullmatch(r"(.+?)\s*\(total\)", text) or re.fullmatch(r"(.+?) total", text)
+    if m:
+        text = f"total {m[1]}"
+    text = re.sub(r"^(total|sum)-", r"\1 ", text)
+    text = re.sub(r"^sum of ", "sum ", text)
+    if "(" not in text and re.search(r"\s*(\+|&| and |/)\s*", text):
+        parts = sorted(p.strip() for p in re.split(r"\s*(?:\+|&| and |/)\s*", text) if p.strip())
+        text = " + ".join(parts)
     return text
 
 
@@ -55,46 +73,90 @@ def _read(rel: str) -> pd.DataFrame:
 def _tables():
     aliases = _read("data/lit/analyte_aliases.csv")
     aliases["key"] = aliases["name"].map(_norm)
-    if aliases["key"].duplicated().any():
-        raise ValueError(f"duplicate measured-name aliases: {aliases.loc[aliases['key'].duplicated(), 'name'].tolist()}")
+    dup = aliases["key"].duplicated(keep=False)
+    if dup.any():
+        raise ValueError(f"measured-name aliases that normalise alike: {aliases.loc[dup, 'name'].tolist()}")
     rows = _read("data/group_expansion.csv")
-    single = rows.groupby("active_key")["row_name"].agg(list)
+    by_active = rows.groupby("active_key")["row_name"].agg(list)
+    by_row = rows.groupby("row_name")["active_key"].agg(list)
+    cov = _read("outputs/coverage.csv")
     return (aliases.set_index("key"), _read("data/study24/pesticide_synonyms.csv"), _read("data/aliases.csv"),
-            single, _read("outputs/coverage.csv").set_index("active_key"))
+            by_active, by_row, cov)
 
 
-def resolve_analyte(name: str) -> AnalyteMatch:
-    aliases, synonyms, v1_aliases, rows, _ = _tables()
+def _row_of(parent: str) -> str | None:
+    rows = _tables()[3].get(parent, [])
+    return rows[0] if len(rows) == 1 else None       # a parent spread over several rows (HCH) has no single row
+
+
+def resolve_analyte(name) -> AnalyteMatch:
+    aliases, synonyms, v1_aliases, _, _, cov = _tables()
     key = _norm(name)
     if key in aliases.index:
         a = aliases.loc[key]
-        return AnalyteMatch(name, a["parent_key"], a["kind"], a["is10500_row"] or None)
-    parent = resolve(name, synonyms, v1_aliases)
+        return AnalyteMatch(str(name), a["parent_key"] or None, a["kind"], a["is10500_row"] or None)
+    parent = resolve(name, synonyms, v1_aliases) or resolve(key, synonyms, v1_aliases)
     if parent is None:
-        return AnalyteMatch(name, None, "unmatched", None)
-    parent_rows = rows.get(parent, [])
-    row = parent_rows[0] if len(parent_rows) == 1 else None   # a parent spread over several rows (HCH) has no single row
-    return AnalyteMatch(name, parent, "parent", row)
+        if key in set(cov["active_key"].str.casefold()):
+            parent = key
+        elif key in set(cov["family"].str.casefold()):
+            parent = key
+    if parent is None:
+        return AnalyteMatch(str(name), None, "unmatched", None)
+    return AnalyteMatch(str(name), parent, "parent", _row_of(parent) or _row_of(family_of(parent)))
 
 
-def _coverage_row(parent_key: str | None):
-    if parent_key is None:
+def sum_members(match: AnalyteMatch) -> list[str]:
+    """Census keys a measured row tested: every active of a summed IS 10500 row for a sum, else the parent."""
+    if match.kind in ("unmatched", "class_total") or match.parent_key is None:
+        return []
+    if match.kind == "sum" and match.is10500_row:
+        return sorted(set(_tables()[4].get(match.is10500_row, [match.parent_key])))
+    return [match.parent_key]
+
+
+def family_of(key: str) -> str:
+    cov = _tables()[5]
+    hit = cov.loc[cov["active_key"] == key, "family"]
+    return hit.iloc[0] if len(hit) else key
+
+
+def _family_rows(key: str | None) -> pd.DataFrame | None:
+    if key is None:
         raise ValueError("an unmatched analyte has no census state")
-    cov = _tables()[4]
-    return cov.loc[parent_key] if parent_key in cov.index else None
+    cov = _tables()[5]
+    fam = family_of(key)
+    rows = cov[cov["family"] == fam]
+    return rows if len(rows) else None
 
 
 def census_state(parent_key: str | None) -> str:
-    row = _coverage_row(parent_key)
-    if row is None or row["on_registered"] != "True":
+    rows = _family_rows(parent_key)
+    if rows is None:
+        return "not_in_census"
+    if not (rows["on_registered"] == "True").any():
         return "not_registered"
-    if row["is10500"] == "not_classified":
+    if (rows["is10500"] == "not_classified").all():
         return "not_classified"
-    if row["is10500"] == "named_limit":
+    if (rows["is10500"] == "named_limit").any():
         return "named_is10500"
-    return "neither" if row["who"] == "not_covered" else "who_only"
+    return "neither" if (rows["who"] == "not_covered").all() else "who_only"
 
 
 def v1_status(parent_key: str) -> str:
-    row = _coverage_row(parent_key)
-    return "not_in_census" if row is None else row["status"]
+    rows = _family_rows(parent_key)
+    if rows is None:
+        return "not_in_census"
+    present = set(rows["status"])
+    return next((s for s in _STATUS_ORDER if s in present), sorted(present)[0])
+
+
+def who_guideline_value(parent_key: str | None) -> float | None:
+    """The family's WHO guideline value (Tables 8.14/8.19 only), or None."""
+    if parent_key is None:
+        return None
+    rows = _family_rows(parent_key)
+    if rows is None:
+        return None
+    gv = rows[(rows["who"] == "guideline_value") & (rows["who_value_ug_l"] != "")]
+    return float(gv["who_value_ug_l"].iloc[0]) if len(gv) else None

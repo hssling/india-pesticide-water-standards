@@ -14,7 +14,9 @@ india_terms: [India, Indian, "Andhra Pradesh", "Arunachal Pradesh", Assam, Bihar
               "Daman and Diu", Delhi, "Jammu and Kashmir", Ladakh, Lakshadweep, Puducherry, Pondicherry]
 pesticides: [pesticide*, insecticide*, herbicide*, fungicide*, organochlorine*, organophosphate*, organophosphorus,
              carbamate*, pyrethroid*, neonicotinoid*, triazine*, DDT, HCH, hexachlorocyclohexane, lindane, endosulfan,
-             aldrin, dieldrin, chlorpyrifos, chlorpyriphos, atrazine, malathion, monocrotophos, imidacloprid, glyphosate]
+             aldrin, dieldrin, chlorpyrifos, chlorpyriphos, atrazine, malathion, monocrotophos, imidacloprid, glyphosate,
+             "methyl parathion", "2,4-D", OCP, OCPs, OPP, OPPs, BHC, heptachlor, methoxychlor, chlordane, ethion, phorate,
+             butachlor, alachlor, isoproturon]
 measurement: [residue*, concentration*, detect*, monitor*, contamina*, occurrence]
 measured_pubmed: '({water:tiab} OR "Drinking Water"[Mesh] OR "Groundwater"[Mesh]) AND ({india_terms:tiab} OR "India"[Mesh]) AND ({pesticides:tiab} OR "Pesticides"[Mesh]) AND ({measurement:tiab}) AND ("2000/01/01"[dp] : "3000"[dp])'
 measured_europepmc: '({water:epmc} OR (MESH:"Drinking Water") OR (MESH:"Groundwater")) AND ({india_terms:epmc} OR (MESH:"India")) AND ({pesticides:epmc} OR (MESH:"Pesticides")) AND ({measurement:epmc}) AND (PUB_YEAR:[2000 TO 2026])'

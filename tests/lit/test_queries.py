@@ -55,3 +55,9 @@ def test_four_blocks_are_joined_by_and_and_no_language_or_affiliation_filter(q):
         low = s.lower()
         assert "english" not in low and "[la]" not in low and "lang:" not in low
         assert "[ad]" not in low and "aff:" not in low
+
+
+def test_every_is10500_active_and_class_abbreviation_is_searched(q):
+    for term in ('"methyl parathion"', '"2,4-D"', "OCPs", "OPPs", "BHC", "heptachlor", "methoxychlor", "ethion", "phorate",
+                 "butachlor", "alachlor", "isoproturon"):
+        assert term + "[tiab]" in q["measured_pubmed"], term

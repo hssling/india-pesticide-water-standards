@@ -12,8 +12,8 @@ def _rec(**kw):
 
 def test_vocabulary_is_exactly_the_registered_one():
     assert EXCLUSION_REASONS == ("not_india", "no_water_matrix", "no_field_samples", "modelling_only", "review",
-                                 "no_pesticide_measured", "no_quantitative_result", "before_2000", "not_english",
-                                 "duplicate_population")
+                                 "no_pesticide_measured", "no_quantitative_result", "no_sampling_year_or_place", "before_2000", "not_english",
+                                 "duplicate_population", "full_text_not_retrieved")
     assert WATER_TYPES == ("tap", "handpump_borewell", "dug_well", "packaged", "groundwater_other", "surface")
 
 

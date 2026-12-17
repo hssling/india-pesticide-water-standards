@@ -13,8 +13,6 @@ total hch,hch,sum,,sum of HCH isomers; IS 10500 has no row for the HCH sum
 sum hch,hch,sum,,sum of HCH isomers; IS 10500 has no row for the HCH sum
 σhch,hch,sum,,sum of HCH isomers; IS 10500 has no row for the HCH sum
 hchs,hch,sum,,sum of HCH isomers; IS 10500 has no row for the HCH sum
-bhc,hch,sum,,benzene hexachloride (technical HCH) read as a sum
-total bhc,hch,sum,,benzene hexachloride (technical HCH) read as a sum
 ddt,ddt,parent,DDT,names the active; the IS 10500 row is the sum of DDT isomers with DDE and DDD
 "p,p'-ddt",ddt,isomer,DDT,DDT isomer; included in the IS 10500 DDT row
 "o,p'-ddt",ddt,isomer,DDT,DDT isomer; included in the IS 10500 DDT row
@@ -39,11 +37,30 @@ total endosulfan,endosulfan,sum,Endosulfan,alpha + beta + sulphate; the IS 10500
 sum endosulfan,endosulfan,sum,Endosulfan,alpha + beta + sulphate; the IS 10500 endosulfan row
 σendosulfan,endosulfan,sum,Endosulfan,alpha + beta + sulphate; the IS 10500 endosulfan row
 aldrin + dieldrin,aldrin,sum,Aldrin/ Dieldrin,one IS 10500 limit for the sum of aldrin and dieldrin
-aldrin and dieldrin,aldrin,sum,Aldrin/ Dieldrin,one IS 10500 limit for the sum of aldrin and dieldrin
-aldrin/dieldrin,aldrin,sum,Aldrin/ Dieldrin,one IS 10500 limit for the sum of aldrin and dieldrin
 aldrin,aldrin,parent,Aldrin/ Dieldrin,part of the IS 10500 aldrin/dieldrin sum
 dieldrin,dieldrin,parent,Aldrin/ Dieldrin,part of the IS 10500 aldrin/dieldrin sum
 heptachlor epoxide,heptachlor,metabolite,,metabolite; IS 10500 has no heptachlor row
 malaoxon,malathion,metabolite,,oxygen analogue; IS 10500 Table 5 does not include it (only the packaged-water Annex D does)
 paraoxon-methyl,parathion-methyl,metabolite,,oxygen analogue; not in IS 10500 Table 5
 methyl paraoxon,parathion-methyl,metabolite,,oxygen analogue; not in IS 10500 Table 5
+total ddts,ddt,sum,DDT,sum of DDT isomers and metabolites; the IS 10500 DDT row
+ddt and metabolites,ddt,sum,DDT,WHO and IS 10500 wording for the DDT sum
+"DDT (o, p and p, p – Isomers of DDT,",ddt,sum,DDT,IS 10500 Table 5 standard text for the DDT row
+"Endosulfan (alpha, beta, and sulphate)",endosulfan,sum,Endosulfan,IS 10500 Table 5 standard text for the endosulfan row
+endosulfan (alpha+beta+sulphate),endosulfan,sum,Endosulfan,alpha + beta + sulphate; the IS 10500 endosulfan row
+"sum of endosulfan I, II and sulfate",endosulfan,sum,Endosulfan,alpha + beta + sulphate; the IS 10500 endosulfan row
+endosulfan-i,endosulfan,isomer,Endosulfan,alpha-endosulfan; included in the IS 10500 endosulfan row
+endosulfan-ii,endosulfan,isomer,Endosulfan,beta-endosulfan; included in the IS 10500 endosulfan row
+Gamma — HCH (Lindane),lindane,parent,Lindane (gamma-HCH),IS 10500 Table 5 standard text for the lindane row
+Lindane (gamma-HCH),lindane,parent,Lindane (gamma-HCH),IS 10500 Table 5 row name
+"2,4- Dichlorophenoxyacetic acid","2,4-d",parent,"2,4-D","IS 10500 Table 5 standard text for the 2,4-D row"
+chlorpyrifos-ethyl,chlorpyrifos,parent,Chlorpyrifos,chlorpyrifos is the ethyl ester; chlorpyrifos-methyl is distinct
+chlorpyriphos-ethyl,chlorpyrifos,parent,Chlorpyrifos,chlorpyrifos is the ethyl ester; chlorpyrifos-methyl is distinct
+total ocps,,class_total,,a total over the organochlorine class; matches no single active
+total ocp,,class_total,,a total over the organochlorine class; matches no single active
+total organochlorine pesticides,,class_total,,a total over the organochlorine class; matches no single active
+σocps,,class_total,,a total over the organochlorine class; matches no single active
+total opps,,class_total,,a total over the organophosphate class; matches no single active
+total ops,,class_total,,a total over the organophosphate class; matches no single active
+total organophosphorus pesticides,,class_total,,a total over the organophosphate class; matches no single active
+total pesticides,,class_total,,a total over all pesticides measured; matches no single active
