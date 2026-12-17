@@ -1,0 +1,23 @@
+# Study 32 extension (plan v0.2): published measurements of pesticides in Indian drinking water and its sources.
+# Tighter search (author, 18 Dec 2026): a record must carry a water term AND an India term AND a pesticide term AND a
+# measurement term, published 2000 onward. No language filter (non-English records are excluded at screening as
+# not_english and counted). No affiliation field: an Indian author alone does not bring a record in.
+# A term with a space is searched as a phrase, and a phrase never carries a wildcard (PubMed ignores it).
+water: ["drinking water", "drinking-water", groundwater, "ground water", "well water", "tube well", tubewell, borewell,
+        "bore well", "hand pump", handpump, "tap water", "packaged drinking water", "packaged water", "bottled water",
+        "mineral water", "surface water", "river water", "lake water", "reservoir water", "canal water", "pond water",
+        aquifer*]
+india_terms: [India, Indian, "Andhra Pradesh", "Arunachal Pradesh", Assam, Bihar, Chhattisgarh, Goa, Gujarat, Haryana,
+              "Himachal Pradesh", Jharkhand, Karnataka, Kerala, "Madhya Pradesh", Maharashtra, Manipur, Meghalaya,
+              Mizoram, Nagaland, Odisha, Orissa, Punjab, Rajasthan, Sikkim, "Tamil Nadu", Telangana, Tripura,
+              "Uttar Pradesh", Uttarakhand, "West Bengal", "Andaman and Nicobar", Chandigarh, "Dadra and Nagar Haveli",
+              "Daman and Diu", Delhi, "Jammu and Kashmir", Ladakh, Lakshadweep, Puducherry, Pondicherry]
+pesticides: [pesticide*, insecticide*, herbicide*, fungicide*, organochlorine*, organophosphate*, organophosphorus,
+             carbamate*, pyrethroid*, neonicotinoid*, triazine*, DDT, HCH, hexachlorocyclohexane, lindane, endosulfan,
+             aldrin, dieldrin, chlorpyrifos, chlorpyriphos, atrazine, malathion, monocrotophos, imidacloprid, glyphosate]
+measurement: [residue*, concentration*, detect*, monitor*, contamina*, occurrence]
+measured_pubmed: '({water:tiab} OR "Drinking Water"[Mesh] OR "Groundwater"[Mesh]) AND ({india_terms:tiab} OR "India"[Mesh]) AND ({pesticides:tiab} OR "Pesticides"[Mesh]) AND ({measurement:tiab}) AND ("2000/01/01"[dp] : "3000"[dp])'
+measured_europepmc: '({water:epmc} OR (MESH:"Drinking Water") OR (MESH:"Groundwater")) AND ({india_terms:epmc} OR (MESH:"India")) AND ({pesticides:epmc} OR (MESH:"Pesticides")) AND ({measurement:epmc}) AND (PUB_YEAR:[2000 TO 2026])'
+handsearch_targets:
+  - {source: "Central Ground Water Board (CGWB) ground water quality and year books", url: "https://cgwb.gov.in/", rule: "digital PDFs that report pesticide results only; no OCR of scanned reports"}
+  - {source: "Central Pollution Control Board (CPCB) water quality monitoring reports", url: "https://cpcb.nic.in/", rule: "digital PDFs that report pesticide results only; no OCR of scanned reports"}
