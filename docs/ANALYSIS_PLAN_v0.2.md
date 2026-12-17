@@ -146,7 +146,7 @@ After the independent pre-freeze review of 18 December 2026 (code and plan), bef
 - Eligibility: `no_sampling_year_or_place` and `full_text_not_retrieved` added; era by first sampling year clipped to 2000, and a
   study whose sampling ended before 2000 is listed only; `duplicate_population` keep rule stated; the row is per State.
 - Search: the remaining IS 10500 actives and the abbreviations OCP/OPP/BHC added (counts 491 against 488).
-- Design items not carried: the Jal Jeevan Mission figure (no dated, archived State-level release found; NFHS-5 carries the
-  drinking-water context); the 2021-22 to 2024-25 tonnage range in Table 3 (v1 holds family tonnage for 2024-25 only); a test of
+- Design items not carried: the Jal Jeevan Mission figure (not sought in this version: its coverage figures are a live
+  dashboard, and NFHS-5 carries the drinking-water context); the 2021-22 to 2024-25 tonnage range in Table 3 (v1 holds family tonnage for 2024-25 only); a test of
   coinciding use and reliance (Question 8 is descriptive by the design's own call). The results release is code v2.0.0; this plan
   is v1.1.0.
