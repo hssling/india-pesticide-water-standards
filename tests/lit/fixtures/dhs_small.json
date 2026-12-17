@@ -1,0 +1,21 @@
+{"Data": [
+ {"IndicatorId": "WS_SRCE_P_TUB", "CharacteristicLabel": "Punjab", "Value": 40.0},
+ {"IndicatorId": "WS_SRCE_P_PWL", "CharacteristicLabel": "Punjab", "Value": 1.5},
+ {"IndicatorId": "WS_SRCE_P_UWL", "CharacteristicLabel": "Punjab", "Value": 0.5},
+ {"IndicatorId": "WS_SRCE_P_SRF", "CharacteristicLabel": "Punjab", "Value": 0.1},
+ {"IndicatorId": "WS_SRCE_P_PIP", "CharacteristicLabel": "Punjab", "Value": 50.0},
+ {"IndicatorId": "WS_WTRT_P_NTR", "CharacteristicLabel": "Punjab", "Value": 60.0},
+ {"IndicatorId": "WS_SRCE_P_TUB", "CharacteristicLabel": "Jammu, Kashmir & Ladakh", "Value": 10.0},
+ {"IndicatorId": "WS_SRCE_P_TUB", "CharacteristicLabel": "..Jammu & Kashmir", "Value": 11.0},
+ {"IndicatorId": "WS_SRCE_P_PWL", "CharacteristicLabel": "..Jammu & Kashmir", "Value": 2.0},
+ {"IndicatorId": "WS_SRCE_P_UWL", "CharacteristicLabel": "..Jammu & Kashmir", "Value": 1.0},
+ {"IndicatorId": "WS_SRCE_P_SRF", "CharacteristicLabel": "..Jammu & Kashmir", "Value": 3.0},
+ {"IndicatorId": "WS_SRCE_P_PIP", "CharacteristicLabel": "..Jammu & Kashmir", "Value": 70.0},
+ {"IndicatorId": "WS_WTRT_P_NTR", "CharacteristicLabel": "..Jammu & Kashmir", "Value": 55.0},
+ {"IndicatorId": "WS_SRCE_P_TUB", "CharacteristicLabel": "New Delhi", "Value": 5.0},
+ {"IndicatorId": "WS_SRCE_P_PWL", "CharacteristicLabel": "New Delhi", "Value": 0.0},
+ {"IndicatorId": "WS_SRCE_P_UWL", "CharacteristicLabel": "New Delhi", "Value": 0.0},
+ {"IndicatorId": "WS_SRCE_P_SRF", "CharacteristicLabel": "New Delhi", "Value": 0.0},
+ {"IndicatorId": "WS_SRCE_P_PIP", "CharacteristicLabel": "New Delhi", "Value": 80.0},
+ {"IndicatorId": "WS_WTRT_P_NTR", "CharacteristicLabel": "New Delhi", "Value": 30.0}
+]}
