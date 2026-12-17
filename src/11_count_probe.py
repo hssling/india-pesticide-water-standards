@@ -17,10 +17,10 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from pws.lit.fetch import europepmc_preflight, pubmed_count  # noqa: E402
 from pws.lit.queries import build_queries  # noqa: E402
+from pws.lit.rules import STOP_RULE_RECORDS  # noqa: E402
 
 OUT = ROOT / "outputs" / "lit" / "search_counts_preregistration.csv"
 FIELDS = ("probe_date", "source", "query_key", "query_sha256", "count")
-STOP_RULE_RECORDS = 1000
 
 
 def main(probe_date: str) -> list[dict]:
