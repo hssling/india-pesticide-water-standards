@@ -18,3 +18,13 @@ Results seen: yes. (1) Table 3's note (and the manuscript) no longer says that I
 differences from the current WHO values "may reflect WHO's revisions or other sources". (2) In the manuscript the table of the 18 named rows is Table 2 and the gap list is Table 3, and the limits figure
 is Fig. 1 and the consumption figure Fig. 2 (the order of citation in the text); the plan's numbering is otherwise unchanged. The 18-row table carries the two ratios (IS 14543 to IS 10500; IS 10500 to the WHO
 guideline value). (3) Interpretive wording: "older pesticides" is dropped (half of the 18 rows are banned; no dates were used); limitations are stated in the abstract.
+
+## DEV-3 (18 December 2026): extension with measured water data (plan v0.2)
+
+Results seen: v1 results yes (published); no measured-water record retrieved. The Journal of Consumer Protection and Food Safety
+desk-rejected the v1 census ("subject's specificity", received by 17 December 2026). On 18 December 2026 the author chose
+Exposure and Health and asked for the paper to be strengthened. Plan v0.2 (`docs/ANALYSIS_PLAN_v0.2.md`) therefore reverses two v1
+non-goals for a new layer only: it adds published measurements (water data) and population context, and the new layer may use the
+word "exposure" in its framing (never an intake, dose or risk estimate). The v1 rule "no water-quality data" and v1's wording rule
+still govern questions 1 to 4; v1 outputs are unchanged and are read, not recomputed. Approaches considered and the author's
+decisions are in the design document (approved 18 December 2026).
