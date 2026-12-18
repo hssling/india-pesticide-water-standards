@@ -46,7 +46,7 @@ def test_check_fields():
     assert check.VERIFY_FIELDS == rules.verify_fields()
     assert check.AUTHOR_CHECK_FIELDS == ("state", "water_type", "sampling_start", "n_samples", "analyte_reported",
                                          "detected", "detection_frequency", "max_value", "value_unit", "lod_value")
-    assert check.OPTIONAL_FIELDS == ("detection_frequency", "max_value", "lod_value")
+    assert check.OPTIONAL_FIELDS == ("n_samples", "detection_frequency", "max_value", "value_unit", "lod_value")  # final review C1
     assert check.EXCLUSION_CHECK_FIELDS == ("decision", "reason")
     assert "molecule" not in check.AUTHOR_CHECK_FIELDS
     base = dict(state="Punjab", water_type="tap", sampling_start=2015, n_samples=20, analyte_reported="chlorpyrifos",

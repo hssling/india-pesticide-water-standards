@@ -21,7 +21,7 @@ VERIFY_FIELDS = verify_fields()
 # disagreement, because a required field was never filled.
 AUTHOR_CHECK_FIELDS = ("state", "water_type", "sampling_start", "n_samples", "analyte_reported", "detected",
                        "detection_frequency", "max_value", "value_unit", "lod_value")
-OPTIONAL_FIELDS = ("detection_frequency", "max_value", "lod_value")
+OPTIONAL_FIELDS = ("n_samples", "detection_frequency", "max_value", "value_unit", "lod_value")   # final review C1
 EXCLUSION_CHECK_FIELDS = ("decision", "reason")   # the full-text exclusions the author re-decides
 NOT_APPLICABLE = "n/a"     # written by the key (and by the author) where a field does not apply to the row
 MIN_APPLICABLE = 20        # a field can trigger a redo on its own only if this many sampled rows have it
@@ -182,6 +182,12 @@ def _author_cells(key: pd.DataFrame, answers: pd.DataFrame, fields, optional):
     for rid in sorted(left.index):
         for name in fields:
             k, a = _cell(left.at[rid, name]), _cell(right.at[rid, name])
+            if k is not None and str(k).strip().lower() == "unresolved":
+                na_both[name] += 1               # the author settles it; never scored (final review C1)
+                continue
+            if {k, a} == {None, NOT_APPLICABLE}:
+                na_both[name] += 1               # a blank answer where the key says n/a is the same reading
+                continue
             if k is None and a is None:
                 blank_both[name] += 1
                 if name in optional:

@@ -117,18 +117,27 @@ def test_score_end_to_end(tmp_path):
     assert summary.set_index("field").loc["EXCLUSIONS", "rate"] == 0
 
 
+def unsampled_index(tmp, rows):
+    """A row the seeded draw does not take (questions about sampled rows are withheld: final review I1)."""
+    setup(tmp, rows)
+    runner().main(["draw"], root=tmp)
+    taken = set(pd.read_csv(tmp / "outputs/lit/author_check_key.csv", dtype=str)["record_id"])
+    return next(i for i in rows.index if rows.loc[i, "row_id"] not in taken)
+
+
 def test_extraction_unresolved_cells_reach_the_author(tmp_path):
     """A cell the full-text adjudicator left `unresolved` is listed for the author with the adjudicator's note."""
     rows = big_rows()
-    rows.loc[3, "detection_frequency"] = "unresolved"
+    u = unsampled_index(tmp_path, rows)
+    rows.loc[u, "detection_frequency"] = "unresolved"
     setup(tmp_path, rows)
-    pd.DataFrame({"key": [rows.loc[3, "key"]], "set": ["search"], "id": ["F0008"], "field": ["detection_frequency"],
+    pd.DataFrame({"key": [rows.loc[u, "key"]], "set": ["search"], "id": ["F0008"], "field": ["detection_frequency"],
                   "row": ["chlorpyrifos"], "note": ["67% of 26 or of 29 samples?"]}).to_csv(
         tmp_path / "data/lit/extraction/adjudication.csv", index=False)
     runner().main(["draw"], root=tmp_path)
     un = pd.read_excel(tmp_path / "outputs/lit/author_check_workbook.xlsx", sheet_name="unresolved", dtype=str)
     text = " ".join(un.astype(str).to_numpy().ravel())
-    assert rows.loc[3, "row_id"] in text and "detection_frequency" in text
+    assert rows.loc[u, "row_id"] in text and "detection_frequency" in text
     assert "67% of 26 or of 29" in text
     assert "Table 2 unclear" in text  # verification points still listed
 
@@ -137,16 +146,17 @@ def test_a_point_unresolved_twice_is_asked_once(tmp_path):
     """Task 16: a cell left unresolved by the full-text adjudicator and again by the verification adjudicator is one
     question for the author, carrying both notes."""
     rows = big_rows()
-    rows.loc[3, "n_samples"] = "unresolved"
+    u = unsampled_index(tmp_path, rows)
+    rows.loc[u, "n_samples"] = "unresolved"
     setup(tmp_path, rows)
-    pd.DataFrame({"id": ["V0001"], "key": [rows.loc[3, "key"]], "row_id": [rows.loc[3, "row_id"]],
+    pd.DataFrame({"id": ["V0001"], "key": [rows.loc[u, "key"]], "row_id": [rows.loc[u, "row_id"]],
                   "field": ["n_samples"], "note": ["11 in abstract, 30 in tables"]}).to_csv(
         tmp_path / "data/lit/verification/unresolved.csv", index=False)
-    pd.DataFrame({"key": [rows.loc[3, "key"]], "set": ["search"], "id": ["F0008"], "field": ["n_samples"],
+    pd.DataFrame({"key": [rows.loc[u, "key"]], "set": ["search"], "id": ["F0008"], "field": ["n_samples"],
                   "row": ["x"], "note": ["count unclear"]}).to_csv(tmp_path / "data/lit/extraction/adjudication.csv",
                                                                    index=False)
     runner().main(["draw"], root=tmp_path)
     un = pd.read_excel(tmp_path / "outputs/lit/author_check_workbook.xlsx", sheet_name="unresolved", dtype=str)
-    hit = un[(un["row_id"] == rows.loc[3, "row_id"]) & (un["field"] == "n_samples")]
+    hit = un[(un["row_id"] == rows.loc[u, "row_id"]) & (un["field"] == "n_samples")]
     assert len(hit) == 1
     assert "11 in abstract" in hit.iloc[0]["note"] and "count unclear" in hit.iloc[0]["note"]

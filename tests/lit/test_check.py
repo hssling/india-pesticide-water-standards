@@ -217,7 +217,7 @@ def test_the_word_none_is_a_value_not_a_blank():
 
 
 def test_the_overall_rate_still_applies_when_no_field_qualifies_for_a_redo_on_its_own():
-    optional = list(OPTIONAL_FIELDS)
+    optional = ["detection_frequency", "max_value", "lod_value"]   # the three optional fields this test was built on
     key = _full(60).assign(detection_frequency=[None] * 41 + [40.0] * 19, max_value=[None] * 41 + [0.42] * 19,
                            lod_value=[None] * 41 + [0.01] * 19)   # each applies to 19 rows: below the floor
     ans = key.copy()
@@ -225,11 +225,11 @@ def test_the_overall_rate_still_applies_when_no_field_qualifies_for_a_redo_on_it
     for name in AUTHOR_CHECK_FIELDS:
         if name not in optional:
             ans.loc[0:2, name] = "zzz"                                 # exactly 3 of 60 = 5%: not over, in each of 7 fields
-    rate, _ = error_rate(key, ans)
+    rate, _ = error_rate(key, ans, optional=optional)
     assert rate == pytest.approx((7 * 3 + 3 * 19) / 600) and needs_redo(rate)
-    table = error_rate_by_field(key, ans)
+    table = error_rate_by_field(key, ans, optional=optional)
     assert (table.loc[optional, "rate_applicable"] == 1.0).all() and (table.loc[optional, "n_applicable"] == 19).all()
-    assert set(fields_to_redo(key, ans)) == set(AUTHOR_CHECK_FIELDS)   # the overall rate sends every erring field back
+    assert set(fields_to_redo(key, ans, optional=optional)) == set(AUTHOR_CHECK_FIELDS)   # the overall rate sends every erring field back
 
 
 def test_one_error_in_every_field_is_over_a_one_percent_threshold_in_every_field():

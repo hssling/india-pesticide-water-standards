@@ -38,7 +38,7 @@ THRESHOLD, MIN_APPLICABLE, SEED = 0.05, 20, 32
 INSTRUCTIONS = [
     "Open each paper from its link. Do not look at our extraction.",
     "Sheet rows: for the State, water type and analyte shown, write what the paper reports in each blank column.",
-    "Copy numbers as printed (do not convert units). Write n/a where the paper gives no maximum, detection frequency or LOD.",
+    "Copy numbers as printed (do not convert units). Write n/a where the paper gives no sample count, maximum, unit, detection frequency or LOD.",
     "detected: yes or no. value_unit: as printed (e.g. ug/L, ng/L). sampling_start: the first year sampled.",
     "Sheet exclusions: decision include or exclude; if exclude, reason = one code from the list in docs/prompts/ft_extract.md.",
     "Sheet unresolved: points the adjudicator could not settle; write your reading in the column answer.",
@@ -92,6 +92,8 @@ def draw(root):
                        "decision": "", "reason": ""})
     unresolved = pd.concat([_csv(root / "data/lit/verification/unresolved.csv"), extraction_unresolved(root)],
                            ignore_index=True)
+    if len(unresolved):                        # a sampled row is answered blind in `rows`: its notes would reveal values
+        unresolved = unresolved[~unresolved["row_id"].isin(set(sample["record_id"]))]
     if len(unresolved):                        # one question per cell, with every adjudicator's note on it
         unresolved["note"] = unresolved["note"].fillna("").astype(str)
         unresolved = (unresolved.groupby(["row_id", "field"], sort=False, as_index=False)
