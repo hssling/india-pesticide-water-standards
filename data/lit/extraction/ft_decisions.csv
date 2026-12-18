@@ -1,0 +1,67 @@
+key,set,id,decision1,reason1,decision2,reason2,status,final_decision,final_reason,settled_by
+pmid:40748577,search,F0001,include,"5 of 105 groundwater samples (hand pumps/tube wells, Bagpat, Uttar Pradesh, April 2015) analysed for OC and OP pesticides; Table 3 per-sample values; detection by non-zero value",include,"none: primary measurement of 16 pesticides (organochlorine and organophosphorus) in 5 groundwater samples from hand pumps and tube wells, Bagpat district, Uttar Pradesh, pre-monsoon April 2015",adjudicate,include,,adjudicator
+pmid:39892144,search,F0002,include,"Profenofos below LOD in POCIS deployed in six borewells in Berambadi catchment, Karnataka, April-May 2022; main study is soil dissipation; only one groundwater non-detect sentence, borderline",include,"none: profenofos not detected in groundwater of six borewells (POCIS, 20 April to 24 May 2022, Berambadi catchment, Karnataka); soil and laboratory data not extracted",adjudicate,include,,adjudicator
+pmid:39372611,search,F0003,exclude,no_sampling_year_or_place: sampling year of the 120 pond/canal/river water samples is never stated (only ethics approval date 2022),exclude,"no_sampling_year_or_place: the 120 water samples (ponds, canals and rivers, Bargarh district, Odisha) are described without any sampling year",agreed_exclude,exclude,no_sampling_year_or_place,readers
+pmid:37054870,search,F0004,include,"Surface water (Ganga and tributaries, UP and Bihar, Nov-Dec 2019, n=11) screened for >750 compounds; pesticides listed with detection frequency or Cmax where given in text; supplementary Table S1 not available",include,"none: 24 detected agrochemicals in 11 surface water samples of the Ganga and tributaries, Varanasi to Begusarai, Nov-Dec 2019",agreed_include,include,,readers
+pmid:36741419,search,F0005,include,"Eligible: 60 water samples Sep 2020-Aug 2021 from 15 sites in 4 districts of south Kashmir (J&K); GC-MS/MS; site mean+/-SD in Table 4 (site means not pooled, so central_value left empty; n per water type not stated). Spring/tube-well/tap rows set from site-level <LOD per Table 4 (text on difenoconazole and spiromesifen conflicts slightly with table).",include,"include: field samples of river, tap, spring and tube-well water in South Kashmir (Anantnag, Pulwama, Shopian, Kulgam), Sep 2020 to Aug 2021; State printed only as Kashmir Valley; paper gives site-level means (Table 4) not per-water-type values, so central values left empty; 16 of 26 analytes not detected per text",adjudicate,include,,adjudicator
+pmid:34661836,search,F0006,exclude,"no_sampling_year_or_place: West Bengal (Nadia, North 24 Parganas) stated but the paper never gives the year or dates of sampling (only '48 weeks' and seasons); also tube-well results are given only as averages in text and figures not in text",exclude,"no_sampling_year_or_place: place stated (West Bengal; Nadia and North 24 Parganas) and seasonal sampling over 48 weeks, but the text never gives the year(s) of sampling",agreed_exclude,exclude,no_sampling_year_or_place,readers
+pmid:30109197,search,F0007,include,"Eligible: pond water, 11 villages of Amritsar, Punjab, July 2015-May 2017, 7 pesticides by RP-HPLC; per-sample values in Table 5 (max = largest printed value). Methoxychlor and spiromesifen absent from Table 5 and not stated as ND, so detected=unknown. Total n samples not stated.",include,"include: pond water from eleven sites in Amritsar district, Punjab, sampled Jul 2015 to May 2017; site-season values in Table 5 (mg/L) are not pooled, so central and max values are left empty; carbofuran detection frequency 18.18 percent from the abstract highlights",adjudicate,include,,adjudicator
+pmid:29949845,search,F0008,include,"Eligible: 26 groundwater (13 deep municipal boreholes, 13 private shallow-intermediate tube wells, some hand pumps) and 3 River Ganges samples, Varanasi/Ramnagar, UP, March 2016; 686 compounds screened by LC-QTOF (number of pesticides tested not stated). Only analytes named in text are listed; full pesticide table is in Table S1 (not in text). Groundwater pooled across municipal and private sources.",include,"include: untreated groundwater (municipal and private boreholes, extracted as groundwater_other) and Ganges surface water in Varanasi and Ramnagar, Uttar Pradesh, March 2016; only pesticides named in the text are extracted (the 686-compound screen list is in Table S1, not in the text); pooled detection frequencies not assigned to water types",adjudicate,include,,adjudicator
+pmid:40104587,search,F0009,exclude,"no_quantitative_result: river water screened non-targeted by LC-HRMS; only counts of pesticide compounds given (44/47 before treatment), no concentrations or detection frequencies for named pesticides (details only in supplement); sampling year also not stated",exclude,"no_quantitative_result: LC-HRMS non-targeted screening reports only numbers of compounds (for example pesticides 44 in FT-P-CN, 29 in FT-P-TL+VP3), with no concentration or detection frequency for any pesticide; the study is also a lab-scale floating treatment bed experiment on river water",agreed_exclude,exclude,no_quantitative_result,readers
+doi:10.21203/rs.3.rs-620759/v1,search,F0010,exclude,no_sampling_year_or_place: West Bengal (Nadia; North 24 Parganas) sampled for 48 weeks but the year of sampling is never stated,exclude,"no_sampling_year_or_place: State and districts (West Bengal; Nadia and North 24 Parganas) are given, but the text never states the year(s) of sampling; the 48-week sampling is not dated",agreed_exclude,exclude,no_sampling_year_or_place,readers
+pmid:36211057,search,F0011,exclude,"not_india: surface water and honey sampled in Maha Sarakham province, Thailand",exclude,"not_india: triazole fungicide residues in surface water and honey sampled in Maha Sarakham province, Thailand",agreed_exclude,exclude,not_india,readers
+report:cgwb-1713510444826384404,search,F0012,exclude,no_pesticide_measured: groundwater samples were analysed for inorganic parameters only; pesticides appear only as a BIS drinking-water standard entry (absent; 0.001 mg/L) and in a general remark on contamination sources,exclude,no_pesticide_measured: pesticides appear only as BIS drinking-water standard limits (Pesticides Absent 0.001 mg/L in the standards tables) and in general text on fertilizer and pesticide use; no measured pesticide concentration is reported,agreed_exclude,exclude,no_pesticide_measured,readers
+report:cgwb-17363272771910393216,search,F0013,exclude,"no_pesticide_measured: CGWB annual ground water quality report analyses major ions, nitrate, fluoride and metals; pesticides are mentioned only as a general contamination source with no measurement",exclude,no_pesticide_measured: the CGWB national groundwater chemistry report mentions pesticides only as a general cause of groundwater decline (no pesticide analysed),agreed_exclude,exclude,no_pesticide_measured,readers
+report:cgwb-173951023952337139,search,F0014,exclude,"no_pesticide_measured: CGWB annual ground water quality report analyses major ions, nitrate, fluoride and metals; pesticides are mentioned only as a general contamination source with no measurement",exclude,no_pesticide_measured: the CGWB national groundwater chemistry report mentions pesticides only as a general cause of groundwater decline (no pesticide analysed),agreed_exclude,exclude,no_pesticide_measured,readers
+report:cgwb-17085972751866045338,search,F0015,exclude,no_pesticide_measured (pesticides appear only as a BIS IS 10500 limit and a general statement; no pesticide analysis reported),exclude,"no_pesticide_measured: the only pesticide entry is a drinking-water standard row (Absent, 0.001 mg/L) in the criteria table; no pesticide concentration or detection was reported for any water sample",agreed_exclude,exclude,no_pesticide_measured,readers
+report:cgwb-17091922641670497393,search,F0016,exclude,no_pesticide_measured (pesticides appear only as a BIS IS 10500 limit and a general statement; no pesticide analysis reported),exclude,"no_pesticide_measured: the only pesticide entry is a drinking-water standard row (Absent, 0.001 mg/L) in the criteria table; no pesticide concentration or detection was reported for any water sample",agreed_exclude,exclude,no_pesticide_measured,readers
+report:cgwb-download-1722,search,F0017,exclude,no_pesticide_measured (pesticides appear only as a BIS IS 10500 limit and a general statement; no pesticide analysis reported),exclude,"no_pesticide_measured: the only pesticide entry is a drinking-water standard row (Absent, 0.001 mg/L) in the criteria table; no pesticide concentration or detection was reported for any water sample",agreed_exclude,exclude,no_pesticide_measured,readers
+pmid:43013332,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:42575187,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:42162489,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:41411790,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:40261457,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:39824274,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:37581825,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:36822433,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:36460110,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:35917068,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:35609655,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:35290586,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:35151754,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:34796443,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:33877372,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:33647625,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:33621901,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:33388674,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:33038633,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:32409992,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:32062276,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:31382184,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:31340424,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:29751247,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:27503054,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:25910721,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:26563062,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:24659603,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:21800068,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:21409364,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:21409358,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:20967504,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:20120480,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:21117431,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:18472552,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:18288582,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:17530432,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:17406996,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:17016752,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:16957856,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:16649621,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:16183122,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:15922807,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:15768514,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:15607785,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:15473547,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:12108591,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+pmid:12053256,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code
+doi:10.1016/s0167-8809(00)00219-x,search,,,,,,not_obtained,exclude,full_text_not_retrieved,code

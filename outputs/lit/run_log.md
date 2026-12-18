@@ -27,3 +27,12 @@ Prompts frozen at commit 2b0e5e5 (18 December 2026), before any record was retri
   obtained. OpenAlex: 43 of the 49 closed access, 6 open access on sites that refused the automated download.
 - DEV-8 (author's decision): the author downloads what institutional access allows into data_raw/lit/author_pdfs/, named as
   in outputs/lit/fulltext_needed.csv; round 2 is run with --author-pdfs.
+
+## Full-text extraction, round 1 (Task 9), 18 December 2026
+
+- 17 full texts (11 papers obtained openly, 6 CGWB reports), ids F0001-F0017; pass 1 sonnet, pass 2 haiku, blind to each other.
+- First collect: 78 rows of pass 2 F0005 rejected (State 'Kashmir Valley'); the same reader fixed it to 'Jammu and Kashmir'; collect then clean.
+- Decisions agreed on all 17 (include/exclude): 6 include, 11 exclude (no_pesticide_measured 6 = all CGWB reports, no_sampling_year_or_place 3, no_quantitative_result 1, not_india 1).
+- Rows agreed for 1 paper (F0004, 24 rows); 5 papers adjudicated (sonnet): 144 rows. Total 168 rows.
+- 4 cells left `unresolved` by the adjudicator (detection_frequency: F0008 x3 denominator 26 vs 29; F0001 p,p'-DDE text vs table) -> author.
+- 49 papers not obtained -> full_text_not_retrieved until the author's PDFs (DEV-8) arrive.
