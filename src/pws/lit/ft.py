@@ -49,13 +49,28 @@ def _states_in(label) -> list[str | None]:
     return [state_of(p) for p in parts] or [None]
 
 
+def _refuse_split_block(rest: list[str], header: str, name: str) -> None:
+    """A blank line ends a block only if what follows is not more of its rows: the next non-blank line with as many CSV
+    cells as the header (final review I5) means the block was split, and silently keeping the first part loses rows."""
+    width = len(next(csv.reader([header])))
+    for line in rest:
+        s = line.strip()
+        if not s:
+            continue
+        if s.startswith("```") or s in ("DECISION", "ROWS", "NOTES", "VALUES", "SAME_SAMPLES"):
+            return
+        if width > 1 and len(next(csv.reader([s]))) == width:
+            raise ValueError(f"block {name} is split by a blank line: rows follow it")
+        return
+
+
 def _block(text: str, name: str) -> list[list[str]] | None:
     """The CSV lines that follow a line reading exactly `name`, up to a blank line, a fence or the next block name."""
     lines = text.replace("\r\n", "\n").split("\n")
     for i, line in enumerate(lines):
         if line.strip() == name:
             body = []
-            for nxt in lines[i + 1:]:
+            for j, nxt in enumerate(lines[i + 1:], start=i + 1):
                 s = nxt.strip()
                 if s.startswith("```"):
                     if body:
@@ -63,6 +78,8 @@ def _block(text: str, name: str) -> list[list[str]] | None:
                     continue
                 if not s or s in ("DECISION", "ROWS", "NOTES", "VALUES", "SAME_SAMPLES"):
                     if body:
+                        if not s:
+                            _refuse_split_block(lines[j + 1:], body[0], name)
                         break
                     continue
                 body.append(nxt)

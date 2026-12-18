@@ -64,3 +64,29 @@ def test_i1_sampled_rows_never_appear_in_the_unresolved_sheet(tmp_path):
     un = pd.read_excel(tmp_path / "outputs/lit/author_check_workbook.xlsx", sheet_name="unresolved", dtype=str)
     assert sampled not in set(un.get("row_id", pd.Series(dtype=str)))
     assert "8.8" not in " ".join(un.astype(str).to_numpy().ravel())
+
+
+def test_i2_body_level_tables_and_paragraphs_kept_beside_sections():
+    from pws.lit.fulltext import sections
+    xml = ("<article><front><article-meta><title-group><article-title>T</article-title></title-group></article-meta>"
+           "</front><body><sec><title>Methods</title><p>water sampled</p></sec><p>Direct paragraph 4.4</p>"
+           "<table-wrap><table><tr><td>DDT 9.9</td></tr></table></table-wrap></body></article>")
+    text = sections(xml)
+    assert "water sampled" in text and "Direct paragraph 4.4" in text and "DDT 9.9" in text
+
+
+def test_i5_a_blank_line_inside_a_block_is_refused_not_truncated():
+    import pytest
+    from pws.lit.ft import _block
+    reply = "ROWS\na,b,c\n1,2,3\n\n4,5,6\n"
+    with pytest.raises(ValueError):
+        _block(reply, "ROWS")
+    ok = "ROWS\na,b,c\n1,2,3\n\nNOTES\nfield,row,note\n"
+    assert _block(ok, "ROWS") == [["a", "b", "c"], ["1", "2", "3"]]
+    prose = "ROWS\na,b,c\n1,2,3\n\nThat is all.\n"
+    assert _block(prose, "ROWS") == [["a", "b", "c"], ["1", "2", "3"]]
+
+
+def test_i5_blank_lines_before_the_header_are_still_skipped():
+    from pws.lit.ft import _block
+    assert _block("ROWS\n\na,b\n1,2\n\nNOTES\n", "ROWS") == [["a", "b"], ["1", "2"]]

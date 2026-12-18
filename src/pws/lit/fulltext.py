@@ -44,7 +44,12 @@ def sections(xml):
         secs = body.findall("sec")
         if not secs:
             out.append(_text(body))
-        for sec in secs:
+        for sec in (list(body) if secs else []):      # every child: a body-level <p> or table sits beside the <sec>s
+            if sec.tag != "sec":
+                text = _text(sec)
+                if text.strip():
+                    out.append(text)
+                continue
             head = sec.find("title")
             name = _text(head) if head is not None else ""
             if DROP.match(name):
