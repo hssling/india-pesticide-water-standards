@@ -28,3 +28,32 @@ non-goals for a new layer only: it adds published measurements (water data) and 
 word "exposure" in its framing (never an intake, dose or risk estimate). The v1 rule "no water-quality data" and v1's wording rule
 still govern questions 1 to 4; v1 outputs are unchanged and are read, not recomputed. Approaches considered and the author's
 decisions are in the design document (approved 18 December 2026).
+
+## DEV-4 (18 December 2026): a title-and-abstract disagreement goes to full text, not to the adjudicator
+
+Results seen: no (written before any record was retrieved). Plan v0.2 has a fresh adjudicator see both readings. At title and
+abstract, a record that either reader includes goes to full text, where both readers read it again and the adjudicator settles
+any disagreement there. Nothing a reader kept is dropped before the adjudicator could see it; the cost is more full-text reads.
+A record both readers exclude is excluded, except that a double exclusion where either reader gave `review` is routed to
+reference chasing (DEV-6).
+
+## DEV-5 (18 December 2026): agency reports enter at full text
+
+Results seen: no. The hand search lists Central Ground Water Board and Central Pollution Control Board reports. A report
+qualifies only if it is a digital PDF (a text layer on at least 80% of pages; no OCR) whose text names at least one term of the
+registered pesticide list (checked by code). Reports have no abstract to screen, so a qualifying report goes straight to the two
+full-text readers and the adjudicator, under the same eligibility codes as every paper.
+
+## DEV-6 (18 December 2026): reference chasing uses OpenAlex reference lists
+
+Results seen: no. Plan v0.2 requires one level of backward reference chasing from every included study and every review. The
+references are taken from each source's OpenAlex record (`referenced_works`), one uniform route for papers read from XML or PDF.
+A reference with no PMID or DOI in OpenAlex cannot be screened and is counted, not chased. Records found by chasing go through
+both readers at title and abstract and at full text, and are not chased further.
+
+## DEV-7 (18 December 2026): verification disagreements are settled by the adjudicator
+
+Results seen: no. Plan v0.2 has every value field re-read by a separate verifier but does not say what settles a disagreement
+between the verifier and the reconciled extraction. A fresh adjudicator (`claude-sonnet-5-5`) reads the paper and settles each
+disagreeing field; every change is logged with its before and after values in `data/lit/verification/corrections.csv`. A row
+the verifier finds missing is added only by the adjudicator. A point the adjudicator cannot settle goes to the author check.
