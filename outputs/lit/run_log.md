@@ -36,3 +36,10 @@ Prompts frozen at commit 2b0e5e5 (18 December 2026), before any record was retri
 - Rows agreed for 1 paper (F0004, 24 rows); 5 papers adjudicated (sonnet): 144 rows. Total 168 rows.
 - 4 cells left `unresolved` by the adjudicator (detection_frequency: F0008 x3 denominator 26 vs 29; F0001 p,p'-DDE text vs table) -> author.
 - 49 papers not obtained -> full_text_not_retrieved until the author's PDFs (DEV-8) arrive.
+
+## Author PDFs (DEV-8) and open-access re-check, 18 December 2026
+
+- Author supplied 29 PDFs (27 papers; 2 duplicate copies). Saved under author-year names; mapped to keys by first author and a title check (all 29 titles matched); map in data_raw/lit/author_pdfs_map.csv (not committed).
+- pmid:34796443 is a correction notice (author-name fix only); its original article is pmid:34661836 (F0006).
+- Two scans (pmid:12053256, pmid:15768514) read by Tesseract OCR, at the rotation giving the most readable text (a sideways landscape table).
+- 22 papers still missing. Re-checked on Unpaywall and the Semantic Scholar open-access index (generic client email, no personal data): 19 have no open copy; 3 have one (pmid:31382184 publisher PDF, ScienceDirect; pmid:35151754 and pmid:39824274 SSRN preprints, submitted version) but every host refused automated download (HTTP 403). Google Scholar not queried (automated queries are against its terms).
