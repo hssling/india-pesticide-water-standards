@@ -49,9 +49,13 @@ def _norm(name) -> str:
     text = re.sub(r"\b2,4'-", "o,p'-", text)
     text = re.sub(r"\b(p|o)p'-", lambda m: f"{m[1]},p'-", text)
     text = re.sub(r"\b(p|o),p-", lambda m: f"{m[1]},p'-", text)
+    text = re.sub(r"\b(p|o)p-(?=dd[dte]\b)", lambda m: f"{m[1]},p'-", text)        # pp-DDT, op-DDE
+    text = re.sub(r"\b4,4-(?=dd[dte]\b)", "p,p'-", text)                             # 4,4-DDE
+    text = re.sub(r"\b2,4-(?=dd[dte]\b)", "o,p'-", text)                             # 2,4-DDE (never 2,4-D)
+    text = text.replace("endosulphan", "endosulfan")
     text = " ".join(text.split())
     text = re.sub(r"\s*-\s*", "-", text)
-    text = re.sub(r"^σ-?", "σ", text)
+    text = re.sub(r"^σ[\s-]*", "σ", text)
     for greek in ("alpha", "beta", "gamma", "delta"):
         text = re.sub(rf"\b{greek} (hch|endosulfan)\b", rf"{greek}-\1", text)
     m = re.fullmatch(r"(.+?)\s*\(total\)", text) or re.fullmatch(r"(.+?) total", text)
@@ -89,13 +93,43 @@ def _row_of(parent: str) -> str | None:
     return rows[0] if len(rows) == 1 else None       # a parent spread over several rows (HCH) has no single row
 
 
+def _variants(key: str) -> list[str]:
+    """Spellings of the same name tried when the name as written is unknown (DEV-10): a trailing parenthetical gloss
+    dropped ("endosulfan sulfate (endo-so4)"), a plural s dropped ("σhchs"), and a leading t- or σ read as total."""
+    out = [key]
+    bare = re.sub(r"\s*\([^()]*\)\s*$", "", key).strip()
+    for k in (bare,):
+        if k and k not in out:
+            out.append(k)
+    for k in list(out):
+        for v in (re.sub(r"s$", "", k) if len(k) > 4 else k,
+                  re.sub(r"^t-", "total ", k), re.sub(r"^σ", "total ", k)):
+            if v not in out:
+                out.append(v)
+    for k in list(out):
+        v = re.sub(r"s$", "", k) if len(k) > 4 else k
+        if v not in out:
+            out.append(v)
+    return out
+
+
 def resolve_analyte(name) -> AnalyteMatch:
+    first = _resolve_one(name, _norm(name))
+    if first.kind != "unmatched":
+        return first
+    for key in _variants(_norm(name))[1:]:
+        m = _resolve_one(name, key)
+        if m.kind != "unmatched":
+            return m
+    return first
+
+
+def _resolve_one(name, key) -> AnalyteMatch:
     aliases, synonyms, v1_aliases, _, _, cov = _tables()
-    key = _norm(name)
     if key in aliases.index:
         a = aliases.loc[key]
         return AnalyteMatch(str(name), a["parent_key"] or None, a["kind"], a["is10500_row"] or None)
-    parent = resolve(name, synonyms, v1_aliases) or resolve(key, synonyms, v1_aliases)
+    parent = (resolve(name, synonyms, v1_aliases) if key == _norm(name) else None) or resolve(key, synonyms, v1_aliases)
     if parent is None:
         if key in set(cov["active_key"].str.casefold()):
             parent = key

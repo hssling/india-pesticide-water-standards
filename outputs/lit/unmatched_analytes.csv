@@ -1,0 +1,165 @@
+row_id,study_id,state,water_type,analyte_reported,kind,issue
+pmid:37054870|multiple|surface|monuron,pmid:37054870,multiple,surface,monuron,unmatched,
+pmid:36741419|Jammu & Kashmir|surface|dimethoate,pmid:36741419,Jammu and Kashmir,surface,Dimethoate,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|chlorpyrifos,pmid:36741419,Jammu and Kashmir,surface,Chlorpyrifos,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|myclobutanil,pmid:36741419,Jammu and Kashmir,surface,Myclobutanil,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|tebuconazole,pmid:36741419,Jammu and Kashmir,surface,Tebuconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|flusilazole,pmid:36741419,Jammu and Kashmir,surface,Flusilazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|difenoconazole,pmid:36741419,Jammu and Kashmir,surface,Difenoconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|hexaconazole,pmid:36741419,Jammu and Kashmir,surface,Hexaconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|spiromesifen,pmid:36741419,Jammu and Kashmir,surface,Spiromesifen,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|fenazaquin,pmid:36741419,Jammu and Kashmir,surface,Fenazaquin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|quinalphos,pmid:36741419,Jammu and Kashmir,surface,Quinalphos,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|mancozeb,pmid:36741419,Jammu and Kashmir,surface,Mancozeb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|propineb,pmid:36741419,Jammu and Kashmir,surface,Propineb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|zineb,pmid:36741419,Jammu and Kashmir,surface,Zineb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|captan,pmid:36741419,Jammu and Kashmir,surface,Captan,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|dodine,pmid:36741419,Jammu and Kashmir,surface,Dodine,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|ziram,pmid:36741419,Jammu and Kashmir,surface,Ziram,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|dithianon,pmid:36741419,Jammu and Kashmir,surface,Dithianon,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|trifloxystrobin,pmid:36741419,Jammu and Kashmir,surface,Trifloxystrobin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|hexythiazox,pmid:36741419,Jammu and Kashmir,surface,Hexythiazox,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|chlorothalonil,pmid:36741419,Jammu and Kashmir,surface,Chlorothalonil,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|metiram,pmid:36741419,Jammu and Kashmir,surface,Metiram,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|pyraclostrobin,pmid:36741419,Jammu and Kashmir,surface,Pyraclostrobin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|carbendazim,pmid:36741419,Jammu and Kashmir,surface,Carbendazim,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|copper oxychloride,pmid:36741419,Jammu and Kashmir,surface,Copper oxychloride,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|thiacloprid,pmid:36741419,Jammu and Kashmir,surface,Thiacloprid,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|surface|carbofuran,pmid:36741419,Jammu and Kashmir,surface,Carbofuran,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|dimethoate,pmid:36741419,Jammu and Kashmir,groundwater_other,Dimethoate,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|chlorpyrifos,pmid:36741419,Jammu and Kashmir,groundwater_other,Chlorpyrifos,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|myclobutanil,pmid:36741419,Jammu and Kashmir,groundwater_other,Myclobutanil,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|tebuconazole,pmid:36741419,Jammu and Kashmir,groundwater_other,Tebuconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|flusilazole,pmid:36741419,Jammu and Kashmir,groundwater_other,Flusilazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|difenoconazole,pmid:36741419,Jammu and Kashmir,groundwater_other,Difenoconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|hexaconazole,pmid:36741419,Jammu and Kashmir,groundwater_other,Hexaconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|spiromesifen,pmid:36741419,Jammu and Kashmir,groundwater_other,Spiromesifen,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|fenazaquin,pmid:36741419,Jammu and Kashmir,groundwater_other,Fenazaquin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|quinalphos,pmid:36741419,Jammu and Kashmir,groundwater_other,Quinalphos,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|mancozeb,pmid:36741419,Jammu and Kashmir,groundwater_other,Mancozeb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|propineb,pmid:36741419,Jammu and Kashmir,groundwater_other,Propineb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|zineb,pmid:36741419,Jammu and Kashmir,groundwater_other,Zineb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|captan,pmid:36741419,Jammu and Kashmir,groundwater_other,Captan,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|dodine,pmid:36741419,Jammu and Kashmir,groundwater_other,Dodine,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|ziram,pmid:36741419,Jammu and Kashmir,groundwater_other,Ziram,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|dithianon,pmid:36741419,Jammu and Kashmir,groundwater_other,Dithianon,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|trifloxystrobin,pmid:36741419,Jammu and Kashmir,groundwater_other,Trifloxystrobin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|hexythiazox,pmid:36741419,Jammu and Kashmir,groundwater_other,Hexythiazox,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|chlorothalonil,pmid:36741419,Jammu and Kashmir,groundwater_other,Chlorothalonil,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|metiram,pmid:36741419,Jammu and Kashmir,groundwater_other,Metiram,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|pyraclostrobin,pmid:36741419,Jammu and Kashmir,groundwater_other,Pyraclostrobin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|carbendazim,pmid:36741419,Jammu and Kashmir,groundwater_other,Carbendazim,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|copper oxychloride,pmid:36741419,Jammu and Kashmir,groundwater_other,Copper oxychloride,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|thiacloprid,pmid:36741419,Jammu and Kashmir,groundwater_other,Thiacloprid,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|groundwater_other|carbofuran,pmid:36741419,Jammu and Kashmir,groundwater_other,Carbofuran,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|dimethoate,pmid:36741419,Jammu and Kashmir,handpump_borewell,Dimethoate,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|chlorpyrifos,pmid:36741419,Jammu and Kashmir,handpump_borewell,Chlorpyrifos,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|myclobutanil,pmid:36741419,Jammu and Kashmir,handpump_borewell,Myclobutanil,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|tebuconazole,pmid:36741419,Jammu and Kashmir,handpump_borewell,Tebuconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|flusilazole,pmid:36741419,Jammu and Kashmir,handpump_borewell,Flusilazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|difenoconazole,pmid:36741419,Jammu and Kashmir,handpump_borewell,Difenoconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|hexaconazole,pmid:36741419,Jammu and Kashmir,handpump_borewell,Hexaconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|spiromesifen,pmid:36741419,Jammu and Kashmir,handpump_borewell,Spiromesifen,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|fenazaquin,pmid:36741419,Jammu and Kashmir,handpump_borewell,Fenazaquin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|quinalphos,pmid:36741419,Jammu and Kashmir,handpump_borewell,Quinalphos,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|mancozeb,pmid:36741419,Jammu and Kashmir,handpump_borewell,Mancozeb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|propineb,pmid:36741419,Jammu and Kashmir,handpump_borewell,Propineb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|zineb,pmid:36741419,Jammu and Kashmir,handpump_borewell,Zineb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|captan,pmid:36741419,Jammu and Kashmir,handpump_borewell,Captan,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|dodine,pmid:36741419,Jammu and Kashmir,handpump_borewell,Dodine,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|ziram,pmid:36741419,Jammu and Kashmir,handpump_borewell,Ziram,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|dithianon,pmid:36741419,Jammu and Kashmir,handpump_borewell,Dithianon,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|trifloxystrobin,pmid:36741419,Jammu and Kashmir,handpump_borewell,Trifloxystrobin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|hexythiazox,pmid:36741419,Jammu and Kashmir,handpump_borewell,Hexythiazox,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|chlorothalonil,pmid:36741419,Jammu and Kashmir,handpump_borewell,Chlorothalonil,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|metiram,pmid:36741419,Jammu and Kashmir,handpump_borewell,Metiram,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|pyraclostrobin,pmid:36741419,Jammu and Kashmir,handpump_borewell,Pyraclostrobin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|carbendazim,pmid:36741419,Jammu and Kashmir,handpump_borewell,Carbendazim,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|copper oxychloride,pmid:36741419,Jammu and Kashmir,handpump_borewell,Copper oxychloride,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|thiacloprid,pmid:36741419,Jammu and Kashmir,handpump_borewell,Thiacloprid,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|handpump_borewell|carbofuran,pmid:36741419,Jammu and Kashmir,handpump_borewell,Carbofuran,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|dimethoate,pmid:36741419,Jammu and Kashmir,tap,Dimethoate,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|chlorpyrifos,pmid:36741419,Jammu and Kashmir,tap,Chlorpyrifos,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|myclobutanil,pmid:36741419,Jammu and Kashmir,tap,Myclobutanil,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|tebuconazole,pmid:36741419,Jammu and Kashmir,tap,Tebuconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|flusilazole,pmid:36741419,Jammu and Kashmir,tap,Flusilazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|difenoconazole,pmid:36741419,Jammu and Kashmir,tap,Difenoconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|hexaconazole,pmid:36741419,Jammu and Kashmir,tap,Hexaconazole,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|spiromesifen,pmid:36741419,Jammu and Kashmir,tap,Spiromesifen,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|fenazaquin,pmid:36741419,Jammu and Kashmir,tap,Fenazaquin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|quinalphos,pmid:36741419,Jammu and Kashmir,tap,Quinalphos,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|mancozeb,pmid:36741419,Jammu and Kashmir,tap,Mancozeb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|propineb,pmid:36741419,Jammu and Kashmir,tap,Propineb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|zineb,pmid:36741419,Jammu and Kashmir,tap,Zineb,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|captan,pmid:36741419,Jammu and Kashmir,tap,Captan,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|dodine,pmid:36741419,Jammu and Kashmir,tap,Dodine,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|ziram,pmid:36741419,Jammu and Kashmir,tap,Ziram,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|dithianon,pmid:36741419,Jammu and Kashmir,tap,Dithianon,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|trifloxystrobin,pmid:36741419,Jammu and Kashmir,tap,Trifloxystrobin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|hexythiazox,pmid:36741419,Jammu and Kashmir,tap,Hexythiazox,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|chlorothalonil,pmid:36741419,Jammu and Kashmir,tap,Chlorothalonil,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|metiram,pmid:36741419,Jammu and Kashmir,tap,Metiram,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|pyraclostrobin,pmid:36741419,Jammu and Kashmir,tap,Pyraclostrobin,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|carbendazim,pmid:36741419,Jammu and Kashmir,tap,Carbendazim,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|copper oxychloride,pmid:36741419,Jammu and Kashmir,tap,Copper oxychloride,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|thiacloprid,pmid:36741419,Jammu and Kashmir,tap,Thiacloprid,parent,lod_unparsed
+pmid:36741419|Jammu & Kashmir|tap|carbofuran,pmid:36741419,Jammu and Kashmir,tap,Carbofuran,parent,lod_unparsed
+pmid:30109197|Punjab|surface|methoxychlor,pmid:30109197,Punjab,surface,Methoxychlor,unmatched,lod_unparsed
+pmid:30109197|Punjab|surface|spiromesifen,pmid:30109197,Punjab,surface,Spiromesifen,parent,lod_unparsed
+pmid:29949845|Uttar Pradesh|handpump_borewell|phenoxyacetic acid,pmid:29949845,Uttar Pradesh,handpump_borewell,phenoxyacetic acid,unmatched,
+pmid:29949845|Uttar Pradesh|handpump_borewell|2-phenoxypropionic acid,pmid:29949845,Uttar Pradesh,handpump_borewell,2-phenoxypropionic acid,unmatched,
+pmid:29949845|Uttar Pradesh|handpump_borewell|4-chlorophenoxyacetic acid,pmid:29949845,Uttar Pradesh,handpump_borewell,4-chlorophenoxyacetic acid,unmatched,
+pmid:29949845|Uttar Pradesh|surface|phenoxyacetic acid,pmid:29949845,Uttar Pradesh,surface,phenoxyacetic acid,unmatched,
+pmid:29949845|Uttar Pradesh|surface|2-phenoxypropionic acid,pmid:29949845,Uttar Pradesh,surface,2-phenoxypropionic acid,unmatched,
+pmid:29949845|Uttar Pradesh|surface|4-chlorophenoxyacetic acid,pmid:29949845,Uttar Pradesh,surface,4-chlorophenoxyacetic acid,unmatched,
+pmid:32409992|Uttar Pradesh|surface|2-pentylphenol,pmid:32409992,Uttar Pradesh,surface,2-Pentylphenol,unmatched,
+pmid:32409992|Uttar Pradesh|surface|imazaquin,pmid:32409992,Uttar Pradesh,surface,Imazaquin,unmatched,
+pmid:27503054|multiple|surface|total aldrin (sum aldrin),pmid:27503054,multiple,surface,total aldrin (sum aldrin),unmatched,
+pmid:27503054|West Bengal|surface|total aldrin (sum aldrin),pmid:27503054,West Bengal,surface,total aldrin (sum aldrin),unmatched,
+pmid:27503054|multiple|surface|total ocps (sum ocp),pmid:27503054,multiple,surface,total OCPs (sum OCP),class_total,
+pmid:27503054|West Bengal|surface|total ocps (sum ocp),pmid:27503054,West Bengal,surface,total OCPs (sum OCP),class_total,
+pmid:21800068|Tamil Nadu|surface|hcb,pmid:21800068,Tamil Nadu,surface,HCB,unmatched,
+pmid:21800068|Tamil Nadu|surface|mirex,pmid:21800068,Tamil Nadu,surface,mirex,unmatched,
+pmid:21800068|Tamil Nadu|surface|total other ocp,pmid:21800068,Tamil Nadu,surface,ΣOther OCP,class_total,
+pmid:21800068|Tamil Nadu|surface|total ocp,pmid:21800068,Tamil Nadu,surface,ΣOCP,class_total,
+pmid:18288582|Uttar Pradesh|surface|hcb,pmid:18288582,Uttar Pradesh,surface,HCB,unmatched,
+pmid:18288582|Uttar Pradesh|surface|methoxychlor,pmid:18288582,Uttar Pradesh,surface,Methoxychlor,unmatched,
+pmid:18288582|Uttar Pradesh|surface|σocps,pmid:18288582,Uttar Pradesh,surface,ΣOCPs,class_total,
+pmid:16957856|Uttar Pradesh|surface|hcb,pmid:16957856,Uttar Pradesh,surface,HCB,unmatched,
+pmid:16957856|Uttar Pradesh|surface|methoxychlor,pmid:16957856,Uttar Pradesh,surface,Methoxychlor,unmatched,
+pmid:16957856|Uttar Pradesh|surface|σ ocps,pmid:16957856,Uttar Pradesh,surface,Σ OCPs,class_total,
+pmid:15768514|Uttar Pradesh|dug_well|hcb,pmid:15768514,Uttar Pradesh,dug_well,HCB,unmatched,
+pmid:15768514|Uttar Pradesh|dug_well|methoxychlor,pmid:15768514,Uttar Pradesh,dug_well,Methoxychlor,unmatched,
+pmid:15768514|Uttar Pradesh|dug_well|σ ocps,pmid:15768514,Uttar Pradesh,dug_well,Σ OCPs,class_total,
+pmid:15768514|Uttar Pradesh|handpump_borewell|hcb,pmid:15768514,Uttar Pradesh,handpump_borewell,HCB,unmatched,
+pmid:15768514|Uttar Pradesh|handpump_borewell|methoxychlor,pmid:15768514,Uttar Pradesh,handpump_borewell,Methoxychlor,unmatched,
+pmid:15768514|Uttar Pradesh|handpump_borewell|σ ocps,pmid:15768514,Uttar Pradesh,handpump_borewell,Σ OCPs,class_total,
+pmid:12053256|Rajasthan|surface|pesticide residues (not itemised),pmid:12053256,Rajasthan,surface,pesticide residues (not itemised),class_total,
+pmid:35151754|multiple|surface|diethofencarb,pmid:35151754,multiple,surface,diethofencarb,unmatched,
+pmid:35151754|multiple|surface|flumorph,pmid:35151754,multiple,surface,flumorph,unmatched,
+pmid:35151754|multiple|surface|oxadixyl,pmid:35151754,multiple,surface,oxadixyl,unmatched,
+pmid:35151754|multiple|surface|imazamethabenz-methyl,pmid:35151754,multiple,surface,imazamethabenz-methyl,unmatched,
+pmid:35151754|multiple|surface|allyxycarb,pmid:35151754,multiple,surface,allyxycarb,unmatched,
+pmid:35151754|multiple|surface|eptc,pmid:35151754,multiple,surface,EPTC,unmatched,
+pmid:35151754|multiple|surface|pirimosphos-ethyl,pmid:35151754,multiple,surface,pirimosphos-ethyl,unmatched,
+pmid:35151754|multiple|surface|furan tebufenozide,pmid:35151754,multiple,surface,furan tebufenozide,unmatched,
+pmid:35151754|multiple|surface|phosglycin,pmid:35151754,multiple,surface,phosglycin,unmatched,
+pmid:35151754|multiple|surface|tepraloxydim,pmid:35151754,multiple,surface,tepraloxydim,unmatched,
+pmid:35151754|multiple|surface|deet,pmid:35151754,multiple,surface,DEET,unmatched,
+pmid:35151754|multiple|surface|mipafox,pmid:35151754,multiple,surface,mipafox,unmatched,
+pmid:35151754|multiple|surface|isopropalin,pmid:35151754,multiple,surface,isopropalin,unmatched,
+pmid:35151754|multiple|surface|strychnine,pmid:35151754,multiple,surface,strychnine,unmatched,
+pmid:35151754|multiple|handpump_borewell|strychnine,pmid:35151754,multiple,handpump_borewell,strychnine,unmatched,
+pmid:25910721|Gujarat|dug_well|methoxychlor,pmid:25910721,Gujarat,dug_well,Methoxychlor,unmatched,
+pmid:25910721|Gujarat|handpump_borewell|methoxychlor,pmid:25910721,Gujarat,handpump_borewell,Methoxychlor,unmatched,
+pmid:25910721|Gujarat|groundwater_other|methoxychlor,pmid:25910721,Gujarat,groundwater_other,Methoxychlor,unmatched,
+pmid:25910721|Gujarat|surface|methoxychlor,pmid:25910721,Gujarat,surface,Methoxychlor,unmatched,
+pmid:32409992|Uttar Pradesh|surface|chloridazon-desphenyl-methyl,pmid:32409992,Uttar Pradesh,surface,Chloridazon-desphenyl-methyl,unmatched,
+"pmid:33038633|multiple|handpump_borewell|2,6-dichlorobenzamide",pmid:33038633,multiple,handpump_borewell,"2,6-Dichlorobenzamide",unmatched,
+pmid:33038633|multiple|handpump_borewell|fenuron,pmid:33038633,multiple,handpump_borewell,Fenuron,unmatched,
+pmid:33038633|multiple|handpump_borewell|monuron,pmid:33038633,multiple,handpump_borewell,Monuron,unmatched,
+pmid:33038633|multiple|handpump_borewell|bromoxynil,pmid:33038633,multiple,handpump_borewell,Bromoxynil,unmatched,
+pmid:33038633|multiple|handpump_borewell|cycluron,pmid:33038633,multiple,handpump_borewell,Cycluron,unmatched,
+pmid:33038633|multiple|handpump_borewell|cyprodinil,pmid:33038633,multiple,handpump_borewell,Cyprodinil,unmatched,
+pmid:33038633|multiple|handpump_borewell|haloxyfop-methyl,pmid:33038633,multiple,handpump_borewell,Haloxyfop-methyl,unmatched,
+pmid:33038633|multiple|handpump_borewell|phenoxyacetic acid,pmid:33038633,multiple,handpump_borewell,Phenoxyacetic acid,unmatched,

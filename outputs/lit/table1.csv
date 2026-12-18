@@ -1,0 +1,13 @@
+regime,state,n_keys,n_families
+is10500,named_limit,11,9
+is10500,not_covered,335,332
+who,excluded,6,5
+who,guideline_value,13,11
+who,health_based_value_only,7,5
+who,no_value_established,7,7
+who,not_covered,313,313
+overlap,named_and_who_excluded_or_no_value,1,1
+overlap,named_and_who_guideline_value,7,5
+overlap,named_and_who_other,3,3
+overlap,neither,311,311
+overlap,who_assessed_not_named,24,21

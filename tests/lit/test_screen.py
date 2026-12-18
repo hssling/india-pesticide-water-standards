@@ -38,11 +38,11 @@ def test_decisions_are_refused_if_any_record_is_missing_repeated_or_unclear(tmp_
         collect(tmp_path, ["E0001", "E0002"])
 
 
-# D-4 (final review I-4): `collect` is the only reader of the pass CSVs, so it must carry the reason through; otherwise
-# `ta_route` never sees a poisoning reason and every double exclusion is dropped without adjudication.
+# `collect` is the only reader of the pass CSVs, so it must carry the reason through; otherwise `ta_route` never sees a
+# `review` code and a review's references are never chased.
 def test_collect_returns_the_reason_and_refuses_an_exclusion_without_one(tmp_path):
-    write(tmp_path / "b1.csv", [["E0001", "exclude", "acute_poisoning"], ["E0002", "include", ""]])
-    assert collect(tmp_path, ["E0001", "E0002"]) == {"E0001": ("exclude", "acute_poisoning"), "E0002": ("include", "")}
+    write(tmp_path / "b1.csv", [["E0001", "exclude", "not_india"], ["E0002", "include", ""]])
+    assert collect(tmp_path, ["E0001", "E0002"]) == {"E0001": ("exclude", "not_india"), "E0002": ("include", "")}
     for blank in ("", "   "):
         write(tmp_path / "b1.csv", [["E0001", "exclude", blank], ["E0002", "include", ""]])
         with pytest.raises(ValueError, match="E0001.*reason"):
@@ -56,22 +56,22 @@ def test_a_pass_csv_with_a_missing_reason_column_is_refused(tmp_path):
         collect(tmp_path, ["E0001"])
 
 
-def test_poisoning_reasons_written_to_the_pass_csvs_reach_adjudication_through_collect(tmp_path):
+def test_review_reasons_written_to_the_pass_csvs_reach_the_chase_route_through_collect(tmp_path):
     from pws.lit.review import ta_route
     one, two = tmp_path / "p1", tmp_path / "p2"
     one.mkdir(), two.mkdir()
-    write(one / "b.csv", [["E1", "exclude", "acute_poisoning"], ["E2", "exclude", "review"], ["E3", "exclude", "review"]])
-    write(two / "b.csv", [["E1", "exclude", "acute_poisoning"], ["E2", "exclude", "poisoning_sequelae"],
-                          ["E3", "exclude", "no_comparison"]])
+    write(one / "b.csv", [["E1", "exclude", "review"], ["E2", "exclude", "review"], ["E3", "exclude", "not_india"]])
+    write(two / "b.csv", [["E1", "exclude", "review"], ["E2", "exclude", "no_water_matrix"],
+                          ["E3", "exclude", "no_field_samples"]])
     ids = ["E1", "E2", "E3"]
     a, b = collect(one, ids), collect(two, ids)
     got = {i: ta_route(a[i][0], b[i][0], a[i][1], b[i][1]) for i in ids}   # collect alone, no helper in between
-    assert got == {"E1": "adjudicate", "E2": "adjudicate", "E3": "exclude"}
+    assert got == {"E1": "chase", "E2": "chase", "E3": "exclude"}
 
 
-# Coordinator ruling after bundle D: an exclusion reason is one of the nine title-and-abstract codes, never free text, so a
-# misspelt poisoning reason cannot slip past the poisoning route and drop the record.
-@pytest.mark.parametrize("reason", ["acute_poision", "poisoning", "not india", "other", "x", "ok", "poison"])
+# An exclusion reason is one of the nine title-and-abstract codes, never free text, so a misspelt `review` cannot slip
+# past the chase route and lose the review's references.
+@pytest.mark.parametrize("reason", ["reveiw", "reviews", "not india", "other", "x", "ok", "acute_poisoning"])
 def test_an_exclusion_reason_outside_the_nine_codes_is_refused(tmp_path, reason):
     write(tmp_path / "b1.csv", [["E0001", "exclude", reason]])
     with pytest.raises(ValueError, match="E0001.*reason"):
@@ -93,8 +93,5 @@ def test_an_inclusion_may_carry_a_note_that_is_not_a_code(tmp_path):
 
 
 def test_a_code_written_in_capitals_is_the_same_code(tmp_path):
-    write(tmp_path / "b1.csv", [["E0001", "exclude", " Acute_Poisoning "]])
-    assert collect(tmp_path, ["E0001"]) == {"E0001": ("exclude", "Acute_Poisoning")}
-
-
-# E-4 (final review M-3): the adjudicator's title-and-abstract output must be readable by `collect`.
+    write(tmp_path / "b1.csv", [["E0001", "exclude", " Not_India "]])
+    assert collect(tmp_path, ["E0001"]) == {"E0001": ("exclude", "Not_India")}

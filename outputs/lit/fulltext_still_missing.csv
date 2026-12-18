@@ -1,0 +1,22 @@
+set,key,year,journal,title,link
+search,doi:10.1016/s0167-8809(00)00219-x,2000,"Agriculture, Ecosystems and Environment.","Environmental consequences of agricultural development: a case study from the Green Revolution state of Haryana, India",https://doi.org/10.1016/s0167-8809(00)00219-x
+search,pmid:35609655,2022,Environ Res,Hydoxylated β- and δ-Hexacholorocyclohexane metabolites infer influential intrinsic atomic pathways interaction to elicit oxidative stress-induced apoptosis for bio-toxicity.,https://doi.org/10.1016/j.envres.2022.113496
+search,pmid:36822433,2023,Sci Total Environ,"Sediment-water partitioning and risk assessment of organochlorine pesticides along the urban, peri-urban and rural transects of Krishna River Basin, Peninsular India.",https://doi.org/10.1016/j.scitotenv.2023.162360
+search,pmid:36460110,2023,Sci Total Environ,Risk assessment of persistent pesticide pollution: Development of an indicator integrating site-specific characteristics.,https://doi.org/10.1016/j.scitotenv.2022.160555
+search,pmid:42575187,2026,Environ Res,Is urban micro-watershed driven organophosphate flame retardants threatening major tropical river basin? First sediment-water exchange evidence from India.,https://doi.org/10.1016/j.envres.2026.125440
+search,pmid:41411790,2026,Sci Total Environ,"Spatial distribution and sediment-water fluxes of organochlorine pesticides in Daman Ganga and Tapi rivers, Gujarat, India.",https://doi.org/10.1016/j.scitotenv.2025.181075
+search,pmid:16649621,2005,J Environ Sci Eng,Water quality status of Murda village in Ramtek tehsil.,https://pubmed.ncbi.nlm.nih.gov/16649621/
+search,pmid:18472552,2007,J Environ Sci Eng,Organochlorine residuals in groundwater of Pondicherry region.,https://pubmed.ncbi.nlm.nih.gov/18472552/
+search,pmid:20120480,2009,J Environ Biol,Occurrence of organochlorine pesticides residue in Kuano river of eastern Uttar Pradesh.,https://pubmed.ncbi.nlm.nih.gov/20120480/
+search,pmid:21117431,2009,J Environ Sci Eng,Organochlorine pesticides in irrigation water of Jaipur City (India).,https://pubmed.ncbi.nlm.nih.gov/21117431/
+search,pmid:26563062,2014,J Environ Sci Eng,"Assessment of Pesticide Contamination in Ground Water from Intensive Agricultural Sites, Using Gas Chromatography-Mass Spectrometry.",https://pubmed.ncbi.nlm.nih.gov/26563062/
+search,pmid:43013332,2026,Analyst,Pesticide detection using a core-shell nanoparticle coated optical fiber sensor in environmental samples.,https://doi.org/10.1039/d6an00655h
+search,pmid:37581825,2023,Adv Exp Med Biol,"Water Quality Analysis Using Physicochemical Parameters and Estimation of Pesticides in Water from Various Sources of Tirupati, Andhra Pradesh, India.",https://doi.org/10.1007/978-3-031-31986-0_50
+search,pmid:35917068,2023,Environ Sci Pollut Res Int,Evaluating chemicals of emerging concern in the Ganga River at the two major cities Prayagraj and Varanasi through validated analytical approaches.,https://doi.org/10.1007/s11356-022-22226-2
+search,pmid:40261457,2025,Environ Monit Assess,Characterization of stormwater runoff in the powai region of Mumbai.,https://doi.org/10.1007/s10661-025-14028-z
+search,pmid:42162489,2026,Environ Monit Assess,Assessing cancer risk from pesticide exposure in selected rural areas of Greater Noida.,https://doi.org/10.1007/s10661-026-15414-x
+chase,doi:10.1016/j.chemer.2020.125601,2020,Geochemistry,"Groundwater vulnerability to pesticide pollution assessment in the alluvial aquifer of Western Bengal basin, India using overlay and index method",https://doi.org/10.1016/j.chemer.2020.125601
+chase,doi:10.30954/2277-9396.01.2019.5,2019,International Journal of Food and Fermentation Technology,Prevalence of Pesticide Residues in Pond Water Samples at some Districts of Haryana,https://doi.org/10.30954/2277-9396.01.2019.5
+chase,doi:10.1149/10701.3845ecst,2022,ECS Transactions,"Assessment of Organophosphate Pesticides Residue in Groundwater of Kota Region of Rajasthan, India",https://doi.org/10.1149/10701.3845ecst
+chase,pmid:16855898,2006,Bulletin of Environmental Contamination and Toxicology,"Banned Organochlorine Cyclodiene Pesticide in Ground Water in Varanasi, India",https://doi.org/10.1007/s00128-006-1008-9
+search,pmid:34796443,2022,Environ Sci Pollut Res Int,"Correction to: Method development, validation, monitoring, seasonal effect and risk assessment of multiclass multi pesticide residues in surface and ground water of new alluvial zone in eastern India. [text retrieved was a correction notice; the paper itself is needed]",https://doi.org/10.1007/s11356-021-16959-9

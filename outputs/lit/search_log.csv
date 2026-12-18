@@ -1,0 +1,3 @@
+search_date,source,query_key,query_sha256,hit_count,retrieved,after_dedupe
+2026-12-18,pubmed,measured_pubmed,241c7000d48eec6f,149,149,356
+2026-12-18,europepmc,measured_europepmc,900a6b7f04739918,342,342,356

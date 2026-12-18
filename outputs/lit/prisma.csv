@@ -1,0 +1,36 @@
+stage,n,note
+identified_pubmed,149,"retrieved, before de-duplication"
+identified_europepmc,342,"retrieved, before de-duplication"
+identified_reports,6,agency reports (register)
+identified_chasing,21,one level of references and citations
+after_dedupe,356,database records after de-duplication
+screened,377,"title and abstract, two readers (search and chase sets)"
+excluded_ta_not_india,66,
+excluded_ta_no_water_matrix,56,
+excluded_ta_no_field_samples,42,
+excluded_ta_modelling_only,4,
+excluded_ta_review,0,
+excluded_ta_no_pesticide_measured,41,
+excluded_ta_before_2000,1,
+excluded_ta_not_english,0,
+excluded_ta_duplicate_text,0,
+reviews_for_chasing,91,"reviews: references chased, not extracted"
+retracted,0,
+sought_full_text,82,records routed to full text plus qualifying agency reports
+not_retrieved,21,
+assessed,61,
+excluded_ft_not_india,1,
+excluded_ft_no_water_matrix,1,
+excluded_ft_no_field_samples,0,
+excluded_ft_modelling_only,0,
+excluded_ft_review,1,
+excluded_ft_no_pesticide_measured,7,
+excluded_ft_no_quantitative_result,1,
+excluded_ft_no_sampling_year_or_place,18,
+excluded_ft_before_2000,1,
+excluded_ft_not_english,0,
+excluded_ft_duplicate_population,0,
+excluded_ft_full_text_not_retrieved,21,
+non_english_screened,22,language field lists no English
+included_studies,31,
+included_rows,701,one row per State x pesticide as reported x water type

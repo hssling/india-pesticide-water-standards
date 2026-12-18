@@ -1,0 +1,76 @@
+{
+  "n_studies": 31,
+  "n_rows": 701,
+  "n_rows_analysed": 700,
+  "n_rows_before_2000": 1,
+  "n_rows_era_unknown": 0,
+  "n_states_with_study": 14,
+  "n_families_measured": 78,
+  "n_families_detected": 53,
+  "families_detected_by_census_state": {
+    "class_total": 0,
+    "named_is10500": 7,
+    "neither": 25,
+    "not_registered": 15,
+    "unmatched": 0,
+    "who_only": 6
+  },
+  "drinking_detected_rows_by_census_state": {
+    "class_total": 2,
+    "named_is10500": 41,
+    "neither": 26,
+    "not_registered": 82,
+    "unmatched": 16,
+    "who_only": 4
+  },
+  "source_detected_rows_by_census_state": {
+    "class_total": 6,
+    "named_is10500": 90,
+    "neither": 30,
+    "not_registered": 161,
+    "unmatched": 28,
+    "who_only": 6
+  },
+  "drinking_flags": {
+    "is10500": {
+      "above": 43,
+      "not_above": 23,
+      "cannot_judge": 171
+    },
+    "benchmark_0_1": {
+      "above": 59,
+      "not_above": 68,
+      "cannot_judge": 110
+    },
+    "who_gv": {
+      "above": 17,
+      "not_above": 18,
+      "cannot_judge": 202
+    }
+  },
+  "source_flags": {
+    "is10500": {
+      "above": 59,
+      "not_above": 63,
+      "cannot_judge": 341
+    },
+    "benchmark_0_1": {
+      "above": 101,
+      "not_above": 167,
+      "cannot_judge": 195
+    },
+    "who_gv": {
+      "above": 15,
+      "not_above": 35,
+      "cannot_judge": 413
+    }
+  },
+  "top30_never_tested": 7,
+  "top30_never_tested_2015_on": 11,
+  "studies_testing_named_vs_top30": {
+    "named_is10500": 27,
+    "top30_without_named_limit": 9
+  },
+  "n_before_2000": 0,
+  "n_panel_incomplete_after_verification": 1
+}

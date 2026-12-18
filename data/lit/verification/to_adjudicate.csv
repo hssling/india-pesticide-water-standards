@@ -1,0 +1,203 @@
+id,key,row_id,field,primary,verifier
+V0005,pmid:12053256,missing,analyte_reported,,"o,p'-DDE; Rajasthan; handpump_borewell (table 0.96-4.0, column assignment unclear)"
+V0005,pmid:12053256,missing,analyte_reported,,"p,p'-DDD; Rajasthan; handpump_borewell (table 1.50-1.90, column assignment unclear)"
+V0005,pmid:12053256,missing,analyte_reported,,"Dicofol; Rajasthan; handpump_borewell (table 0.01-2.05 and 1.39-3.0, assignment unclear)"
+V0005,pmid:12053256,missing,analyte_reported,,"alpha-endosulfan; Rajasthan; handpump_borewell (table 0.29-1.19 and 0.47-3.01, assignment unclear)"
+V0005,pmid:12053256,missing,analyte_reported,,"o,p'-DDE; Rajasthan; dug_well (table 0.8-29.55)"
+V0005,pmid:12053256,missing,analyte_reported,,Endosulfan sulfate; Rajasthan; dug_well (table 23.20-39.25 and 5.97-13.54)
+V0008,pmid:15922807,missing,analyte_reported,,"DDT (total, 14 ng/L in text and abstract)|Delhi|surface"
+V0022,pmid:32062276,missing,analyte_reported,,Alachlor; West Bengal; surface
+V0023,pmid:32409992,missing,analyte_reported,,Chloridazon-desphenyl-methyl|Uttar Pradesh|mixed
+V0002,doi:10.1080/15275922.2019.1693441,doi:10.1080/15275922.2019.1693441|Gujarat|surface|a-endosulfan,water_type,surface,river water (surface)
+V0002,doi:10.1080/15275922.2019.1693441,doi:10.1080/15275922.2019.1693441|Gujarat|surface|a-endosulfan,value_unit,unresolved,µg/L
+V0002,doi:10.1080/15275922.2019.1693441,doi:10.1080/15275922.2019.1693441|Gujarat|surface|b-endosulfan,water_type,surface,river water (surface)
+V0002,doi:10.1080/15275922.2019.1693441,doi:10.1080/15275922.2019.1693441|Gujarat|surface|b-endosulfan,value_unit,unresolved,µg/L
+V0002,doi:10.1080/15275922.2019.1693441,doi:10.1080/15275922.2019.1693441|Gujarat|surface|chlorpyrifos,water_type,surface,river water (surface)
+V0002,doi:10.1080/15275922.2019.1693441,doi:10.1080/15275922.2019.1693441|Gujarat|surface|chlorpyrifos,value_unit,unresolved,µg/L
+V0002,doi:10.1080/15275922.2019.1693441,doi:10.1080/15275922.2019.1693441|Gujarat|surface|ddt,water_type,surface,river water (surface)
+V0002,doi:10.1080/15275922.2019.1693441,doi:10.1080/15275922.2019.1693441|Gujarat|surface|hch,water_type,surface,river water (surface)
+V0002,doi:10.1080/15275922.2019.1693441,doi:10.1080/15275922.2019.1693441|Gujarat|surface|methyl parathion,water_type,surface,river water (surface)
+V0002,doi:10.1080/15275922.2019.1693441,doi:10.1080/15275922.2019.1693441|Gujarat|surface|methyl parathion,value_unit,unresolved,µg/L
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|groundwater_other|alpha-endosulfan (endo i),n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|groundwater_other|alpha-hch,n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|groundwater_other|beta-endosulfan (endo ii),n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|groundwater_other|beta-hch,n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|groundwater_other|delta-hch,n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|groundwater_other|dicofol,n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|groundwater_other|endosulfan sulphate (endo-so4),n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|groundwater_other|gamma-hch,n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|groundwater_other|hexaconazol,n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|alpha-endosulfan (endo i),n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|alpha-hch,n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|beta-endosulfan (endo ii),n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|beta-hch,n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|delta-hch,n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|dicofol,n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|endosulfan sulphate (endo-so4),n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|gamma-hch,n_samples,unresolved,
+V0003,doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|hexaconazol,n_samples,unresolved,
+V0005,pmid:12053256,pmid:12053256|Rajasthan|dug_well|chlorpyriphos,sampling_end,1999,2000
+V0005,pmid:12053256,pmid:12053256|Rajasthan|dug_well|chlorpyriphos,n_samples,20,60
+V0005,pmid:12053256,pmid:12053256|Rajasthan|dug_well|chlorpyriphos,max_value,unresolved,6.87
+V0005,pmid:12053256,pmid:12053256|Rajasthan|dug_well|ddt,max_value,unresolved,
+V0005,pmid:12053256,pmid:12053256|Rajasthan|dug_well|dicofol,max_value,unresolved,4.53
+V0005,pmid:12053256,pmid:12053256|Rajasthan|dug_well|dieldrin,max_value,unresolved,3.32
+V0005,pmid:12053256,pmid:12053256|Rajasthan|dug_well|endosulfan,detected,unresolved,yes
+V0005,pmid:12053256,pmid:12053256|Rajasthan|dug_well|endosulfan,max_value,unresolved,
+V0005,pmid:12053256,pmid:12053256|Rajasthan|handpump_borewell|chlorpyriphos,sampling_end,1999,2000
+V0005,pmid:12053256,pmid:12053256|Rajasthan|handpump_borewell|chlorpyriphos,n_samples,18,52
+V0005,pmid:12053256,pmid:12053256|Rajasthan|handpump_borewell|chlorpyriphos,max_value,unresolved,3.73
+V0005,pmid:12053256,pmid:12053256|Rajasthan|handpump_borewell|ddt,max_value,unresolved,
+V0005,pmid:12053256,pmid:12053256|Rajasthan|handpump_borewell|dieldrin,max_value,unresolved,1.25
+V0007,pmid:15768514,pmid:15768514|Uttar Pradesh|dug_well|pp-ddd,max_value,unresolved,240.8
+V0008,pmid:15922807,"pmid:15922807|Delhi|surface|p,p'-ddt",max_value,,8.8
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|alpha-chlordane,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|alpha-chlordane,central_type,,median
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|beta-endosulfan,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|beta-endosulfan,central_type,,median
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|dieldrin,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|dieldrin,central_type,,median
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|endosulfan sulfate,detection_frequency,0,
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|endosulfan sulfate,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|endosulfan sulfate,central_type,,median
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|endosulfan sulfate,max_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|endrin,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|endrin,central_type,,median
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|gamma-chlordane,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|gamma-chlordane,central_type,,median
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|heptachlor,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|heptachlor,central_type,,median
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|heptachlor epoxide-a,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|heptachlor epoxide-a,central_type,,median
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|heptachlor epoxide-b,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|heptachlor epoxide-b,central_type,,median
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|methoxychlor,max_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|pp-ddd,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|pp-ddd,central_type,,median
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|pp-ddt,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|pp-ddt,central_type,,median
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|σ chlordane,central_value,,BDL
+V0009,pmid:16957856,pmid:16957856|Uttar Pradesh|surface|σ chlordane,central_type,,median
+V0011,pmid:17530432,"pmid:17530432|Delhi|tap|p,p'-ddd",detected,unknown,
+V0011,pmid:17530432,"pmid:17530432|Delhi|tap|p,p'-ddt",detected,unknown,
+V0012,pmid:18288582,pmid:18288582|Uttar Pradesh|surface|methoxychlor,detection_frequency,0,
+V0013,pmid:20967504,pmid:20967504|Uttar Pradesh|handpump_borewell|sum hch (alpha+beta+gamma+delta),analyte_reported,sum HCH (alpha+beta+gamma+delta),"Σ-HCH (sum of α-, β-, γ-, δ-HCH)"
+V0013,pmid:20967504,pmid:20967504|Uttar Pradesh|surface|sum hch (alpha+beta+gamma+delta),analyte_reported,sum HCH (alpha+beta+gamma+delta),"Σ-HCH (sum of α-, β-, γ-, δ-HCH)"
+V0014,pmid:21800068,pmid:21800068|Tamil Nadu|surface|beta-hch,max_value,<0.05,
+V0014,pmid:21800068,pmid:21800068|Tamil Nadu|surface|dieldrin,lod_value,unresolved,0.01
+V0014,pmid:21800068,"pmid:21800068|Tamil Nadu|surface|o,p'-dde",lod_value,unresolved,0.01
+V0014,pmid:21800068,"pmid:21800068|Tamil Nadu|surface|p,p'-ddd",lod_value,unresolved,0.02
+V0014,pmid:21800068,"pmid:21800068|Tamil Nadu|surface|p,p'-dde",lod_value,unresolved,0.03
+V0014,pmid:21800068,pmid:21800068|Tamil Nadu|surface|total ddt,analyte_reported,total DDT,ΣDDT
+V0014,pmid:21800068,pmid:21800068|Tamil Nadu|surface|total hch (alpha+beta+gamma),analyte_reported,total HCH (alpha+beta+gamma),ΣHCH
+V0014,pmid:21800068,pmid:21800068|Tamil Nadu|surface|total ocp,analyte_reported,total OCP,ΣOCP
+V0014,pmid:21800068,pmid:21800068|Tamil Nadu|surface|total other ocp,analyte_reported,total other OCP,ΣOther OCP
+V0016,pmid:27503054,"pmid:27503054|West Bengal|surface|p,p'-dde",detected,unknown,
+V0016,pmid:27503054,pmid:27503054|West Bengal|surface|total hchs (sum hch),central_value,unresolved,3
+V0016,pmid:27503054,"pmid:27503054|multiple|surface|p,p'-dde",detected,unknown,
+V0018,pmid:29949845,"pmid:29949845|Uttar Pradesh|handpump_borewell|2,4-d",water_type,handpump_borewell,groundwater (deep municipal and shallow-intermediate private sources)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|handpump_borewell|2-phenoxypropionic acid,water_type,handpump_borewell,groundwater (deep municipal and shallow-intermediate private sources)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|handpump_borewell|4-chlorophenoxyacetic acid,water_type,handpump_borewell,groundwater (deep municipal and shallow-intermediate private sources)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|handpump_borewell|atrazine,water_type,handpump_borewell,groundwater (deep municipal and shallow-intermediate private sources)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|handpump_borewell|atrazine,detected,unknown,
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|handpump_borewell|chlorpyrifos,water_type,handpump_borewell,groundwater (deep municipal and shallow-intermediate private sources)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|handpump_borewell|chlorpyrifos,detection_frequency,unresolved,67
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|handpump_borewell|diuron,water_type,handpump_borewell,groundwater (deep municipal and shallow-intermediate private sources)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|handpump_borewell|diuron,detected,unknown,yes
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|handpump_borewell|diuron,detection_frequency,unresolved,32
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|handpump_borewell|phenoxyacetic acid,water_type,handpump_borewell,groundwater (deep municipal and shallow-intermediate private sources)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|handpump_borewell|phenoxyacetic acid,detection_frequency,unresolved,62
+V0018,pmid:29949845,"pmid:29949845|Uttar Pradesh|surface|2,4-d",water_type,surface,surface water (River Ganges)
+V0018,pmid:29949845,"pmid:29949845|Uttar Pradesh|surface|2,4-d",detection_frequency,100,
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|surface|2-phenoxypropionic acid,water_type,surface,surface water (River Ganges)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|surface|4-chlorophenoxyacetic acid,water_type,surface,surface water (River Ganges)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|surface|atrazine,water_type,surface,surface water (River Ganges)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|surface|chlorpyrifos,water_type,surface,surface water (River Ganges)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|surface|diuron,water_type,surface,surface water (River Ganges)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|surface|diuron,detected,unknown,
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|surface|phenoxyacetic acid,water_type,surface,surface water (River Ganges)
+V0018,pmid:29949845,pmid:29949845|Uttar Pradesh|surface|phenoxyacetic acid,detected,unknown,
+V0019,pmid:30109197,pmid:30109197|Punjab|surface|aldicarb,water_type,surface,pond water
+V0019,pmid:30109197,pmid:30109197|Punjab|surface|atrazine,water_type,surface,pond water
+V0019,pmid:30109197,pmid:30109197|Punjab|surface|carbendazim,water_type,surface,pond water
+V0019,pmid:30109197,pmid:30109197|Punjab|surface|carbofuran,water_type,surface,pond water
+V0019,pmid:30109197,pmid:30109197|Punjab|surface|methoxychlor,water_type,surface,pond water
+V0019,pmid:30109197,pmid:30109197|Punjab|surface|methoxychlor,detected,unknown,
+V0019,pmid:30109197,pmid:30109197|Punjab|surface|parathion methyl,water_type,surface,pond water
+V0019,pmid:30109197,pmid:30109197|Punjab|surface|spiromesifen,water_type,surface,pond water
+V0019,pmid:30109197,pmid:30109197|Punjab|surface|spiromesifen,detected,unknown,
+V0022,pmid:32062276,pmid:32062276|West Bengal|groundwater_other|atrazine,detection_frequency,,>60
+V0022,pmid:32062276,pmid:32062276|West Bengal|groundwater_other|chlorpyrifos,detection_frequency,,>60
+V0022,pmid:32062276,pmid:32062276|West Bengal|groundwater_other|diazinon,detection_frequency,,>60
+V0022,pmid:32062276,pmid:32062276|West Bengal|groundwater_other|lindane,detection_frequency,,>60
+V0022,pmid:32062276,pmid:32062276|West Bengal|groundwater_other|malathion,detection_frequency,,>60
+V0022,pmid:32062276,pmid:32062276|West Bengal|groundwater_other|methyl parathion,detection_frequency,,>60
+V0023,pmid:32409992,pmid:32409992|Uttar Pradesh|surface|2-pentylphenol,water_type,surface,mixed
+V0023,pmid:32409992,pmid:32409992|Uttar Pradesh|surface|acephate,water_type,surface,mixed
+V0023,pmid:32409992,pmid:32409992|Uttar Pradesh|surface|aldicarb sulfoxide,water_type,surface,mixed
+V0023,pmid:32409992,pmid:32409992|Uttar Pradesh|surface|atrazine,water_type,surface,mixed
+V0023,pmid:32409992,pmid:32409992|Uttar Pradesh|surface|carbendazim (azole),water_type,surface,mixed
+V0023,pmid:32409992,pmid:32409992|Uttar Pradesh|surface|diuron,water_type,surface,mixed
+V0023,pmid:32409992,pmid:32409992|Uttar Pradesh|surface|imazaquin,water_type,surface,mixed
+V0024,pmid:33388674,pmid:33388674|Delhi|handpump_borewell|a-hch,water_type,handpump_borewell,groundwater (submersible and hand pump)
+V0024,pmid:33388674,pmid:33388674|Delhi|handpump_borewell|b-hch,water_type,handpump_borewell,groundwater (submersible and hand pump)
+V0024,pmid:33388674,pmid:33388674|Delhi|handpump_borewell|g-hch,water_type,handpump_borewell,groundwater (submersible and hand pump)
+V0024,pmid:33388674,"pmid:33388674|Delhi|handpump_borewell|o,p'-dde",water_type,handpump_borewell,groundwater (submersible and hand pump)
+V0024,pmid:33388674,"pmid:33388674|Delhi|handpump_borewell|o,p'-ddt",water_type,handpump_borewell,groundwater (submersible and hand pump)
+V0024,pmid:33388674,"pmid:33388674|Delhi|handpump_borewell|p,p'-ddd",water_type,handpump_borewell,groundwater (submersible and hand pump)
+V0024,pmid:33388674,"pmid:33388674|Delhi|handpump_borewell|p,p'-dde",water_type,handpump_borewell,groundwater (submersible and hand pump)
+V0024,pmid:33388674,"pmid:33388674|Delhi|handpump_borewell|p,p'-ddt",water_type,handpump_borewell,groundwater (submersible and hand pump)
+V0024,pmid:33388674,pmid:33388674|Delhi|tap|a-hch,water_type,tap,tap water
+V0024,pmid:33388674,pmid:33388674|Delhi|tap|b-hch,water_type,tap,tap water
+V0024,pmid:33388674,pmid:33388674|Delhi|tap|b-hch,detected,unknown,
+V0024,pmid:33388674,pmid:33388674|Delhi|tap|g-hch,water_type,tap,tap water
+V0024,pmid:33388674,pmid:33388674|Delhi|tap|g-hch,detected,unknown,
+V0024,pmid:33388674,"pmid:33388674|Delhi|tap|o,p'-dde",water_type,tap,tap water
+V0024,pmid:33388674,"pmid:33388674|Delhi|tap|o,p'-dde",detected,unknown,
+V0024,pmid:33388674,"pmid:33388674|Delhi|tap|o,p'-ddt",water_type,tap,tap water
+V0024,pmid:33388674,"pmid:33388674|Delhi|tap|p,p'-ddd",water_type,tap,tap water
+V0024,pmid:33388674,"pmid:33388674|Delhi|tap|p,p'-ddd",detected,unknown,
+V0024,pmid:33388674,"pmid:33388674|Delhi|tap|p,p'-dde",water_type,tap,tap water
+V0024,pmid:33388674,"pmid:33388674|Delhi|tap|p,p'-dde",detected,unknown,
+V0024,pmid:33388674,"pmid:33388674|Delhi|tap|p,p'-ddt",water_type,tap,tap water
+V0024,pmid:33388674,"pmid:33388674|Delhi|tap|p,p'-ddt",detected,unknown,
+V0026,pmid:35151754,pmid:35151754|Uttar Pradesh|surface|atrazine,n_samples,7,
+V0026,pmid:35151754,pmid:35151754|multiple|surface|allyxycarb,detection_frequency,,>60
+V0026,pmid:35151754,pmid:35151754|multiple|surface|eptc,detection_frequency,,>60
+V0026,pmid:35151754,pmid:35151754|multiple|surface|furan tebufenozide,detection_frequency,,>60
+V0026,pmid:35151754,pmid:35151754|multiple|surface|phosglycin,detection_frequency,,>60
+V0026,pmid:35151754,pmid:35151754|multiple|surface|pirimosphos-ethyl,detection_frequency,,>60
+V0026,pmid:35151754,pmid:35151754|multiple|surface|tepraloxydim,detection_frequency,,>60
+V0029,pmid:39892144,pmid:39892144|Karnataka|groundwater_other|profenofos,detection_frequency,0,
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|alpha-endosulfan,water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|alpha-endosulfan,max_value,,0
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|alpha-hch,water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|alpha-hch,detection_frequency,0,
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|alpha-hch,max_value,,0
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|beta-endosulfan,water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|beta-hch,water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|beta-hch,detection_frequency,0,
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|beta-hch,max_value,,0
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|chlorpyrifos,water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|delta-hch,water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|delta-hch,detection_frequency,0,
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|delta-hch,max_value,,0
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|dieldrin,water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|gamma-hch (lindane),water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|gamma-hch (lindane),detection_frequency,100,
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|malathion,water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|methyl parathion,water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|o,p'-ddd",water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|o,p'-ddd",detection_frequency,100,
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|o,p'-dde",water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|o,p'-dde",max_value,,0
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|o,p'-ddt",water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|o,p'-ddt",detection_frequency,100,
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|p,p'-ddd",water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|p,p'-ddd",detection_frequency,100,
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|p,p'-dde",water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|p,p'-dde",detection_frequency,unresolved,
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|p,p'-ddt",water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,"pmid:40748577|Uttar Pradesh|handpump_borewell|p,p'-ddt",detection_frequency,100,
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|total ddt,water_type,handpump_borewell,groundwater (hand pumps/tube wells)
+V0030,pmid:40748577,pmid:40748577|Uttar Pradesh|handpump_borewell|total endosulfan,water_type,handpump_borewell,groundwater (hand pumps/tube wells)

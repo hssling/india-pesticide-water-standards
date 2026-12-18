@@ -1,0 +1,48 @@
+family,census_state,studies_detected,rows_detected,rows_measured,states,max_ugL,max_study,df_min,df_max,is10500_value,who_gv_value
+hch,not_registered,16,51,65,Delhi; Gujarat; Haryana; Madhya Pradesh; Tamil Nadu; Uttar Pradesh; West Bengal; multiple,393.5,pmid:31382184,85.42,100.0,0.01; 0.04,
+lindane,not_registered,14,17,21,Delhi; Gujarat; Haryana; Rajasthan; Tamil Nadu; Uttar Pradesh; West Bengal; multiple,9.57,pmid:12053256,100.0,100.0,2.0,2.0
+ddt,named_is10500,14,57,75,Delhi; Gujarat; Haryana; Rajasthan; Tamil Nadu; Uttar Pradesh; West Bengal; multiple,6.1,pmid:12053256,67.0,67.0,1.0,1.0
+endosulfan,not_registered,13,35,44,Delhi; Gujarat; Haryana; Madhya Pradesh; Rajasthan; Uttar Pradesh; West Bengal; multiple,37.63,doi:10.1080/15275922.2019.1693441,22.92,92.0,0.4,
+aldrin,not_registered,9,11,13,Delhi; Gujarat; Tamil Nadu; Uttar Pradesh; West Bengal; multiple,9.2,pmid:25910721,,,0.03,0.03
+chlorpyrifos,named_is10500,8,9,10,Gujarat; Haryana; Jammu and Kashmir; Rajasthan; Uttar Pradesh; West Bengal; multiple,860.0,doi:10.1080/15275922.2019.1693441,9.0,9.0,30.0,30.0
+atrazine,named_is10500,7,10,12,Delhi; Punjab; Uttar Pradesh; West Bengal; multiple,21860.0,pmid:30109197,82.0,90.0,2.0,100.0
+dieldrin,not_registered,7,8,8,Delhi; Tamil Nadu; Uttar Pradesh; West Bengal; multiple,1.671,pmid:15607785,,,0.03,0.03
+heptachlor,not_registered,6,15,16,Tamil Nadu; Uttar Pradesh; West Bengal; multiple,3.035,pmid:31340424,100.0,100.0,,
+parathion-methyl,not_registered,5,6,9,Delhi; Gujarat; Punjab; West Bengal,187200.0,pmid:30109197,,,0.3,
+endrin,not_registered,4,5,5,Tamil Nadu; Uttar Pradesh; West Bengal,0.3568,pmid:33621901,,,,0.6
+carbendazim,neither,3,3,5,Punjab; Uttar Pradesh; multiple,59800.0,pmid:30109197,,,,
+malathion,named_is10500,3,6,9,Delhi; Uttar Pradesh; West Bengal,2.61,pmid:15607785,75.0,75.0,190.0,
+chlordane,not_registered,3,8,9,Tamil Nadu; Uttar Pradesh,0.04,pmid:16957856,,,,0.2
+"2,4-d",named_is10500,3,3,3,Delhi; Uttar Pradesh; multiple,,,100.0,100.0,30.0,30.0
+aldicarb,not_registered,2,2,2,Punjab; Uttar Pradesh,29310.0,pmid:30109197,,,,10.0
+diuron,neither,2,2,3,Uttar Pradesh; multiple,0.095,pmid:37054870,85.0,100.0,,
+butachlor,named_is10500,2,4,4,West Bengal,0.077,pmid:29751247,50.0,90.0,125.0,
+dimethoate,who_only,2,2,6,Delhi; Jammu and Kashmir,,,,,,6.0
+hexaconazole,neither,2,2,5,Jammu and Kashmir; multiple,,,,,,
+carbofuran,who_only,1,1,3,Punjab,171390.0,pmid:30109197,18.18,18.18,,7.0
+difenoconazole,neither,1,1,2,Jammu and Kashmir,0.8196,pmid:36741419,,,,
+phorate,not_registered,1,1,2,West Bengal,0.646,pmid:29751247,,,2.0,
+cypermethrin,who_only,1,1,1,Haryana,0.09,pmid:17406996,,,,
+metalaxyl,neither,1,1,2,West Bengal,0.083,pmid:29751247,,,,
+deltamethrin,who_only,1,1,1,Haryana,0.061,pmid:17406996,,,,
+monocrotophos,named_is10500,1,1,3,West Bengal,0.052,pmid:29751247,,,1.0,
+tricyclazole,neither,1,1,1,multiple,0.024,pmid:37054870,73.0,73.0,,
+thiamethoxam,neither,1,1,1,multiple,0.007,pmid:37054870,73.0,73.0,,
+imidacloprid,neither,1,1,1,multiple,0.006,pmid:37054870,64.0,64.0,,
+clothianidin,neither,1,1,1,multiple,0.001,pmid:37054870,45.0,45.0,,
+acephate,neither,1,1,1,Uttar Pradesh,,,85.0,85.0,,
+alachlor,not_registered,1,1,1,West Bengal,,,50.0,50.0,20.0,20.0
+azoxystrobin,neither,1,1,1,multiple,,,,,,
+bentazone,who_only,1,1,1,multiple,,,,,,
+carboxin,neither,1,1,1,multiple,,,,,,
+chlorantraniliprole,neither,1,1,1,multiple,,,91.0,91.0,,
+diazinon,not_registered,1,1,1,West Bengal,,,,,,
+fenazaquin,neither,1,1,2,Jammu and Kashmir,,,,,,
+fipronil,neither,1,3,3,multiple,,,,,,
+flusilazole,neither,1,1,2,Jammu and Kashmir,,,,,,
+metribuzin,neither,1,3,3,multiple,,,,,,
+myclobutanil,neither,1,1,2,Jammu and Kashmir,,,,,,
+propiconazole,neither,1,1,1,multiple,,,,,,
+quinalphos,neither,1,1,5,Jammu and Kashmir,,,,,,
+spiromesifen,neither,1,1,3,Jammu and Kashmir,,,,,,
+tebuconazole,neither,1,1,2,Jammu and Kashmir,,,,,,

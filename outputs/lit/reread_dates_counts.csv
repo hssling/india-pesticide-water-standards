@@ -1,0 +1,52 @@
+key,state,water_type,sampling_start,sampling_end,n_samples
+pmid:33621901,West Bengal,surface,2019,2019,
+pmid:35151754,multiple,surface,2020,2020,10
+pmid:35151754,Delhi,surface,2020,2020,1
+pmid:35151754,Uttar Pradesh,surface,2020,2020,7
+pmid:35151754,multiple,handpump_borewell,2020,2020,4
+pmid:29949845,Uttar Pradesh,handpump_borewell,2016,2016,26
+pmid:29949845,Uttar Pradesh,surface,2016,2016,3
+pmid:39892144,Karnataka,groundwater_other,2022,2022,
+pmid:31340424,West Bengal,surface,2015,2015,
+pmid:20967504,Uttar Pradesh,handpump_borewell,2006,2006,1
+pmid:20967504,Uttar Pradesh,surface,2006,2009,8
+pmid:27503054,multiple,surface,2012,2012,16
+pmid:27503054,West Bengal,surface,2012,2012,20
+pmid:32062276,West Bengal,groundwater_other,2014,2016,235
+pmid:32062276,West Bengal,surface,2014,2016,32
+pmid:21800068,Tamil Nadu,surface,2008,2009,48
+pmid:15922807,Delhi,surface,1999,2001,20
+pmid:15607785,Uttar Pradesh,surface,2003,2003,6
+pmid:15607785,Uttar Pradesh,handpump_borewell,2003,2003,18
+pmid:16957856,Uttar Pradesh,surface,2003,2003,23
+pmid:17406996,Haryana,groundwater_other,2002,2003,12
+pmid:15768514,Uttar Pradesh,dug_well,2003,2003,42
+pmid:15768514,Uttar Pradesh,handpump_borewell,2003,2003,54
+pmid:12053256,Rajasthan,handpump_borewell,1997,2000,98
+pmid:12053256,Rajasthan,dug_well,1997,2000,88
+pmid:12053256,Rajasthan,surface,1997,2000,72
+pmid:29751247,West Bengal,surface,2014,2016,32
+pmid:29751247,West Bengal,groundwater_other,2014,2016,16
+pmid:37054870,multiple,surface,2019,2019,11
+pmid:32409992,Uttar Pradesh,surface,2017,2018,
+pmid:33388674,Delhi,tap,2016,2019,165
+pmid:33388674,Delhi,handpump_borewell,2016,2019,132
+pmid:31382184,Uttar Pradesh,surface,2014,2016,7
+pmid:31382184,Uttar Pradesh,handpump_borewell,2015,2016,4
+pmid:25910721,Gujarat,dug_well,2008,2009,10
+pmid:25910721,Gujarat,handpump_borewell,2008,2009,10
+pmid:25910721,Gujarat,groundwater_other,2008,2009,15
+pmid:25910721,Gujarat,surface,2008,2009,8
+pmid:40748577,Uttar Pradesh,handpump_borewell,2015,2015,5
+pmid:18288582,Uttar Pradesh,surface,2004,2005,
+doi:10.1007/s12403-014-0126-6,Uttar Pradesh,groundwater_other,2010,2011,72
+doi:10.1080/15275922.2019.1693441,Gujarat,surface,2013,2014,60
+doi:10.4081/xeno.2012.e6,Delhi,surface,2012,2012,
+pmid:36741419,Jammu and Kashmir,surface,2020,2021,
+pmid:36741419,Jammu and Kashmir,groundwater_other,2020,2021,
+pmid:36741419,Jammu and Kashmir,handpump_borewell,2020,2021,
+pmid:36741419,Jammu and Kashmir,tap,2020,2021,
+doi:10.29369/ijrbat.2014.02.i.0020,Madhya Pradesh,groundwater_other,2011,2011,30
+doi:10.29369/ijrbat.2014.02.i.0020,Madhya Pradesh,surface,2011,2011,3
+pmid:30109197,Punjab,surface,2015,2017,
+pmid:17530432,Delhi,tap,2000,2005,85

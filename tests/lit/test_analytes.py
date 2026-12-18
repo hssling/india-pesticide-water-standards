@@ -74,3 +74,53 @@ def test_census_state_of_an_active_outside_the_census():
     assert v1_status("not-an-active") == "not_in_census"
     with pytest.raises(ValueError):
         census_state(None)
+
+
+# Task 16 (DEV-10): spellings met in the extracted data resolve by chemical identity; unknown actives stay unmatched
+import pytest  # noqa: E402
+
+from pws.lit.analytes import resolve_analyte as _resolve  # noqa: E402
+
+
+@pytest.mark.parametrize("name,kind,parent", [
+    ("pp-DDT", "isomer", "ddt"), ("op-DDT", "isomer", "ddt"), ("pp-DDE", None, "ddt"), ("pp-DDD", None, "ddt"),
+    ("4,4-DDE", None, "ddt"), ("2,4-DDE", None, "ddt"),
+    ("α-Endosulphan", "isomer", "endosulfan"), ("β-Endosulphan", "isomer", "endosulfan"),
+    ("endosulphan I", "isomer", "endosulfan"), ("endosulphan II", "isomer", "endosulfan"),
+    ("α-Endosulfan (Endo I)", "isomer", "endosulfan"), ("Endosulfan sulphate (Endo-SO4)", "metabolite", "endosulfan"),
+    ("a-Endosulfan", "isomer", "endosulfan"), ("b-Endosulfan", "isomer", "endosulfan"),
+    ("Σ HCH", "sum", "hch"), ("ΣHCHs", "sum", "hch"), ("total HCHs (sum HCH)", "sum", "hch"), ("T-BHC", "sum", "hch"),
+    ("Σ-HCH (sum total of α-, β-, γ-, and δ-HCH)", "sum", "hch"),
+    ("Σ DDT", "sum", "ddt"), ("ΣDDTs", "sum", "ddt"), ("total DDTs (sum DDT)", "sum", "ddt"),
+    ("DDT (sum of p,p'-DDE, p,p'-DDD and p,p'-DDT)", "sum", "ddt"),
+    ("Σ Endosulfan", "sum", "endosulfan"), ("ΣENDOs", "sum", "endosulfan"), ("total endosulphan", "sum", "endosulfan"),
+    ("T-endosulfan", "sum", "endosulfan"), ("total endosulfan (sum endosulfan)", "sum", "endosulfan"),
+    ("Σ OCPs", "class_total", None), ("ΣOCP", "class_total", None), ("total OCPs (sum OCP)", "class_total", None),
+    ("ΣOther OCP", "class_total", None), ("pesticide residues (not itemised)", "class_total", None),
+    ("Parathion methyl", "parent", "parathion-methyl"), ("Me-Parathion", "parent", "parathion-methyl"),
+    ("Hexaconazol", "parent", "hexaconazole"), ("Carbendazim (Azole)", "parent", "carbendazim"),
+    ("α-Chlordane", "isomer", "chlordane"), ("γ-chlordane", "isomer", "chlordane"), ("cis-chlordane", "isomer", "chlordane"),
+    ("trans-chlordane", "isomer", "chlordane"), ("Σ Chlordane", "sum", "chlordane"), ("Total Chlordane", "sum", "chlordane"),
+    ("Heptachlor epoxide-A", "metabolite", "heptachlor"), ("Heptachlor Epoxide B", "metabolite", "heptachlor"),
+    ("Total Heptachlor", "sum", "heptachlor"), ("Σ Heptachlor", "sum", "heptachlor"), ("HEPs", "sum", "heptachlor"),
+    ("Endrin aldehyde", "metabolite", "endrin"), ("Aldicarb sulfoxide", "metabolite", "aldicarb"),
+    ("fipronil sulfide", "metabolite", "fipronil"), ("fipronil sulfon", "metabolite", "fipronil"),
+    ("atrazine-desethyl", "metabolite", "atrazine"), ("atrazine-desisopropyl", "metabolite", "atrazine"),
+    ("metribuzin-diketo", "metabolite", "metribuzin"), ("metribuzin-desamino", "metabolite", "metribuzin"),
+])
+def test_measured_spellings_resolve(name, kind, parent):
+    m = _resolve(name)
+    assert m.parent_key == parent and m.kind != "unmatched"
+    if kind:
+        assert m.kind == kind
+
+
+@pytest.mark.parametrize("name", ["Methoxychlor", "HCB", "mirex", "strychnine", "EPTC", "DEET", "monuron", "oxadixyl"])
+def test_actives_in_no_census_source_stay_unmatched(name):
+    assert _resolve(name).kind == "unmatched"
+
+
+def test_existing_aliases_keep_their_meaning():
+    assert _resolve("endosulfan (alpha+beta+sulphate)").kind == "sum"
+    assert _resolve("2,4-D").parent_key == "2,4-d" and _resolve("2,4-D").kind == "parent"
+    assert _resolve("p,p'-DDT").kind == "isomer"

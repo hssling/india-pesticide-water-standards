@@ -20,6 +20,7 @@ class Record:
     language: str = ""
     pmcid: str = ""
     pub_types: tuple = ()
+    authors: str = ""   # surnames joined with ";" (study 32: the duplicate-population check, Task 11)
 
 
 def is_non_english(language) -> bool | None:
@@ -48,6 +49,21 @@ def _raw(pattern, text):
     return found[1] if found else ""
 
 
+def _surname(name) -> str:
+    """The surname of "Kumar R" / "Kumar R." / "Kumar": the first word."""
+    return str(name or "").strip().split(" ")[0].strip(" .,") if str(name or "").strip() else ""
+
+
+def _europepmc_authors(r) -> str:
+    listed = (r.get("authorList") or {}).get("author") or []
+    if isinstance(listed, dict):
+        listed = [listed]
+    names = [a.get("lastName") or _surname(a.get("fullName")) for a in listed if isinstance(a, dict)]
+    if not names:
+        names = [_surname(n) for n in str(r.get("authorString", "")).split(",")]
+    return ";".join(n for n in names if n)
+
+
 def parse_pubmed(xml):
     out = []
     # textbook chapters (StatPearls and the like) come as PubmedBookArticle
@@ -64,7 +80,8 @@ def parse_pubmed(xml):
                                                                          own))),
                           _first(r"<PubDate>.*?(\d{4})", own), _first(r"<ISOAbbreviation>(.*?)<", own)
                           or _first(r"<BookTitle[^>]*>(.*?)</BookTitle>", own), abstract,
-                          {"pubmed"}, language, _first(r'<ArticleId IdType="pmc">(PMC\d+)</ArticleId>', own), pub_types))
+                          {"pubmed"}, language, _first(r'<ArticleId IdType="pmc">(PMC\d+)</ArticleId>', own), pub_types,
+                          ";".join(_text(n) for n in re.findall(r"<LastName>(.*?)</LastName>", own, re.S))))
     return out
 
 
@@ -78,7 +95,7 @@ def parse_europepmc(obj):
                           str(r.get("pubYear", "")),
                           r.get("journalTitle") or r.get("journalInfo", {}).get("journal", {}).get("title", ""),
                           _text(r.get("abstractText", "")), {"europepmc"}, str(r.get("language", "")).strip().lower(),
-                          str(r.get("pmcid", "")).strip(), tuple(str(t) for t in pub_types)))
+                          str(r.get("pmcid", "")).strip(), tuple(str(t) for t in pub_types), _europepmc_authors(r)))
     return out
 
 
@@ -97,11 +114,12 @@ def dedupe(records):
                      if k in index and not (k.startswith("title:") and clash(index[k], record))), None)
         if kept is None:
             kept = Record(keys[0], record.pmid, record.doi.lower(), record.title, record.year, record.journal,
-                          record.abstract, set(record.sources), record.language, record.pmcid, tuple(record.pub_types))
+                          record.abstract, set(record.sources), record.language, record.pmcid, tuple(record.pub_types),
+                          record.authors)
             out.append(kept)
         else:
             kept.sources |= record.sources
-            for name in ("pmid", "doi", "abstract", "journal", "language", "pmcid"):
+            for name in ("pmid", "doi", "abstract", "journal", "language", "pmcid", "authors"):
                 setattr(kept, name, getattr(kept, name) or getattr(record, name))
             kept.pub_types = tuple(dict.fromkeys(kept.pub_types + tuple(record.pub_types)))
         index.update({k: kept for k in keys})

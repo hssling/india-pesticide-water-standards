@@ -1,0 +1,68 @@
+{
+ "title": "Pesticides measured in India's drinking water and its sources against the limits its standards name: systematic review and regulatory census (code and data, v2.0.0)",
+ "upload_type": "software",
+ "version": "2.0.0",
+ "publication_date": "2026-12-19",
+ "access_right": "open",
+ "license": "mit",
+ "creators": [
+  {
+   "name": "Siddalingaiah, H S",
+   "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India",
+   "orcid": "0000-0002-4771-8285"
+  }
+ ],
+ "keywords": [
+  "pesticides",
+  "drinking water standards",
+  "IS 10500",
+  "WHO guidelines",
+  "pesticide regulation",
+  "One Health",
+  "India",
+  "groundwater",
+  "exposure",
+  "NFHS-5",
+  "systematic review",
+  "pesticide concentrations"
+ ],
+ "description": "<p>Version 2.0.0 completes the measured layer registered in analysis plan v0.2 (doi 10.5281/zenodo.25343399): a systematic review of published measurements of pesticides in Indian drinking water and its untreated sources (sampled 2000 onward), joined to the v1 census of India's registered pesticides against IS 10500, IS 14543, FSSAI and WHO drinking-water values. PubMed and Europe PMC were searched on 18 December 2026; language-model readers screened, extracted and verified, and the author checked a random sample (deviations DEV-4 to DEV-11). 31 studies gave 701 result rows from 14 States and Union Territories; each reported maximum is judged above, not above or cannot judge against IS 10500, 0.1 ug/L and the WHO guideline value. Outputs include the flagged rows, summary tables, per-family concentrations, the rows above IS 10500, PRISMA counts, the State context table (NFHS-5, DPPQS), the supplement workbook and the run report with every ruling.</p><p>Code: MIT licence; aggregate tables and extracted values: CC BY 4.0. Full texts, author-obtained PDFs and the BIS standards are not redistributed; the extraction holds no text from the papers.</p>",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/hssling/india-pesticide-water-standards/tree/v2.0.0",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.25343399",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25133225",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25130030",
+   "relation": "isNewVersionOf",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25091533",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.25323584",
+   "relation": "isDerivedFrom",
+   "resource_type": "software",
+   "scheme": "doi"
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+parent_key,census_state,v1_status,water_type,source_water,n_studies,states,samples,detection_frequency_min,detection_frequency_max,central_types,per_sample_above_0_1,rows_with_issue,is10500_above,is10500_not_above,is10500_cannot_judge,benchmark_0_1_above,benchmark_0_1_not_above,benchmark_0_1_cannot_judge,who_gv_above,who_gv_not_above,who_gv_cannot_judge
+"2,4-d",named_is10500,registered,handpump_borewell,False,1,Uttar Pradesh,26.0,,,,,0,0,0,1,0,0,1,0,0,1
+"2,4-d",named_is10500,registered,surface,True,3,Delhi;Uttar Pradesh;multiple,34.0,100.0,100.0,mean,,0,0,0,3,0,0,3,0,0,3
+acephate,neither,registered,surface,True,1,Uttar Pradesh,7.0,85.0,85.0,,,0,0,0,1,0,0,1,0,0,1
+acetamiprid,neither,registered,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,0.0,0,0,0,1,0,1,0,0,0,1
+alachlor,not_registered,banned,groundwater_other,True,1,West Bengal,235.0,50.0,50.0,,,0,0,0,1,0,0,1,0,0,1
+aldicarb,not_registered,banned,surface,True,2,Punjab;Uttar Pradesh,7.0,,,,,0,0,0,2,1,0,1,1,0,1
+aldrin,not_registered,banned,dug_well,False,2,Gujarat;Uttar Pradesh,42.0,,,mean,,0,1,0,1,1,0,1,1,0,1
+aldrin,not_registered,banned,groundwater_other,True,3,Gujarat;Haryana;Uttar Pradesh,84.0,,,mean,,0,1,0,2,1,1,1,1,0,2
+aldrin,not_registered,banned,handpump_borewell,False,3,Gujarat;Uttar Pradesh,72.0,,,mean,0.0,0,1,0,2,1,2,0,1,0,2
+aldrin,not_registered,banned,surface,True,9,Delhi;Gujarat;Tamil Nadu;Uttar Pradesh;West Bengal;multiple,133.0,,,mean;median,0.0,0,4,0,6,3,6,1,4,0,6
+anilofos,neither,registered,groundwater_other,True,1,West Bengal,16.0,,,,,0,0,0,1,0,1,0,0,0,1
+anilofos,neither,registered,surface,True,1,West Bengal,32.0,,,,,0,0,0,1,0,1,0,0,0,1
+atrazine,named_is10500,registered,groundwater_other,True,2,West Bengal,251.0,,,,,0,0,1,1,0,1,1,0,0,2
+atrazine,named_is10500,registered,handpump_borewell,False,2,Uttar Pradesh;multiple,77.0,2.0,2.0,median,0.0,0,0,1,2,0,2,1,0,0,3
+atrazine,named_is10500,registered,surface,True,7,Delhi;Punjab;Uttar Pradesh;West Bengal;multiple,93.0,82.0,90.0,,,0,1,2,7,2,1,7,1,0,9
+azoxystrobin,neither,registered,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,1,0,0,0,1
+azoxystrobin,neither,registered,surface,True,1,multiple,11.0,,,,,0,0,0,1,0,0,1,0,0,1
+bentazone,who_only,registered,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,1,0,0,0,1
+bentazone,who_only,registered,surface,True,1,multiple,11.0,,,,,0,0,0,1,0,0,1,0,0,1
+buprofezin,neither,registered,groundwater_other,True,1,West Bengal,16.0,,,,,0,0,0,1,0,1,0,0,0,1
+buprofezin,neither,registered,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,1,0,0,0,1
+buprofezin,neither,registered,surface,True,1,West Bengal,32.0,,,,,0,0,0,1,0,1,0,0,0,1
+butachlor,named_is10500,registered,groundwater_other,True,2,West Bengal,251.0,50.0,50.0,mean,,0,0,1,1,0,1,1,0,0,2
+butachlor,named_is10500,registered,surface,True,2,West Bengal,64.0,90.0,90.0,,,0,0,1,1,0,1,1,0,0,2
+captan,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+captan,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+captan,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+captan,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+carbaryl,not_registered,banned,groundwater_other,True,1,West Bengal,16.0,,,,,0,0,0,1,0,1,0,0,0,1
+carbaryl,not_registered,banned,surface,True,1,West Bengal,32.0,,,,,0,0,0,1,0,1,0,0,0,1
+carbendazim,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+carbendazim,neither,registered,handpump_borewell,False,2,Jammu and Kashmir;multiple,51.0,16.0,16.0,median,,1,0,0,2,0,1,1,0,0,2
+carbendazim,neither,registered,surface,True,4,Jammu and Kashmir;Punjab;Uttar Pradesh;multiple,18.0,,,,,1,0,0,4,1,0,3,0,0,4
+carbendazim,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+carbofuran,who_only,restricted_registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+carbofuran,who_only,restricted_registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+carbofuran,who_only,restricted_registered,surface,True,2,Jammu and Kashmir;Punjab,,18.18,18.18,,,1,0,0,2,1,0,1,1,0,1
+carbofuran,who_only,restricted_registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+carboxin,neither,registered,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,1,0,0,0,1
+carboxin,neither,registered,surface,True,1,multiple,11.0,,,,,0,0,0,1,0,0,1,0,0,1
+chlorantraniliprole,neither,registered,surface,True,1,multiple,11.0,91.0,91.0,,,0,0,0,1,0,0,1,0,0,1
+chlordane,not_registered,banned,dug_well,False,1,Uttar Pradesh,42.0,,,mean,,0,0,0,3,0,3,0,0,1,2
+chlordane,not_registered,banned,groundwater_other,True,1,Haryana,12.0,,,,,0,0,0,1,0,0,1,0,0,1
+chlordane,not_registered,banned,handpump_borewell,False,1,Uttar Pradesh,54.0,,,mean,,0,0,0,3,0,3,0,0,1,2
+chlordane,not_registered,banned,surface,True,3,Tamil Nadu;Uttar Pradesh,71.0,,,mean,,0,0,0,8,0,8,0,0,2,6
+chlorothalonil,who_only,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+chlorothalonil,who_only,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+chlorothalonil,who_only,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+chlorothalonil,who_only,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+chlorpyrifos,named_is10500,restricted_registered,dug_well,False,1,Rajasthan,88.0,,,,,0,0,1,0,1,0,0,0,1,0
+chlorpyrifos,named_is10500,restricted_registered,groundwater_other,True,4,Haryana;Jammu and Kashmir;West Bengal,263.0,,,mean,,1,0,2,2,2,0,2,0,2,2
+chlorpyrifos,named_is10500,restricted_registered,handpump_borewell,False,4,Jammu and Kashmir;Rajasthan;Uttar Pradesh,129.0,,,median,,1,0,3,1,2,1,1,0,3,1
+chlorpyrifos,named_is10500,restricted_registered,surface,True,6,Gujarat;Jammu and Kashmir;Rajasthan;Uttar Pradesh;West Bengal;multiple,178.0,9.0,9.0,,,1,1,4,1,4,1,1,1,4,1
+chlorpyrifos,named_is10500,restricted_registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+class_total:total OCPs (sum OCP),class_total,class_total,surface,True,1,West Bengal;multiple,36.0,88.0,100.0,mean,,0,0,0,2,0,0,2,0,0,2
+class_total:Σ OCPs,class_total,class_total,dug_well,False,1,Uttar Pradesh,42.0,,,mean,,0,0,0,1,0,0,1,0,0,1
+class_total:Σ OCPs,class_total,class_total,handpump_borewell,False,1,Uttar Pradesh,54.0,,,mean,,0,0,0,1,0,0,1,0,0,1
+class_total:Σ OCPs,class_total,class_total,surface,True,1,Uttar Pradesh,23.0,,,median,,0,0,0,1,0,0,1,0,0,1
+class_total:ΣOCP,class_total,class_total,surface,True,1,Tamil Nadu,48.0,,,,,0,0,0,1,0,0,1,0,0,1
+class_total:ΣOCPs,class_total,class_total,surface,True,1,Uttar Pradesh,,,,mean,,0,0,0,1,0,0,1,0,0,1
+class_total:ΣOther OCP,class_total,class_total,surface,True,1,Tamil Nadu,48.0,,,,,0,0,0,1,0,0,1,0,0,1
+clothianidin,neither,registered,handpump_borewell,False,1,multiple,51.0,4.0,4.0,median,0.0,0,0,0,1,0,1,0,0,0,1
+clothianidin,neither,registered,surface,True,1,multiple,11.0,45.0,45.0,,,0,0,0,1,0,1,0,0,0,1
+copper oxychloride,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+copper oxychloride,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+copper oxychloride,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+copper oxychloride,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+cypermethrin,who_only,registered,groundwater_other,True,1,Haryana,12.0,,,,,0,0,0,1,0,1,0,0,0,1
+ddt,named_is10500,restricted_registered,dug_well,False,3,Gujarat;Rajasthan;Uttar Pradesh,130.0,,,mean,,0,1,1,7,3,3,3,1,1,7
+ddt,named_is10500,restricted_registered,groundwater_other,True,5,Gujarat;Haryana;Uttar Pradesh;West Bengal,335.0,67.0,67.0,mean,,0,0,1,18,5,12,2,0,1,18
+ddt,named_is10500,restricted_registered,handpump_borewell,False,6,Delhi;Gujarat;Rajasthan;Uttar Pradesh,307.0,100.0,100.0,mean,0.0,0,7,1,17,11,10,4,7,1,17
+ddt,named_is10500,restricted_registered,surface,True,14,Delhi;Gujarat;Rajasthan;Tamil Nadu;Uttar Pradesh;West Bengal;multiple,341.0,,,mean;median,0.0,0,2,6,48,15,27,14,2,6,48
+ddt,named_is10500,restricted_registered,tap,False,2,Delhi,250.0,64.0,64.0,,,0,1,1,7,1,0,8,1,1,7
+deltamethrin,who_only,registered,groundwater_other,True,1,Haryana,12.0,,,,,0,0,0,1,0,1,0,0,0,1
+diazinon,not_registered,banned,groundwater_other,True,1,West Bengal,235.0,,,,,0,0,0,1,0,0,1,0,0,1
+dicofol,not_registered,banned,dug_well,False,1,Rajasthan,88.0,,,,,0,0,0,1,1,0,0,0,0,1
+dicofol,not_registered,banned,groundwater_other,True,2,Madhya Pradesh;West Bengal,27.0,,,,,0,0,0,2,0,1,1,0,0,2
+dicofol,not_registered,banned,handpump_borewell,False,1,Rajasthan,98.0,,,,,0,0,0,1,1,0,0,0,0,1
+dicofol,not_registered,banned,surface,True,2,Madhya Pradesh;West Bengal,43.0,,,,,0,0,0,2,0,1,1,0,0,2
+dieldrin,not_registered,banned,dug_well,False,2,Rajasthan;Uttar Pradesh,130.0,,,mean,,0,1,0,1,1,1,0,1,0,1
+dieldrin,not_registered,banned,handpump_borewell,False,4,Rajasthan;Uttar Pradesh,175.0,,,mean,1.0,0,3,0,1,3,1,0,3,0,1
+dieldrin,not_registered,banned,surface,True,7,Delhi;Tamil Nadu;Uttar Pradesh;West Bengal;multiple,133.0,,,mean,1.0,0,2,0,6,2,5,1,2,0,6
+difenoconazole,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+difenoconazole,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+difenoconazole,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,1,0,0,0,0,1
+difenoconazole,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+dimethoate,who_only,restricted_registered,groundwater_other,True,3,Haryana;Jammu and Kashmir;West Bengal,28.0,,,,,1,0,0,3,0,1,2,0,1,2
+dimethoate,who_only,restricted_registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+dimethoate,who_only,restricted_registered,surface,True,3,Delhi;Jammu and Kashmir;West Bengal,52.0,,,mean,,1,0,0,3,0,1,2,0,1,2
+dimethoate,who_only,restricted_registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+dithianon,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+dithianon,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+dithianon,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+dithianon,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+diuron,neither,registered,handpump_borewell,False,2,Uttar Pradesh;multiple,77.0,31.0,31.0,median,0.0,0,0,0,2,0,1,1,0,0,2
+diuron,neither,registered,surface,True,3,Uttar Pradesh;multiple,21.0,85.0,100.0,,,0,0,0,3,0,1,2,0,0,3
+dodine,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+dodine,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+dodine,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+dodine,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+endosulfan,not_registered,banned,dug_well,False,3,Gujarat;Rajasthan;Uttar Pradesh,130.0,,,mean,,0,1,1,4,2,4,0,0,0,6
+endosulfan,not_registered,banned,groundwater_other,True,5,Gujarat;Haryana;Madhya Pradesh;Uttar Pradesh;West Bengal,111.0,,,mean,,0,2,0,10,6,4,2,0,0,12
+endosulfan,not_registered,banned,handpump_borewell,False,5,Gujarat;Rajasthan;Uttar Pradesh,175.0,,,mean,0.0,0,3,2,6,4,5,2,0,0,11
+endosulfan,not_registered,banned,surface,True,12,Delhi;Gujarat;Madhya Pradesh;Rajasthan;Uttar Pradesh;West Bengal;multiple,260.0,0.0,92.0,mean;median,0.0,0,8,5,19,10,16,6,0,0,32
+endosulfan,not_registered,banned,tap,False,1,Delhi,85.0,36.0,36.0,,,0,1,0,2,0,0,3,0,0,3
+endrin,not_registered,banned,dug_well,False,1,Uttar Pradesh,42.0,,,mean,,0,0,0,1,0,1,0,0,1,0
+endrin,not_registered,banned,handpump_borewell,False,1,Uttar Pradesh,54.0,,,mean,,0,0,0,1,0,1,0,0,1,0
+endrin,not_registered,banned,surface,True,4,Tamil Nadu;Uttar Pradesh;West Bengal,71.0,,,mean,,0,0,0,5,1,4,0,0,4,1
+ethion,named_is10500,registered,handpump_borewell,False,1,Uttar Pradesh,18.0,,,,0.0,0,0,1,0,0,1,0,0,0,1
+ethion,named_is10500,registered,surface,True,1,Uttar Pradesh,6.0,,,,0.0,0,0,1,0,0,1,0,0,0,1
+fenazaquin,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+fenazaquin,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+fenazaquin,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+fenazaquin,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+fenvalerate,neither,registered,groundwater_other,True,1,Haryana,12.0,,,,,0,0,0,1,0,0,1,0,0,1
+fipronil,neither,registered,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,1,0,0,0,1
+fipronil,neither,registered,surface,True,1,multiple,11.0,,,,,0,0,0,3,0,0,3,0,0,3
+flubendiamide,neither,registered,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,1,0,0,0,1
+fluchloralin,neither,registered,groundwater_other,True,1,West Bengal,16.0,,,,,0,0,0,1,0,1,0,0,0,1
+fluchloralin,neither,registered,surface,True,1,West Bengal,32.0,,,,,0,0,0,1,0,1,0,0,0,1
+flusilazole,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+flusilazole,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+flusilazole,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+flusilazole,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+fluvalinate,neither,registered,groundwater_other,True,1,Haryana,12.0,,,,,0,0,0,1,0,0,1,0,0,1
+hch,not_registered,banned,dug_well,False,3,Gujarat;Rajasthan;Uttar Pradesh,130.0,,,mean,,0,6,0,2,6,0,2,0,0,8
+hch,not_registered,banned,groundwater_other,True,5,Gujarat;Haryana;Madhya Pradesh;Uttar Pradesh;West Bengal,111.0,,,mean,,0,8,6,2,7,7,2,0,0,16
+hch,not_registered,banned,handpump_borewell,False,8,Delhi;Gujarat;Rajasthan;Uttar Pradesh,312.0,0.0,0.0,mean,1.0,0,14,1,7,12,3,7,0,0,22
+hch,not_registered,banned,surface,True,15,Delhi;Gujarat;Madhya Pradesh;Tamil Nadu;Uttar Pradesh;West Bengal;multiple,258.0,85.42,100.0,mean;median,1.0,0,26,9,14,22,16,11,0,0,49
+hch,not_registered,banned,tap,False,1,Delhi,165.0,,,,,0,1,0,1,0,1,1,0,0,2
+heptachlor,not_registered,banned,dug_well,False,1,Uttar Pradesh,42.0,,,mean,,0,0,0,4,1,2,1,0,0,4
+heptachlor,not_registered,banned,groundwater_other,True,1,Haryana,12.0,,,,,0,0,0,1,0,0,1,0,0,1
+heptachlor,not_registered,banned,handpump_borewell,False,1,Uttar Pradesh,54.0,,,mean,,0,0,0,4,0,3,1,0,0,4
+heptachlor,not_registered,banned,surface,True,6,Tamil Nadu;Uttar Pradesh;West Bengal;multiple,107.0,100.0,100.0,mean;median,,0,0,0,15,3,10,2,0,0,15
+hexaconazole,neither,registered,groundwater_other,True,2,Jammu and Kashmir;Madhya Pradesh,11.0,,,,,1,0,0,2,0,0,2,0,0,2
+hexaconazole,neither,registered,handpump_borewell,False,2,Jammu and Kashmir;multiple,51.0,4.0,4.0,median,,1,0,0,2,0,1,1,0,0,2
+hexaconazole,neither,registered,surface,True,3,Jammu and Kashmir;Madhya Pradesh;multiple,22.0,,,,,1,0,0,3,0,0,3,0,0,3
+hexaconazole,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+hexythiazox,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+hexythiazox,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+hexythiazox,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+hexythiazox,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+imidacloprid,neither,registered,handpump_borewell,False,1,multiple,51.0,8.0,8.0,median,0.0,0,0,0,1,0,1,0,0,0,1
+imidacloprid,neither,registered,surface,True,1,multiple,11.0,64.0,64.0,,,0,0,0,1,0,1,0,0,0,1
+lindane,not_registered,banned,dug_well,False,2,Gujarat;Uttar Pradesh,42.0,,,mean,,0,0,2,0,2,0,0,0,2,0
+lindane,not_registered,banned,groundwater_other,True,6,Gujarat;Haryana;Madhya Pradesh;Uttar Pradesh;West Bengal,346.0,,,mean,,0,0,4,2,2,2,2,0,4,2
+lindane,not_registered,banned,handpump_borewell,False,6,Delhi;Gujarat;Uttar Pradesh,210.0,100.0,100.0,mean,6.0,0,1,4,1,4,1,1,1,4,1
+lindane,not_registered,banned,surface,True,14,Delhi;Gujarat;Madhya Pradesh;Rajasthan;Tamil Nadu;Uttar Pradesh;West Bengal;multiple,275.0,100.0,100.0,mean;median,1.0,0,2,10,3,7,5,3,2,10,3
+lindane,not_registered,banned,tap,False,2,Delhi,250.0,72.0,72.0,,,0,1,0,1,1,0,1,1,0,1
+malathion,named_is10500,restricted_registered,groundwater_other,True,3,Haryana;West Bengal,263.0,,,,,0,0,2,2,0,1,3,0,0,4
+malathion,named_is10500,restricted_registered,handpump_borewell,False,2,Uttar Pradesh,23.0,,,,10.0,0,0,2,0,1,1,0,0,0,2
+malathion,named_is10500,restricted_registered,surface,True,4,Delhi;Uttar Pradesh;West Bengal,90.0,75.0,75.0,mean,1.0,0,0,2,3,1,1,3,0,0,5
+mancozeb,neither,restricted_registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+mancozeb,neither,restricted_registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+mancozeb,neither,restricted_registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+mancozeb,neither,restricted_registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+metalaxyl,neither,registered,groundwater_other,True,1,West Bengal,16.0,,,,,0,0,0,1,0,1,0,0,0,1
+metalaxyl,neither,registered,handpump_borewell,False,1,multiple,51.0,6.0,6.0,median,,0,0,0,1,0,1,0,0,0,1
+metalaxyl,neither,registered,surface,True,1,West Bengal,32.0,,,,,0,0,0,1,0,1,0,0,0,1
+metiram,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+metiram,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+metiram,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+metiram,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+metribuzin,neither,registered,surface,True,1,multiple,11.0,,,,,0,0,0,3,0,0,3,0,0,3
+monocrotophos,named_is10500,restricted_registered,groundwater_other,True,2,Haryana;West Bengal,28.0,,,,,0,0,1,1,0,1,1,0,0,2
+monocrotophos,named_is10500,restricted_registered,surface,True,1,West Bengal,32.0,,,,,0,0,1,0,0,1,0,0,0,1
+myclobutanil,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+myclobutanil,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+myclobutanil,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+myclobutanil,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+parathion-methyl,not_registered,banned,groundwater_other,True,3,Haryana;West Bengal,263.0,,,,,0,0,1,2,0,1,2,0,0,3
+parathion-methyl,not_registered,banned,handpump_borewell,False,2,Uttar Pradesh,23.0,,,,0.0,0,0,2,0,0,2,0,0,0,2
+parathion-methyl,not_registered,banned,surface,True,6,Delhi;Gujarat;Punjab;Uttar Pradesh;West Bengal,150.0,,,mean,0.0,0,2,1,3,3,1,2,0,0,6
+pendimethalin,who_only,registered,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,1,0,0,1,0
+phorate,not_registered,banned,groundwater_other,True,1,West Bengal,16.0,,,,,0,0,1,0,0,1,0,0,0,1
+phorate,not_registered,banned,surface,True,1,West Bengal,32.0,,,,,0,0,1,0,1,0,0,0,0,1
+phosalone,neither,registered,groundwater_other,True,1,West Bengal,16.0,,,,,0,0,0,1,0,1,0,0,0,1
+phosalone,neither,registered,surface,True,1,West Bengal,32.0,,,,,0,0,0,1,0,1,0,0,0,1
+phosphamidon,not_registered,banned,groundwater_other,True,1,West Bengal,16.0,,,,,0,0,0,1,0,1,0,0,0,1
+phosphamidon,not_registered,banned,surface,True,1,West Bengal,32.0,,,,,0,0,0,1,0,1,0,0,0,1
+pretilachlor,neither,registered,groundwater_other,True,1,West Bengal,16.0,,,,,0,0,0,1,0,1,0,0,0,1
+pretilachlor,neither,registered,surface,True,1,West Bengal,32.0,,,,,0,0,0,1,0,1,0,0,0,1
+profenofos,neither,registered,groundwater_other,True,1,Karnataka,,,,,,0,0,0,1,0,0,1,0,0,1
+propargite,neither,registered,groundwater_other,True,1,West Bengal,16.0,,,,,0,0,0,1,0,1,0,0,0,1
+propargite,neither,registered,surface,True,1,West Bengal,32.0,,,,,0,0,0,1,0,1,0,0,0,1
+propiconazole,neither,registered,surface,True,1,multiple,11.0,,,,,0,0,0,1,0,0,1,0,0,1
+propineb,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+propineb,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+propineb,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+propineb,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+pyraclostrobin,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+pyraclostrobin,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+pyraclostrobin,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+pyraclostrobin,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+quinalphos,neither,restricted_registered,groundwater_other,True,3,Haryana;Jammu and Kashmir;West Bengal,28.0,,,,,1,0,0,3,0,1,2,0,0,3
+quinalphos,neither,restricted_registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+quinalphos,neither,restricted_registered,surface,True,2,Jammu and Kashmir;West Bengal,32.0,,,,,1,0,0,2,0,1,1,0,0,2
+quinalphos,neither,restricted_registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+spiromesifen,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+spiromesifen,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+spiromesifen,neither,registered,surface,True,2,Jammu and Kashmir;Punjab,,,,,,2,0,0,2,0,0,2,0,0,2
+spiromesifen,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+tebuconazole,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+tebuconazole,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+tebuconazole,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+tebuconazole,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+thiacloprid,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+thiacloprid,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+thiacloprid,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+thiacloprid,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+thiamethoxam,neither,registered,handpump_borewell,False,1,multiple,51.0,4.0,4.0,median,0.0,0,0,0,1,0,1,0,0,0,1
+thiamethoxam,neither,registered,surface,True,1,multiple,11.0,73.0,73.0,,,0,0,0,1,0,1,0,0,0,1
+triazophos,not_registered,banned,groundwater_other,True,1,Haryana,12.0,,,,,0,0,0,1,0,0,1,0,0,1
+triazophos,not_registered,banned,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,1,0,0,0,1
+tricyclazole,neither,registered,handpump_borewell,False,1,multiple,51.0,6.0,6.0,median,,0,0,0,1,0,1,0,0,0,1
+tricyclazole,neither,registered,surface,True,1,multiple,11.0,73.0,73.0,,,0,0,0,1,0,1,0,0,0,1
+trifloxystrobin,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+trifloxystrobin,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+trifloxystrobin,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+trifloxystrobin,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+"unmatched:2,6-Dichlorobenzamide",unmatched,unmatched,handpump_borewell,False,1,multiple,51.0,18.0,18.0,median,,0,0,0,1,0,0,1,0,0,1
+unmatched:2-Pentylphenol,unmatched,unmatched,surface,True,1,Uttar Pradesh,7.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:2-phenoxypropionic acid,unmatched,unmatched,handpump_borewell,False,1,Uttar Pradesh,26.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:2-phenoxypropionic acid,unmatched,unmatched,surface,True,1,Uttar Pradesh,3.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:4-chlorophenoxyacetic acid,unmatched,unmatched,handpump_borewell,False,1,Uttar Pradesh,26.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:4-chlorophenoxyacetic acid,unmatched,unmatched,surface,True,1,Uttar Pradesh,3.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:Bromoxynil,unmatched,unmatched,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,0,1,0,0,1
+unmatched:Chloridazon-desphenyl-methyl,unmatched,unmatched,surface,True,1,Uttar Pradesh,7.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:Cycluron,unmatched,unmatched,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,0,1,0,0,1
+unmatched:Cyprodinil,unmatched,unmatched,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,0,1,0,0,1
+unmatched:DEET,unmatched,unmatched,surface,True,1,multiple,10.0,100.0,100.0,,,0,0,0,1,0,0,1,0,0,1
+unmatched:EPTC,unmatched,unmatched,surface,True,1,multiple,10.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:Fenuron,unmatched,unmatched,handpump_borewell,False,1,multiple,51.0,16.0,16.0,median,,0,0,0,1,0,0,1,0,0,1
+unmatched:HCB,unmatched,unmatched,dug_well,False,1,Uttar Pradesh,42.0,,,mean,,0,0,0,1,0,0,1,0,0,1
+unmatched:HCB,unmatched,unmatched,handpump_borewell,False,1,Uttar Pradesh,54.0,,,mean,,0,0,0,1,0,0,1,0,0,1
+unmatched:HCB,unmatched,unmatched,surface,True,3,Tamil Nadu;Uttar Pradesh,71.0,,,mean;median,,0,0,0,3,0,0,3,0,0,3
+unmatched:Haloxyfop-methyl,unmatched,unmatched,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,0,1,0,0,1
+unmatched:Imazaquin,unmatched,unmatched,surface,True,1,Uttar Pradesh,7.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:Methoxychlor,unmatched,unmatched,dug_well,False,2,Gujarat;Uttar Pradesh,42.0,,,mean,,0,0,0,2,0,0,2,0,0,2
+unmatched:Methoxychlor,unmatched,unmatched,groundwater_other,True,1,Gujarat,,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:Methoxychlor,unmatched,unmatched,handpump_borewell,False,2,Gujarat;Uttar Pradesh,54.0,,,mean,,0,0,0,2,0,0,2,0,0,2
+unmatched:Methoxychlor,unmatched,unmatched,surface,True,4,Gujarat;Punjab;Uttar Pradesh,23.0,0.0,0.0,,,1,0,0,4,0,0,4,0,0,4
+unmatched:Monuron,unmatched,unmatched,handpump_borewell,False,1,multiple,51.0,8.0,8.0,median,,0,0,0,1,0,0,1,0,0,1
+unmatched:Phenoxyacetic acid,unmatched,unmatched,handpump_borewell,False,1,multiple,51.0,2.0,2.0,median,,0,0,0,1,0,0,1,0,0,1
+unmatched:allyxycarb,unmatched,unmatched,surface,True,1,multiple,10.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:diethofencarb,unmatched,unmatched,surface,True,1,multiple,10.0,60.0,60.0,,,0,0,0,1,0,0,1,0,0,1
+unmatched:flumorph,unmatched,unmatched,surface,True,1,multiple,10.0,60.0,60.0,,,0,0,0,1,0,0,1,0,0,1
+unmatched:furan tebufenozide,unmatched,unmatched,surface,True,1,multiple,10.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:imazamethabenz-methyl,unmatched,unmatched,surface,True,1,multiple,10.0,90.0,90.0,,,0,0,0,1,0,0,1,0,0,1
+unmatched:isopropalin,unmatched,unmatched,surface,True,1,multiple,10.0,100.0,100.0,,,0,0,0,1,0,0,1,0,0,1
+unmatched:mipafox,unmatched,unmatched,surface,True,1,multiple,10.0,100.0,100.0,,,0,0,0,1,0,0,1,0,0,1
+unmatched:mirex,unmatched,unmatched,surface,True,1,Tamil Nadu,48.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:monuron,unmatched,unmatched,surface,True,1,multiple,11.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:oxadixyl,unmatched,unmatched,surface,True,1,multiple,10.0,100.0,100.0,,,0,0,0,1,0,0,1,0,0,1
+unmatched:phenoxyacetic acid,unmatched,unmatched,handpump_borewell,False,1,Uttar Pradesh,26.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:phenoxyacetic acid,unmatched,unmatched,surface,True,1,Uttar Pradesh,3.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:phosglycin,unmatched,unmatched,surface,True,1,multiple,10.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:pirimosphos-ethyl,unmatched,unmatched,surface,True,1,multiple,10.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:strychnine,unmatched,unmatched,handpump_borewell,False,1,multiple,4.0,100.0,100.0,,,0,0,0,1,0,0,1,0,0,1
+unmatched:strychnine,unmatched,unmatched,surface,True,1,multiple,10.0,100.0,100.0,,,0,0,0,1,0,0,1,0,0,1
+unmatched:tepraloxydim,unmatched,unmatched,surface,True,1,multiple,10.0,,,,,0,0,0,1,0,0,1,0,0,1
+unmatched:total aldrin (sum aldrin),unmatched,unmatched,surface,True,1,West Bengal;multiple,36.0,,,mean,,0,0,0,2,0,0,2,0,0,2
+zineb,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+zineb,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+zineb,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+zineb,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+ziram,neither,registered,groundwater_other,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+ziram,neither,registered,handpump_borewell,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+ziram,neither,registered,surface,True,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1
+ziram,neither,registered,tap,False,1,Jammu and Kashmir,,,,,,1,0,0,1,0,0,1,0,0,1

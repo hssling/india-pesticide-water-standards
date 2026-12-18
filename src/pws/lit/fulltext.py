@@ -40,31 +40,86 @@ def sections(xml):
     for abstract in root.findall(".//front//abstract"):
         out.append("ABSTRACT: " + _text(abstract))
     body = root.find(".//body")
-    if body is None:
-        return "\n\n".join(out)
-    secs = body.findall("sec")
-    if not secs:
-        out.append(_text(body))
-    for sec in secs:
-        head = sec.find("title")
-        name = _text(head) if head is not None else ""
-        if DROP.match(name):
-            for item in sec.iter():
-                if item.tag in ("table-wrap", "fig"):
-                    out.append(_text(item))
-            continue
-        out.append(f"== {name}\n" + _text(sec))
+    if body is not None:
+        secs = body.findall("sec")
+        if not secs:
+            out.append(_text(body))
+        for sec in (list(body) if secs else []):      # every child: a body-level <p> or table sits beside the <sec>s
+            if sec.tag != "sec":
+                text = _text(sec)
+                if text.strip():
+                    out.append(text)
+                continue
+            head = sec.find("title")
+            name = _text(head) if head is not None else ""
+            if DROP.match(name):
+                for item in sec.iter():
+                    if item.tag in ("table-wrap", "fig"):
+                        out.append(_text(item))
+                continue
+            out.append(f"== {name}\n" + _text(sec))
+    out += _outside_tables(root)
     return "\n\n".join(out)
+
+
+def _outside_tables(root):
+    """Tables held outside <body>: in <floats-group> (common in Europe PMC and PMC XML) and in <back> (appendices,
+    supplementary tables), never the reference list. Concentration tables often live there; without them a paper reads as
+    if it reported no result."""
+    found = []
+    for holder in root.findall(".//floats-group") + root.findall(".//back"):
+        refs = {id(el) for ref_list in holder.iter("ref-list") for el in ref_list.iter()}
+        for item in holder.iter("table-wrap"):
+            if id(item) not in refs:
+                found.append("== " + _text(item))
+    return found
 
 
 def _file_name(key):
     return re.sub(r"[^A-Za-z0-9.-]+", "_", key)
 
 
+TESSDATA = Path("C:/Program Files/Tesseract-OCR/tessdata")
+SCAN_CHARS = 1000  # a page with an image and less text than this may be a scan under a title-block text layer
+ROTATIONS = (0, 90, 270)  # landscape tables are often printed sideways
+
+
+def _ocr_at(page, rotation):
+    """The page's OCR text with the page turned by `rotation` degrees (Tesseract, 300 dpi, English)."""
+    old = page.rotation
+    page.set_rotation(rotation)
+    try:
+        return page.get_textpage_ocr(language="eng", dpi=300, full=True, tessdata=str(TESSDATA)).extractText()
+    finally:
+        page.set_rotation(old)
+
+
+def _readable(text):
+    """Share of tokens that are words of 3+ letters or numbers: OCR of a sideways page is mostly neither."""
+    tokens = text.split()
+    return sum(1 for t in tokens if re.fullmatch(r"[A-Za-z]{3,}|[0-9.,\-]+", t)) / max(1, len(tokens))
+
+
+def _ocr_page(page):
+    """The page's OCR text at its most readable rotation; empty if Tesseract is not installed."""
+    if not TESSDATA.exists():
+        return ""
+    return max((_ocr_at(page, rot) for rot in ROTATIONS), key=_readable)
+
+
 def _pdf_text(data):
+    """The PDF's text, page by page; a scanned page (an image, little text) is read by OCR when that gives more text."""
     import fitz
     with fitz.open(stream=data, filetype="pdf") as doc:
-        return "\n".join(page.get_text() for page in doc)
+        pages = []
+        for page in doc:
+            text = page.get_text()
+            if len(text.strip()) < SCAN_CHARS and page.get_images():
+                ocr = _ocr_page(page)
+                if len(ocr.strip()) > len(text.strip()):
+                    text = ocr
+            pages.append(text)
+        return "\n".join(pages)
 
 
 def _openalex_pdf(record, get, get_bytes, oa_dir):
@@ -97,11 +152,16 @@ def _openalex_pdf(record, get, get_bytes, oa_dir):
     return None
 
 
-def fetch(record, get, author_dir, get_bytes=None, oa_dir=None):
-    """(text, source): source author_pdf, epmc_oa, pmc, openalex_oa or not_obtained (text None)."""
-    pdf = Path(author_dir) / f"{_file_name(record['key'])}.pdf"
-    if pdf.exists():
-        return _pdf_text(pdf.read_bytes()), "author_pdf"
+def fetch(record, get, author_dir=None, get_bytes=None, oa_dir=None):
+    """(text, source): source author_pdf, epmc_oa, pmc, openalex_oa or not_obtained (text None).
+
+    Study 32 reads open sources first; a paper not obtained there is read from `author_dir`, the PDFs the author obtained
+    through institutional access (DEV-8), when that folder is given.
+    `get_bytes` should be `pws.lit.safeget.get_bytes`, which refuses non-public addresses."""
+    if author_dir is not None:
+        pdf = Path(author_dir) / f"{_file_name(record['key'])}.pdf"
+        if pdf.exists():
+            return _pdf_text(pdf.read_bytes()), "author_pdf"
     pmcid = (record.get("pmcid") or "").strip()
     if pmcid:
         for url, source in ((EPMC_XML.format(pmcid), "epmc_oa"), (PMC_XML.format(pmcid.removeprefix("PMC")), "pmc")):
