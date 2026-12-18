@@ -105,6 +105,13 @@ def sheets(root: Path) -> dict:
     out["S2.10_checks"] = pd.concat(c, ignore_index=True).fillna("")
 
     out["S2.11_corrections"] = _csv(root, "data/lit/verification/corrections.csv")
+    conc = []
+    for water, name in (("drinking", "table4.csv"), ("source", "table4_source.csv")):
+        d = _csv(root, f"outputs/lit/{name}")
+        d.insert(0, "water", water)
+        conc.append(d)
+    out["S2.12_concentrations"] = pd.concat(conc, ignore_index=True).fillna("")
+    out["S2.13_above_is10500"] = _csv(root, "outputs/lit/above_rows.csv")
     return out
 
 

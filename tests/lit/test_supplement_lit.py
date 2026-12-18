@@ -11,7 +11,8 @@ spec = importlib.util.spec_from_file_location("supp", ROOT / "src" / "27_supplem
 supp = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(supp)
 ORDER = ["S2.1_search", "S2.2_included", "S2.3_rows", "S2.4_appraisal", "S2.5_ft_excluded", "S2.6_not_retrieved",
-         "S2.7_unmatched", "S2.8_tables", "S2.9_states", "S2.10_checks", "S2.11_corrections"]
+         "S2.7_unmatched", "S2.8_tables", "S2.9_states", "S2.10_checks", "S2.11_corrections",
+         "S2.12_concentrations", "S2.13_above_is10500"]
 
 
 @pytest.fixture(scope="module")
@@ -58,3 +59,10 @@ def test_every_listed_paper_has_an_author(s):
 def test_record_corrections_applied(s):
     inc = s["S2.2_included"].set_index("study_id")
     assert inc.loc["doi:10.29369/ijrbat.2014.02.i.0020", "first_author"] == "Bhimte"
+
+
+def test_concentration_sheets_match_outputs():
+    s = supp.sheets(ROOT)
+    t4 = pd.read_csv(ROOT / "outputs/lit/table4.csv", dtype=str, keep_default_na=False)
+    assert (s["S2.12_concentrations"]["water"] == "drinking").sum() == len(t4)
+    assert len(s["S2.13_above_is10500"]) == len(pd.read_csv(ROOT / "outputs/lit/above_rows.csv"))

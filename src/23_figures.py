@@ -165,7 +165,8 @@ def figs1(root):
         (f"Records screened (title and abstract,\ntwo readers): {n['screened']}\n"
          f"(database records after de-duplication: {n['after_dedupe']})",
          f"Excluded: {n_ta}\n{ex_ta}\nReviews used only for reference chasing: {n['reviews_for_chasing']}"),
-        (f"Sought for full text: {n['sought_full_text']}\n(retracted, removed: {n['retracted']})",
+        (f"Sought for full text: {n['sought_full_text']}\n({n['sought_full_text'] - n['identified_reports']} from screening "
+         f"+ {n['identified_reports']} agency reports,\nwhich enter at full text; retracted, removed: {n['retracted']})",
          f"Not retrieved: {n['not_retrieved']}"),
         (f"Full texts assessed for eligibility: {n['assessed']}", f"Excluded:\n{ex_ft}"),
         (f"Studies included: {n['included_studies']}\nResult rows (State x pesticide x water type): "

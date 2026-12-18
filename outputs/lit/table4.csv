@@ -1,0 +1,39 @@
+family,census_state,studies_detected,rows_detected,rows_measured,states,max_ugL,max_study,df_min,df_max,is10500_value,who_gv_value
+hch,not_registered,7,26,32,Delhi; Gujarat; Rajasthan; Uttar Pradesh,400.0,pmid:20967504,,,0.01; 0.04,
+ddt,named_is10500,6,31,43,Delhi; Gujarat; Rajasthan; Uttar Pradesh,29.55,pmid:12053256,64.0,100.0,1.0,1.0
+lindane,not_registered,6,9,10,Delhi; Gujarat; Uttar Pradesh,2.47,pmid:33388674,72.0,100.0,2.0,2.0
+endosulfan,not_registered,5,18,20,Delhi; Gujarat; Rajasthan; Uttar Pradesh,39.25,pmid:12053256,36.0,36.0,0.4,
+dieldrin,not_registered,4,6,6,Rajasthan; Uttar Pradesh,29.836,pmid:15607785,,,0.03,0.03
+chlorpyrifos,named_is10500,4,6,6,Jammu and Kashmir; Rajasthan; Uttar Pradesh,12.4,pmid:40748577,,,30.0,30.0
+malathion,named_is10500,2,2,2,Uttar Pradesh,16.24,pmid:15607785,,,190.0,
+aldrin,not_registered,2,3,5,Gujarat; Uttar Pradesh,1.407,pmid:25910721,,,0.03,0.03
+diuron,neither,2,2,2,Uttar Pradesh; multiple,0.047,pmid:33038633,31.0,31.0,,
+hexaconazole,neither,2,3,3,Jammu and Kashmir; multiple,0.0013,pmid:33038633,4.0,4.0,,
+dicofol,not_registered,1,2,2,Rajasthan,4.53,pmid:12053256,,,,
+heptachlor,not_registered,1,8,8,Uttar Pradesh,0.3036,pmid:15768514,,,,
+parathion-methyl,not_registered,1,1,2,Uttar Pradesh,0.09,pmid:40748577,,,0.3,
+chlordane,not_registered,1,6,6,Uttar Pradesh,0.0272,pmid:15768514,,,,0.2
+carbendazim,neither,1,1,3,multiple,0.016,pmid:33038633,16.0,16.0,,
+buprofezin,neither,1,1,1,multiple,0.0073,pmid:33038633,2.0,2.0,,
+endrin,not_registered,1,2,2,Uttar Pradesh,0.0064,pmid:15768514,,,,0.6
+imidacloprid,neither,1,1,1,multiple,0.0059,pmid:33038633,8.0,8.0,,
+flubendiamide,neither,1,1,1,multiple,0.0039,pmid:33038633,2.0,2.0,,
+metalaxyl,neither,1,1,1,multiple,0.0029,pmid:33038633,6.0,6.0,,
+pendimethalin,who_only,1,1,1,multiple,0.0017,pmid:33038633,2.0,2.0,,20.0
+bentazone,who_only,1,1,1,multiple,0.0015,pmid:33038633,2.0,2.0,,
+thiamethoxam,neither,1,1,1,multiple,0.0014,pmid:33038633,4.0,4.0,,
+atrazine,named_is10500,1,2,3,multiple,0.0012,pmid:33038633,2.0,2.0,2.0,100.0
+azoxystrobin,neither,1,1,1,multiple,0.001,pmid:33038633,2.0,2.0,,
+fipronil,neither,1,1,1,multiple,0.001,pmid:33038633,2.0,2.0,,
+carboxin,neither,1,1,1,multiple,0.0006,pmid:33038633,2.0,2.0,,
+acetamiprid,neither,1,1,1,multiple,0.0005,pmid:33038633,2.0,2.0,,
+clothianidin,neither,1,1,1,multiple,0.0005,pmid:33038633,4.0,4.0,,
+tricyclazole,neither,1,1,1,multiple,0.0002,pmid:33038633,6.0,6.0,,
+triazophos,not_registered,1,1,1,multiple,0.0001,pmid:33038633,2.0,2.0,,
+difenoconazole,neither,1,2,2,Jammu and Kashmir,,,,,,
+dimethoate,who_only,1,2,2,Jammu and Kashmir,,,,,,6.0
+fenazaquin,neither,1,2,2,Jammu and Kashmir,,,,,,
+flusilazole,neither,1,1,2,Jammu and Kashmir,,,,,,
+myclobutanil,neither,1,2,2,Jammu and Kashmir,,,,,,
+quinalphos,neither,1,1,2,Jammu and Kashmir,,,,,,
+tebuconazole,neither,1,1,2,Jammu and Kashmir,,,,,,
