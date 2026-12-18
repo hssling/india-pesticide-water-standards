@@ -97,3 +97,29 @@ def test_scanned_pages_are_ocred(monkeypatch):
     assert "Jaipur drinking water" in text
     assert "OCR TEXT lindane" in text
     assert calls == [1]
+
+
+def test_short_text_layer_over_a_scan_is_ocred(monkeypatch):
+    """A scanned page with only a title-block text layer (a few hundred characters) is still read by OCR."""
+    import fitz
+    from pws.lit import fulltext
+    doc = fitz.open()
+    page = doc.new_page()
+    page.insert_text((72, 72), "Monitoring of pesticide residues, Jaipur " * 8)
+    pix = fitz.Pixmap(fitz.csRGB, fitz.IRect(0, 0, 50, 50), False)
+    pix.clear_with(200)
+    page.insert_image(fitz.Rect(72, 200, 500, 700), pixmap=pix)
+    monkeypatch.setattr(fulltext, "_ocr_page", lambda page: "Monitoring of pesticide residues " * 40 + " tube well HCH 0.45-330 ppb")
+    assert "tube well HCH 0.45-330" in fulltext._pdf_text(doc.tobytes())
+
+
+def test_ocr_picks_the_readable_rotation(monkeypatch):
+    """A landscape table printed sideways is read at the rotation that gives real words, and the page is left unrotated."""
+    import fitz
+    from pws.lit import fulltext
+    page = fitz.open().new_page()
+    seen = {0: "~ ¥ .. =- Sas Cl aj _ ye", 90: "Table 1 Pesticide residues HCH 0.34-21.54 Dieldrin 0.30-1.25", 270: "eldrin ~~ ;; 0.3o"}
+    monkeypatch.setattr(fulltext, "_ocr_at", lambda p, rot: seen[rot])
+    monkeypatch.setattr(fulltext.TESSDATA.__class__, "exists", lambda self: True)
+    assert fulltext._ocr_page(page) == seen[90]
+    assert page.rotation == 0

@@ -75,25 +75,44 @@ def _file_name(key):
 
 
 TESSDATA = Path("C:/Program Files/Tesseract-OCR/tessdata")
-SCAN_CHARS = 100  # a page with less text than this but with images is a scan
+SCAN_CHARS = 1000  # a page with an image and less text than this may be a scan under a title-block text layer
+ROTATIONS = (0, 90, 270)  # landscape tables are often printed sideways
+
+
+def _ocr_at(page, rotation):
+    """The page's OCR text with the page turned by `rotation` degrees (Tesseract, 300 dpi, English)."""
+    old = page.rotation
+    page.set_rotation(rotation)
+    try:
+        return page.get_textpage_ocr(language="eng", dpi=300, full=True, tessdata=str(TESSDATA)).extractText()
+    finally:
+        page.set_rotation(old)
+
+
+def _readable(text):
+    """Share of tokens that are words of 3+ letters or numbers: OCR of a sideways page is mostly neither."""
+    tokens = text.split()
+    return sum(1 for t in tokens if re.fullmatch(r"[A-Za-z]{3,}|[0-9.,\-]+", t)) / max(1, len(tokens))
 
 
 def _ocr_page(page):
-    """The page's text by Tesseract OCR (300 dpi, English); empty if Tesseract is not installed."""
+    """The page's OCR text at its most readable rotation; empty if Tesseract is not installed."""
     if not TESSDATA.exists():
         return ""
-    return page.get_textpage_ocr(language="eng", dpi=300, full=True, tessdata=str(TESSDATA)).extractText()
+    return max((_ocr_at(page, rot) for rot in ROTATIONS), key=_readable)
 
 
 def _pdf_text(data):
-    """The PDF's text, page by page; a scanned page (little text, some image) is read by OCR."""
+    """The PDF's text, page by page; a scanned page (an image, little text) is read by OCR when that gives more text."""
     import fitz
     with fitz.open(stream=data, filetype="pdf") as doc:
         pages = []
         for page in doc:
             text = page.get_text()
             if len(text.strip()) < SCAN_CHARS and page.get_images():
-                text = _ocr_page(page) or text
+                ocr = _ocr_page(page)
+                if len(ocr.strip()) > len(text.strip()):
+                    text = ocr
             pages.append(text)
         return "\n".join(pages)
 
