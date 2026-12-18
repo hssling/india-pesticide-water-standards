@@ -52,7 +52,8 @@ def counts(records: pd.DataFrame, ta_routes: pd.DataFrame, retractions: pd.DataF
     sought |= set(reports.loc[reports["decision"] == "full_text", "key"]) if len(reports) else set()
     add("sought_full_text", len(sought), "records routed to full text plus qualifying agency reports")
     chars = pd.to_numeric(status.set_index("key")["chars"], errors="coerce") if len(status) else pd.Series(dtype=float)
-    obtained = {k for k in sought if k in chars.index and chars[k] > 0}
+    not_paper = set(ft_decisions.loc[ft_decisions["final_reason"].map(_code) == "full_text_not_retrieved", "key"])
+    obtained = {k for k in sought if k in chars.index and chars[k] > 0} - not_paper   # a text that is not the paper
     add("not_retrieved", len(sought - obtained))
     add("assessed", len(obtained))
     reasons = ft_decisions.loc[ft_decisions["final_decision"] == "exclude", "final_reason"].map(_code)

@@ -109,3 +109,16 @@ def test_table1_condensed(tmp_path):
     setup(tmp_path)
     t1 = pd.read_csv(tmp_path / "outputs/lit/table1.csv", dtype=str)
     assert set(t1["regime"]) == {"is10500", "who", "overlap"}
+
+
+def test_text_that_is_not_the_paper_counts_as_not_retrieved():
+    """Task 16: a retrieved text the readers find is not the paper (a correction notice) is not retrieved, never
+    assessed: sought = not_retrieved + assessed, and assessed = included + listed full-text exclusions."""
+    rows, records, ta, retractions, status, dec, reports = inputs()
+    status.loc[status["key"] == "pmid:3", "chars"] = "900"
+    dec.loc[dec["key"] == "pmid:3", ["final_decision", "final_reason"]] = ["exclude", "full_text_not_retrieved"]
+    n = counts(records, ta, retractions, status, dec, reports, rows=rows).set_index("stage")["n"]
+    assert n["not_retrieved"] == 2 and n["assessed"] == 3
+    listed = sum(n[f"excluded_ft_{c}"] for c in EXCLUSION_REASONS if c != "full_text_not_retrieved")
+    assert n["sought_full_text"] == n["not_retrieved"] + n["assessed"]
+    assert n["assessed"] == n["included_studies"] + listed
