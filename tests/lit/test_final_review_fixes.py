@@ -90,3 +90,41 @@ def test_i5_a_blank_line_inside_a_block_is_refused_not_truncated():
 def test_i5_blank_lines_before_the_header_are_still_skipped():
     from pws.lit.ft import _block
     assert _block("ROWS\n\na,b\n1,2\n\nNOTES\n", "ROWS") == [["a", "b"], ["1", "2"]]
+
+
+def _ft():
+    return _load_test("test_ft_runner.py")
+
+
+def _three_replies(t, root):
+    good = {"pmid:1": t.reply("pmid:1", rows=[t.row("pmid:1")]), "pmid:2": t.reply("pmid:2", "exclude", "review"),
+            "pmid:3": t.reply("pmid:3", "exclude", "not_india")}
+    t.answer(root, "pass1", good)
+    t.answer(root, "pass2", good)
+
+
+def test_i3_collect_refuses_a_paper_with_text_but_no_prompt(tmp_path):
+    import pytest
+    t = _ft()
+    t.setup(tmp_path)
+    t.runner().main(["write"], root=tmp_path)
+    _three_replies(t, tmp_path)
+    st = pd.read_csv(tmp_path / "data/lit/fulltext/status.csv", dtype=str)
+    st.loc[st["key"] == "pmid:4", ["source", "chars"]] = ["author_pdf", "800"]      # text arrived, write not re-run
+    st.to_csv(tmp_path / "data/lit/fulltext/status.csv", index=False)
+    with pytest.raises(ValueError, match="pmid:4"):
+        t.runner().main(["collect"], root=tmp_path)
+
+
+def test_i3_collect_refuses_to_overwrite_verified_rows(tmp_path):
+    import pytest
+    t = _ft()
+    t.setup(tmp_path)
+    t.runner().main(["write"], root=tmp_path)
+    _three_replies(t, tmp_path)
+    t.runner().main(["collect"], root=tmp_path)
+    (tmp_path / "data/lit/verification").mkdir(parents=True)
+    pd.DataFrame({"row_id": ["x"], "field": ["max_value"], "before": ["1"], "after": ["2"], "by": ["adjudicator"]}).to_csv(
+        tmp_path / "data/lit/verification/corrections.csv", index=False)
+    with pytest.raises(ValueError, match="verification"):
+        t.runner().main(["collect"], root=tmp_path)

@@ -126,6 +126,9 @@ def _adjudication_prompt(key, text, r1, r2, result):
 
 
 def collect(root, set_name):
+    if (root / "data" / "lit" / "verification" / "corrections.csv").exists():
+        raise ValueError("verification corrections exist: re-collecting would overwrite verified and adjudicated rows "
+                         "(final review I3); move data/lit/verification aside deliberately to re-run")
     base = _base(root, set_name)
     ids = _csv(base / "ids.csv")
     p1, prob1 = _read_pass(base, "pass1", ids)
@@ -155,6 +158,10 @@ def collect(root, set_name):
                                            encoding="utf-8")
     keyed = set(ids["key"])
     status = _csv(root / "data" / "lit" / "fulltext" / "status.csv").set_index("key")
+    chars = pd.to_numeric(status["chars"], errors="coerce").fillna(0) if len(status) else pd.Series(dtype=float)
+    unwritten = [k for k in _candidates(root, set_name) if k not in keyed and chars.get(k, 0) > 0]
+    if unwritten:                     # final review I3: a text was obtained but never sent to the readers
+        raise ValueError(f"text obtained but no prompt written for {', '.join(unwritten)}: run `write` first")
     for key in _candidates(root, set_name):
         if key not in keyed:          # text not obtained
             decisions.append([key, set_name, "", "", "", "", "", "not_obtained", "exclude", "full_text_not_retrieved",
