@@ -1,0 +1,4 @@
+prompt,study,field,value,reason
+C21,pmid:36741419,n_samples,n/a,"The paper prints only 60 samples and 15 sites; a count per water type would be calculated (60/15 per site), and nothing is calculated (ft_extract.md)"
+C10,pmid:18288582,n_samples,n/a,"The paper prints no sample count; 48 is 8 sites x 6 seasons, a calculation"
+C20,pmid:35151754,detection_frequency,n/a,"'>60%' of sampling sites is neither a percent nor a share of samples; same ruling as for pmid:32062276 (corrections.csv)"

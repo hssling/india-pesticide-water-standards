@@ -1,0 +1,189 @@
+record_id,field,key,answer,check_set
+doi:10.1007/s12403-014-0126-6|Uttar Pradesh|groundwater_other|op-ddt,sampling_start,2010,n/a,extraction_row
+doi:10.1007/s12403-014-0126-6|Uttar Pradesh|groundwater_other|op-ddt,n_samples,72,n/a,extraction_row
+doi:10.1007/s12403-014-0126-6|Uttar Pradesh|groundwater_other|op-ddt,lod_value,0.020,n/a,extraction_row
+doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|delta-hch,detected,no,yes,extraction_row
+doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|delta-hch,value_unit,n/a,ppb (µg/L),extraction_row
+doi:10.4081/xeno.2012.e6|Delhi|surface|g-hch,sampling_start,2012,n/a,extraction_row
+doi:10.4081/xeno.2012.e6|Delhi|surface|g-hch,n_samples,12,n/a,extraction_row
+doi:10.4081/xeno.2012.e6|Delhi|surface|g-hch,lod_value,0.1,0.1 ng/L,extraction_row
+"doi:10.4081/xeno.2012.e6|Delhi|surface|o,p'-ddt",sampling_start,2012,n/a,extraction_row
+"doi:10.4081/xeno.2012.e6|Delhi|surface|o,p'-ddt",n_samples,12,n/a,extraction_row
+"doi:10.4081/xeno.2012.e6|Delhi|surface|o,p'-ddt",max_value,<0.1,n/a,extraction_row
+"doi:10.4081/xeno.2012.e6|Delhi|surface|o,p'-ddt",lod_value,0.1,0.1 ng/L,extraction_row
+pmid:12053256|Rajasthan|dug_well|ddt,sampling_start,1999,1997,extraction_row
+pmid:12053256|Rajasthan|dug_well|ddt,n_samples,60,88,extraction_row
+pmid:12053256|Rajasthan|dug_well|ddt,value_unit,ppb,µg/L,extraction_row
+pmid:12053256|Rajasthan|dug_well|ddt,lod_value,0.1-1,n/a,extraction_row
+pmid:12053256|Rajasthan|dug_well|dicofol,sampling_start,1999,1997,extraction_row
+pmid:12053256|Rajasthan|dug_well|dicofol,n_samples,20,88,extraction_row
+pmid:12053256|Rajasthan|dug_well|dicofol,value_unit,ppb,µg/L,extraction_row
+pmid:12053256|Rajasthan|dug_well|dicofol,lod_value,0.1-1,n/a,extraction_row
+pmid:12053256|Rajasthan|dug_well|endosulfan,sampling_start,1999,1997,extraction_row
+pmid:12053256|Rajasthan|dug_well|endosulfan,n_samples,60,88,extraction_row
+pmid:12053256|Rajasthan|dug_well|endosulfan,max_value,39.25,n/a,extraction_row
+pmid:12053256|Rajasthan|dug_well|endosulfan,value_unit,ppb,µg/L,extraction_row
+pmid:12053256|Rajasthan|dug_well|endosulfan,lod_value,0.1-1,n/a,extraction_row
+"pmid:12053256|Rajasthan|dug_well|o,p'-dde",sampling_start,1999,1997,extraction_row
+"pmid:12053256|Rajasthan|dug_well|o,p'-dde",n_samples,20,88,extraction_row
+"pmid:12053256|Rajasthan|dug_well|o,p'-dde",value_unit,ppb,µg/L,extraction_row
+"pmid:12053256|Rajasthan|dug_well|o,p'-dde",lod_value,0.1-1,n/a,extraction_row
+pmid:12053256|Rajasthan|handpump_borewell|alpha-endosulfan,sampling_start,1999,1997,extraction_row
+pmid:12053256|Rajasthan|handpump_borewell|alpha-endosulfan,n_samples,52,98,extraction_row
+pmid:12053256|Rajasthan|handpump_borewell|alpha-endosulfan,value_unit,ppb,µg/L,extraction_row
+pmid:12053256|Rajasthan|handpump_borewell|alpha-endosulfan,lod_value,0.1-1,n/a,extraction_row
+pmid:12053256|Rajasthan|handpump_borewell|chlorpyriphos,sampling_start,1999,1997,extraction_row
+pmid:12053256|Rajasthan|handpump_borewell|chlorpyriphos,n_samples,52,98,extraction_row
+pmid:12053256|Rajasthan|handpump_borewell|chlorpyriphos,value_unit,ppb,µg/L,extraction_row
+pmid:12053256|Rajasthan|handpump_borewell|chlorpyriphos,lod_value,0.5-1,n/a,extraction_row
+pmid:12053256|Rajasthan|surface|gamma-hch,sampling_start,1999,1997,extraction_row
+pmid:12053256|Rajasthan|surface|gamma-hch,n_samples,48,72,extraction_row
+pmid:12053256|Rajasthan|surface|gamma-hch,value_unit,ppb,µg/L,extraction_row
+pmid:12053256|Rajasthan|surface|gamma-hch,lod_value,0.1-1,n/a,extraction_row
+pmid:15607785|Uttar Pradesh|handpump_borewell|dieldrin,sampling_start,2003,n/a,extraction_row
+pmid:15607785|Uttar Pradesh|handpump_borewell|dieldrin,n_samples,18,20,extraction_row
+pmid:15607785|Uttar Pradesh|handpump_borewell|dieldrin,max_value,29.836,16.227,extraction_row
+pmid:15607785|Uttar Pradesh|handpump_borewell|dieldrin,value_unit,ug/L,µg/L,extraction_row
+pmid:15607785|Uttar Pradesh|handpump_borewell|dieldrin,lod_value,0.008,n/a,extraction_row
+pmid:15768514|Uttar Pradesh|dug_well|alpha-endosulfan,lod_value,0.04,0.04 µg/L,extraction_row
+pmid:15768514|Uttar Pradesh|dug_well|delta-hch,lod_value,0.05,0.05 µg/L,extraction_row
+pmid:15768514|Uttar Pradesh|dug_well|endosulfan sulfate,lod_value,0.05,0.05 µg/L,extraction_row
+pmid:15768514|Uttar Pradesh|dug_well|hcb,lod_value,0.01,0.01 µg/L,extraction_row
+pmid:15768514|Uttar Pradesh|dug_well|heptachlor,lod_value,0.06,0.1 µg/L,extraction_row
+"pmid:15922807|Delhi|surface|2,4-d",sampling_start,1999,2000,extraction_row
+"pmid:15922807|Delhi|surface|2,4-d",n_samples,20,3,extraction_row
+"pmid:15922807|Delhi|surface|2,4-d",detection_frequency,n/a,100%,extraction_row
+pmid:16957856|Uttar Pradesh|surface|alpha-hch,value_unit,ug/L,µg/L,extraction_row
+pmid:16957856|Uttar Pradesh|surface|alpha-hch,lod_value,50,50 ng/L,extraction_row
+pmid:16957856|Uttar Pradesh|surface|dieldrin,value_unit,ug/L,µg/L,extraction_row
+pmid:16957856|Uttar Pradesh|surface|dieldrin,lod_value,50,50 ng/L,extraction_row
+"pmid:17406996|Haryana|groundwater_other|p,p'-dde",sampling_start,2002,n/a,extraction_row
+"pmid:17406996|Haryana|groundwater_other|p,p'-dde",max_value,0.162,0.024,extraction_row
+"pmid:17406996|Haryana|groundwater_other|p,p'-dde",value_unit,ug/L,µg/L,extraction_row
+"pmid:17406996|Haryana|groundwater_other|p,p'-dde",lod_value,0.001,n/a,extraction_row
+pmid:17406996|Haryana|groundwater_other|σendosulphan,sampling_start,2002,n/a,extraction_row
+pmid:17406996|Haryana|groundwater_other|σendosulphan,max_value,0.405,0.039,extraction_row
+pmid:17406996|Haryana|groundwater_other|σendosulphan,value_unit,ug/L,µg/L,extraction_row
+pmid:17530432|Delhi|tap|endosulphan ii,detection_frequency,n/a,73%,extraction_row
+pmid:17530432|Delhi|tap|endosulphan ii,value_unit,n/a,µg/L,extraction_row
+pmid:17530432|Delhi|tap|endosulphan ii,lod_value,0.01,n/a,extraction_row
+"pmid:17530432|Delhi|tap|p,p'-dde",detection_frequency,n/a,73%,extraction_row
+"pmid:17530432|Delhi|tap|p,p'-dde",value_unit,n/a,µg/L,extraction_row
+"pmid:17530432|Delhi|tap|p,p'-dde",lod_value,0.02,n/a,extraction_row
+pmid:18288582|Uttar Pradesh|surface|aldrin,sampling_start,2004,n/a,extraction_row
+pmid:18288582|Uttar Pradesh|surface|aldrin,max_value,77.93,n/a,extraction_row
+pmid:18288582|Uttar Pradesh|surface|aldrin,lod_value,0.1,0.1 µg/L,extraction_row
+pmid:18288582|Uttar Pradesh|surface|alpha-endosulfan,n_samples,n/a,64,extraction_row
+pmid:18288582|Uttar Pradesh|surface|alpha-endosulfan,detection_frequency,68.75,68.75%,extraction_row
+pmid:18288582|Uttar Pradesh|surface|alpha-endosulfan,lod_value,0.04,0.04 µg/L,extraction_row
+pmid:18288582|Uttar Pradesh|surface|σddt,sampling_start,2004,n/a,extraction_row
+pmid:18288582|Uttar Pradesh|surface|σddt,max_value,74.95,n/a,extraction_row
+pmid:21800068|Tamil Nadu|surface|dieldrin,sampling_start,2008,n/a,extraction_row
+pmid:21800068|Tamil Nadu|surface|dieldrin,n_samples,48,n/a,extraction_row
+pmid:21800068|Tamil Nadu|surface|dieldrin,max_value,7.5,n/a,extraction_row
+pmid:21800068|Tamil Nadu|surface|dieldrin,lod_value,0.01,n/a,extraction_row
+pmid:25910721|Gujarat|handpump_borewell|methoxychlor,sampling_start,2008,n/a,extraction_row
+pmid:25910721|Gujarat|handpump_borewell|methoxychlor,max_value,3.089,n/a,extraction_row
+pmid:25910721|Gujarat|handpump_borewell|methoxychlor,value_unit,ug/L,µg/L,extraction_row
+pmid:27503054|West Bengal|surface|delta-hch,sampling_start,2012,n/a,extraction_row
+pmid:27503054|West Bengal|surface|delta-hch,n_samples,20,n/a,extraction_row
+pmid:27503054|West Bengal|surface|delta-hch,lod_value,0.009-0.01,n/a,extraction_row
+"pmid:27503054|multiple|surface|p,p'-dde",sampling_start,2012,n/a,extraction_row
+"pmid:27503054|multiple|surface|p,p'-dde",n_samples,16,n/a,extraction_row
+"pmid:27503054|multiple|surface|p,p'-dde",detected,unknown,yes,extraction_row
+"pmid:27503054|multiple|surface|p,p'-dde",value_unit,n/a,ng/L,extraction_row
+"pmid:27503054|multiple|surface|p,p'-dde",lod_value,0.009-0.01,n/a,extraction_row
+pmid:29751247|West Bengal|groundwater_other|anilophos,value_unit,n/a,ng/mL,extraction_row
+pmid:29751247|West Bengal|groundwater_other|anilophos,lod_value,0.03,n/a,extraction_row
+pmid:29751247|West Bengal|groundwater_other|butachlor,value_unit,ng mL-1,ng/mL,extraction_row
+pmid:29751247|West Bengal|groundwater_other|butachlor,lod_value,0.05,n/a,extraction_row
+pmid:29751247|West Bengal|groundwater_other|carbaryl,value_unit,n/a,ng/mL,extraction_row
+pmid:29751247|West Bengal|groundwater_other|carbaryl,lod_value,0.03,n/a,extraction_row
+pmid:29751247|West Bengal|groundwater_other|quinalphos,value_unit,n/a,ng/mL,extraction_row
+pmid:29751247|West Bengal|groundwater_other|quinalphos,lod_value,0.08,n/a,extraction_row
+pmid:29751247|West Bengal|surface|anilophos,n_samples,32,16,extraction_row
+pmid:29751247|West Bengal|surface|anilophos,value_unit,n/a,ng/mL,extraction_row
+pmid:29751247|West Bengal|surface|anilophos,lod_value,0.03,n/a,extraction_row
+pmid:29949845|Uttar Pradesh|handpump_borewell|chlorpyrifos,sampling_start,2016,n/a,extraction_row
+pmid:29949845|Uttar Pradesh|handpump_borewell|chlorpyrifos,value_unit,ug/L,µg/L,extraction_row
+pmid:29949845|Uttar Pradesh|handpump_borewell|phenoxyacetic acid,sampling_start,2016,n/a,extraction_row
+pmid:29949845|Uttar Pradesh|handpump_borewell|phenoxyacetic acid,value_unit,ug/L,µg/L,extraction_row
+pmid:30109197|Punjab|surface|methoxychlor,sampling_start,2015,n/a,extraction_row
+pmid:30109197|Punjab|surface|methoxychlor,detected,unknown,yes,extraction_row
+pmid:30109197|Punjab|surface|methoxychlor,value_unit,n/a,µg/L,extraction_row
+pmid:30109197|Punjab|surface|methoxychlor,lod_value,0.97,n/a,extraction_row
+pmid:31340424|West Bengal|surface|alpha-endosulfan,sampling_start,2015,n/a,extraction_row
+pmid:31340424|West Bengal|surface|alpha-endosulfan,max_value,40,n/a,extraction_row
+pmid:31340424|West Bengal|surface|delta-hch,sampling_start,2015,n/a,extraction_row
+pmid:31340424|West Bengal|surface|delta-hch,max_value,279,n/a,extraction_row
+pmid:31382184|Uttar Pradesh|surface|alpha-hch,value_unit,μg L-1,µg/L,extraction_row
+"pmid:33388674|Delhi|handpump_borewell|o,p'-ddt",sampling_start,2016,n/a,extraction_row
+"pmid:33388674|Delhi|handpump_borewell|o,p'-ddt",n_samples,132,n/a,extraction_row
+"pmid:33388674|Delhi|handpump_borewell|o,p'-ddt",max_value,1.79,n/a,extraction_row
+"pmid:33388674|Delhi|handpump_borewell|o,p'-ddt",value_unit,ppb,µg/L,extraction_row
+pmid:33388674|Delhi|tap|g-hch,sampling_start,2016,n/a,extraction_row
+pmid:33388674|Delhi|tap|g-hch,n_samples,165,n/a,extraction_row
+pmid:33388674|Delhi|tap|g-hch,detected,unknown,yes,extraction_row
+pmid:33388674|Delhi|tap|g-hch,value_unit,n/a,µg/L,extraction_row
+"pmid:33388674|Delhi|tap|p,p'-dde",sampling_start,2016,n/a,extraction_row
+"pmid:33388674|Delhi|tap|p,p'-dde",n_samples,165,n/a,extraction_row
+"pmid:33388674|Delhi|tap|p,p'-dde",detected,unknown,yes,extraction_row
+"pmid:33388674|Delhi|tap|p,p'-dde",value_unit,n/a,µg/L,extraction_row
+"pmid:33621901|West Bengal|surface|p,p'-ddd",sampling_start,2019,n/a,extraction_row
+"pmid:33621901|West Bengal|surface|p,p'-ddd",detected,no,yes,extraction_row
+"pmid:33621901|West Bengal|surface|p,p'-ddd",value_unit,n/a,ng/L,extraction_row
+pmid:35151754|multiple|surface|phosglycin,sampling_start,2020,2018,extraction_row
+pmid:35151754|multiple|surface|phosglycin,n_samples,10,383,extraction_row
+pmid:35151754|multiple|surface|phosglycin,detection_frequency,n/a,>60%,extraction_row
+pmid:36741419|Jammu & Kashmir|groundwater_other|dithianon,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|groundwater_other|dithianon,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|groundwater_other|dithianon,lod_value,0.01,n/a,extraction_row
+pmid:36741419|Jammu & Kashmir|groundwater_other|hexythiazox,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|groundwater_other|hexythiazox,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|groundwater_other|hexythiazox,lod_value,0.01,n/a,extraction_row
+pmid:36741419|Jammu & Kashmir|groundwater_other|tebuconazole,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|groundwater_other|tebuconazole,detected,no,yes,extraction_row
+pmid:36741419|Jammu & Kashmir|groundwater_other|tebuconazole,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|groundwater_other|tebuconazole,lod_value,0.01,n/a,extraction_row
+pmid:36741419|Jammu & Kashmir|handpump_borewell|hexaconazole,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|handpump_borewell|hexaconazole,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|handpump_borewell|hexaconazole,lod_value,0.01,n/a,extraction_row
+pmid:36741419|Jammu & Kashmir|handpump_borewell|metiram,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|handpump_borewell|metiram,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|handpump_borewell|metiram,lod_value,0.01,n/a,extraction_row
+pmid:36741419|Jammu & Kashmir|handpump_borewell|quinalphos,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|handpump_borewell|quinalphos,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|handpump_borewell|quinalphos,lod_value,0.01,n/a,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|carbofuran,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|carbofuran,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|carbofuran,lod_value,0.01,n/a,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|chlorothalonil,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|chlorothalonil,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|chlorothalonil,lod_value,0.01,n/a,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|metiram,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|metiram,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|metiram,lod_value,0.01,n/a,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|pyraclostrobin,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|pyraclostrobin,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|pyraclostrobin,lod_value,0.01,n/a,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|spiromesifen,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|spiromesifen,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|spiromesifen,lod_value,0.01,n/a,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|ziram,n_samples,n/a,8,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|ziram,value_unit,n/a,µg/L,extraction_row
+pmid:36741419|Jammu & Kashmir|tap|ziram,lod_value,0.01,n/a,extraction_row
+doi:10.1016/j.aqpro.2015.02.150,decision,exclude,include,full_text_exclusion
+doi:10.1080/03067319.2020.1818735,decision,exclude,include,full_text_exclusion
+doi:10.1080/14634988.2010.530139,decision,exclude,exclude,full_text_exclusion
+doi:10.12944/cwe.8.2.21,decision,exclude,include,full_text_exclusion
+doi:10.21203/rs.3.rs-620759/v1,decision,exclude,include,full_text_exclusion
+doi:10.2166/wpt.2020.017,decision,exclude,include,full_text_exclusion
+doi:10.4236/jwarp.2009.14036,decision,exclude,include,full_text_exclusion
+doi:10.5194/dwes-4-51-2011,decision,exclude,include,full_text_exclusion
+pmid:11381322,decision,exclude,include,full_text_exclusion
+pmid:12108591,decision,exclude,include,full_text_exclusion
+pmid:15473547,decision,exclude,include,full_text_exclusion
+pmid:24659603,decision,exclude,include,full_text_exclusion
+pmid:33038633,decision,exclude,exclude,full_text_exclusion
+pmid:34661836,decision,exclude,exclude,full_text_exclusion
+pmid:39372611,decision,exclude,include,full_text_exclusion
