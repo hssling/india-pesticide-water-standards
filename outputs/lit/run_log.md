@@ -43,3 +43,11 @@ Prompts frozen at commit 2b0e5e5 (18 December 2026), before any record was retri
 - pmid:34796443 is a correction notice (author-name fix only); its original article is pmid:34661836 (F0006).
 - Two scans (pmid:12053256, pmid:15768514) read by Tesseract OCR, at the rotation giving the most readable text (a sideways landscape table).
 - 22 papers still missing. Re-checked on Unpaywall and the Semantic Scholar open-access index (generic client email, no personal data): 19 have no open copy; 3 have one (pmid:31382184 publisher PDF, ScienceDirect; pmid:35151754 and pmid:39824274 SSRN preprints, submitted version) but every host refused automated download (HTTP 403). Google Scholar not queried (automated queries are against its terms).
+
+## Full-text extraction, round 2 (Task 9), 18 December 2026
+
+- 30 more texts (27 author PDFs; 3 open-access PDFs the author downloaded in a browser after automated download was refused), ids F0018-F0047; same two-pass, blind design.
+- Several replies sent back once to the same reader: groups under one State x water type x analyte (river+pond, two hand-pump groups, several years) pooled by the ledgered rule; one row had 22 cells.
+- Two scans (F0040, F0044) re-read after the OCR fix; F0044's table is badly scrambled, so only unambiguous values were kept and 9 cells are unresolved.
+- Final (rounds 1+2): 47 texts read; 25 included, 588 rows (36 agreed by both readers, 552 settled by the adjudicator); excluded 21 read texts (no_pesticide_measured 7, no_sampling_year_or_place 9, no_quantitative_result 2, before_2000 1, no_water_matrix 1, not_india 1) plus the correction notice; 19 papers not obtained.
+- 30 cells unresolved (max_value 9, appraisal_sampling 7, lod_value 4, detection_frequency 4, detected 1, central_value 1) -> author check.
