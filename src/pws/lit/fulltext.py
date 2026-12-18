@@ -40,21 +40,34 @@ def sections(xml):
     for abstract in root.findall(".//front//abstract"):
         out.append("ABSTRACT: " + _text(abstract))
     body = root.find(".//body")
-    if body is None:
-        return "\n\n".join(out)
-    secs = body.findall("sec")
-    if not secs:
-        out.append(_text(body))
-    for sec in secs:
-        head = sec.find("title")
-        name = _text(head) if head is not None else ""
-        if DROP.match(name):
-            for item in sec.iter():
-                if item.tag in ("table-wrap", "fig"):
-                    out.append(_text(item))
-            continue
-        out.append(f"== {name}\n" + _text(sec))
+    if body is not None:
+        secs = body.findall("sec")
+        if not secs:
+            out.append(_text(body))
+        for sec in secs:
+            head = sec.find("title")
+            name = _text(head) if head is not None else ""
+            if DROP.match(name):
+                for item in sec.iter():
+                    if item.tag in ("table-wrap", "fig"):
+                        out.append(_text(item))
+                continue
+            out.append(f"== {name}\n" + _text(sec))
+    out += _outside_tables(root)
     return "\n\n".join(out)
+
+
+def _outside_tables(root):
+    """Tables held outside <body>: in <floats-group> (common in Europe PMC and PMC XML) and in <back> (appendices,
+    supplementary tables), never the reference list. Concentration tables often live there; without them a paper reads as
+    if it reported no result."""
+    found = []
+    for holder in root.findall(".//floats-group") + root.findall(".//back"):
+        refs = {id(el) for ref_list in holder.iter("ref-list") for el in ref_list.iter()}
+        for item in holder.iter("table-wrap"):
+            if id(item) not in refs:
+                found.append("== " + _text(item))
+    return found
 
 
 def _file_name(key):
@@ -97,11 +110,15 @@ def _openalex_pdf(record, get, get_bytes, oa_dir):
     return None
 
 
-def fetch(record, get, author_dir, get_bytes=None, oa_dir=None):
-    """(text, source): source author_pdf, epmc_oa, pmc, openalex_oa or not_obtained (text None)."""
-    pdf = Path(author_dir) / f"{_file_name(record['key'])}.pdf"
-    if pdf.exists():
-        return _pdf_text(pdf.read_bytes()), "author_pdf"
+def fetch(record, get, author_dir=None, get_bytes=None, oa_dir=None):
+    """(text, source): source author_pdf, epmc_oa, pmc, openalex_oa or not_obtained (text None).
+
+    Study 32 reads open sources only (plan v0.2), so `author_dir` is None in the pipeline and no author PDF is read.
+    `get_bytes` should be `pws.lit.safeget.get_bytes`, which refuses non-public addresses."""
+    if author_dir is not None:
+        pdf = Path(author_dir) / f"{_file_name(record['key'])}.pdf"
+        if pdf.exists():
+            return _pdf_text(pdf.read_bytes()), "author_pdf"
     pmcid = (record.get("pmcid") or "").strip()
     if pmcid:
         for url, source in ((EPMC_XML.format(pmcid), "epmc_oa"), (PMC_XML.format(pmcid.removeprefix("PMC")), "pmc")):

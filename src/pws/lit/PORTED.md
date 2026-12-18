@@ -14,3 +14,17 @@ SHA-256 below is of the file at the tag, before renaming.
 | check.py | src/pem/check.py | 2dd617aa169fbdff10a51de3467e54c561eeba00979bbcdf53cea8a1d11c9464 |
 
 Changes after copying: `fetch.pubmed_count` added (count-only esearch). Tests ported from tests/test_{fetch,search,screen,fulltext,check,reconcile}.py; four study-27-specific tests dropped (three read study 27 prompt files, one reads study 27's search YAML); study 32 equivalents are written with the Phase 2 prompts.
+
+## Phase 2 port (18 Dec 2026)
+
+Study 27 had not yet tagged a release holding its Phase 2 modules, so this file was copied from its `phase2` branch at the
+pinned commit `5e8a479` (an immutable hash), imports renamed `pem` -> `pws.lit`. SHA-256 is of the file at that commit.
+
+| file | source path at 5e8a479 | sha256 at commit |
+|---|---|---|
+| retraction.py | src/pem/retraction.py | a8854f6c2421fc5f9e747621ee2ce6d5ca7b04f2aab9399137630bb1617f42ec |
+| tests/lit/test_retraction.py | tests/test_retraction.py | eb807c19645b3c9466ac19ba32ea496244a8b0a294157bad7ce37783c7efd074 |
+
+`review.agreement` was copied verbatim from `5e8a479:src/pem/review.py`. One ported test was dropped: it read study 27's own
+DEV-5 text. Study 27's `handsearch.py` was not ported: its hand search lists journal issues, study 32's lists agency reports
+(`pws.lit.reports`).
