@@ -92,6 +92,12 @@ def draw(root):
                        "decision": "", "reason": ""})
     unresolved = pd.concat([_csv(root / "data/lit/verification/unresolved.csv"), extraction_unresolved(root)],
                            ignore_index=True)
+    if len(unresolved):                        # one question per cell, with every adjudicator's note on it
+        unresolved["note"] = unresolved["note"].fillna("").astype(str)
+        unresolved = (unresolved.groupby(["row_id", "field"], sort=False, as_index=False)
+                      .agg({**{c: "first" for c in unresolved.columns if c not in ("row_id", "field", "note")},
+                            "note": lambda n: " | ".join(dict.fromkeys(x for x in n if x.strip()))}))
+        unresolved = unresolved[[c for c in ("id", "key", "row_id", "field", "note") if c in unresolved.columns]]
     if len(unresolved):
         unresolved = unresolved.assign(paper=[link(k, reports) for k in unresolved["key"]], answer="")
     with pd.ExcelWriter(p["book"]) as writer:

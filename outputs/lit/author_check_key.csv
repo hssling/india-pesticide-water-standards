@@ -1,0 +1,61 @@
+record_id,state,water_type,sampling_start,n_samples,analyte_reported,detected,detection_frequency,max_value,value_unit,lod_value
+doi:10.1007/s12403-014-0126-6|Uttar Pradesh|groundwater_other|op-ddt,Uttar Pradesh,groundwater_other,2010,72,op-DDT,yes,n/a,0.11,ng/L,0.020
+doi:10.29369/ijrbat.2014.02.i.0020|Madhya Pradesh|surface|delta-hch,Madhya Pradesh,surface,2011,unresolved,δ-HCH,no,n/a,n/a,,n/a
+doi:10.4081/xeno.2012.e6|Delhi|surface|g-hch,Delhi,surface,2012,12,g-HCH,yes,n/a,165,ng/L,0.1
+"doi:10.4081/xeno.2012.e6|Delhi|surface|o,p'-ddt",Delhi,surface,2012,12,"o,p'-DDT",no,n/a,<0.1,ng/L,0.1
+pmid:12053256|Rajasthan|dug_well|ddt,Rajasthan,dug_well,1999,60,DDT,yes,n/a,n/a,ppb,0.1-1
+pmid:12053256|Rajasthan|dug_well|dicofol,Rajasthan,dug_well,1999,20,Dicofol,yes,n/a,4.53,ppb,0.1-1
+pmid:12053256|Rajasthan|dug_well|endosulfan,Rajasthan,dug_well,1999,60,endosulfan,yes,n/a,39.25,ppb,0.1-1
+"pmid:12053256|Rajasthan|dug_well|o,p'-dde",Rajasthan,dug_well,1999,20,"o,p'-DDE",yes,n/a,29.55,ppb,0.1-1
+pmid:12053256|Rajasthan|handpump_borewell|alpha-endosulfan,Rajasthan,handpump_borewell,1999,52,α-endosulfan,yes,n/a,3.01,ppb,0.1-1
+pmid:12053256|Rajasthan|handpump_borewell|chlorpyriphos,Rajasthan,handpump_borewell,1999,52,Chlorpyriphos,yes,n/a,3.73,ppb,0.5-1
+pmid:12053256|Rajasthan|surface|gamma-hch,Rajasthan,surface,1999,48,γ-HCH,yes,n/a,9.57,ppb,0.1-1
+pmid:15607785|Uttar Pradesh|handpump_borewell|dieldrin,Uttar Pradesh,handpump_borewell,2003,18,Dieldrin,yes,n/a,29.836,ug/L,0.008
+pmid:15768514|Uttar Pradesh|dug_well|alpha-endosulfan,Uttar Pradesh,dug_well,2003,42,α-Endosulfan,yes,n/a,53.4,ng/L,0.04
+pmid:15768514|Uttar Pradesh|dug_well|delta-hch,Uttar Pradesh,dug_well,2003,42,δ-HCH,yes,n/a,2813.8,ng/L,0.05
+pmid:15768514|Uttar Pradesh|dug_well|endosulfan sulfate,Uttar Pradesh,dug_well,2003,42,Endosulfan sulfate,yes,n/a,6.2,ng/L,0.05
+pmid:15768514|Uttar Pradesh|dug_well|hcb,Uttar Pradesh,dug_well,2003,42,HCB,yes,n/a,20.1,ng/L,0.01
+pmid:15768514|Uttar Pradesh|dug_well|heptachlor,Uttar Pradesh,dug_well,2003,42,Heptachlor,yes,n/a,291.3,ng/L,0.06
+pmid:15768514|Uttar Pradesh|dug_well|σ ddt,Uttar Pradesh,dug_well,2003,42,Σ DDT,yes,n/a,266.2,ng/L,n/a
+"pmid:15922807|Delhi|surface|2,4-d",Delhi,surface,1999,20,"2,4-D",yes,n/a,n/a,ng/L,n/a
+pmid:16957856|Uttar Pradesh|surface|alpha-hch,Uttar Pradesh,surface,2003,23,α-HCH,yes,n/a,1.02,ug/L,50
+pmid:16957856|Uttar Pradesh|surface|dieldrin,Uttar Pradesh,surface,2003,23,Dieldrin,yes,n/a,0.01,ug/L,50
+"pmid:17406996|Haryana|groundwater_other|p,p'-dde",Haryana,groundwater_other,2002,12,"p,p′-DDE",yes,n/a,0.162,ug/L,0.001
+pmid:17406996|Haryana|groundwater_other|σendosulphan,Haryana,groundwater_other,2002,12,Σ-Endosulphan,yes,n/a,0.405,ug/L,n/a
+pmid:17530432|Delhi|tap|endosulphan ii,Delhi,tap,2000,85,endosulphan II,yes,n/a,n/a,,0.01
+"pmid:17530432|Delhi|tap|p,p'-dde",Delhi,tap,2000,85,"p,p'-DDE",yes,n/a,n/a,,0.02
+pmid:18288582|Uttar Pradesh|surface|aldrin,Uttar Pradesh,surface,2004,,Aldrin,yes,n/a,77.93,ng/L,0.1
+pmid:18288582|Uttar Pradesh|surface|alpha-endosulfan,Uttar Pradesh,surface,2004,,α-Endosulfan,yes,68.75,87.89,ng/L,0.04
+pmid:18288582|Uttar Pradesh|surface|σddt,Uttar Pradesh,surface,2004,,ΣDDT,yes,n/a,74.95,ng/L,n/a
+pmid:21800068|Tamil Nadu|surface|dieldrin,Tamil Nadu,surface,2008,48,dieldrin,yes,n/a,7.5,ng/L,0.01
+pmid:25910721|Gujarat|handpump_borewell|methoxychlor,Gujarat,handpump_borewell,2008,,Methoxychlor,yes,n/a,3.089,ug/L,n/a
+pmid:27503054|West Bengal|surface|delta-hch,West Bengal,surface,2012,20,delta-HCH,yes,n/a,114,ng/L,0.009-0.01
+"pmid:27503054|multiple|surface|p,p'-dde",multiple,surface,2012,16,"p,p'-DDE",unknown,n/a,n/a,,0.009-0.01
+pmid:29751247|West Bengal|groundwater_other|anilophos,West Bengal,groundwater_other,2014,16,Anilophos,no,n/a,n/a,,0.03
+pmid:29751247|West Bengal|groundwater_other|butachlor,West Bengal,groundwater_other,2014,16,Butachlor,yes,n/a,0.060,ng mL-1,0.05
+pmid:29751247|West Bengal|groundwater_other|carbaryl,West Bengal,groundwater_other,2014,16,Carbaryl,no,n/a,n/a,,0.03
+pmid:29751247|West Bengal|groundwater_other|quinalphos,West Bengal,groundwater_other,2014,16,Quinalphos,no,n/a,n/a,,0.08
+pmid:29751247|West Bengal|surface|anilophos,West Bengal,surface,2014,32,Anilophos,no,n/a,n/a,,0.03
+pmid:29949845|Uttar Pradesh|handpump_borewell|chlorpyrifos,Uttar Pradesh,handpump_borewell,2016,26,chlorpyrifos,yes,unresolved,0.004,ug/L,n/a
+pmid:29949845|Uttar Pradesh|handpump_borewell|phenoxyacetic acid,Uttar Pradesh,handpump_borewell,2016,26,phenoxyacetic acid,yes,unresolved,0.21,ug/L,n/a
+pmid:30109197|Punjab|surface|methoxychlor,Punjab,surface,2015,,Methoxychlor,unknown,n/a,n/a,,0.97
+pmid:31340424|West Bengal|surface|alpha-endosulfan,West Bengal,surface,2015,,α-Endosulfan,yes,n/a,40,ng/L,n/a
+pmid:31340424|West Bengal|surface|delta-hch,West Bengal,surface,2015,,δ-HCH,yes,n/a,279,ng/L,n/a
+pmid:31382184|Uttar Pradesh|surface|alpha-hch,Uttar Pradesh,surface,2014,7,α-HCH,yes,n/a,231.0,μg L-1,n/a
+"pmid:33388674|Delhi|handpump_borewell|o,p'-ddt",Delhi,handpump_borewell,2016,132,"o,p'-DDT",yes,n/a,1.79,ppb,n/a
+pmid:33388674|Delhi|tap|g-hch,Delhi,tap,2016,165,g-HCH,unknown,n/a,n/a,,n/a
+"pmid:33388674|Delhi|tap|p,p'-dde",Delhi,tap,2016,165,"p,p'-DDE",unknown,n/a,n/a,,n/a
+"pmid:33621901|West Bengal|surface|p,p'-ddd",West Bengal,surface,2019,,"4,4′-DDD",no,n/a,n/a,,n/a
+pmid:35151754|multiple|surface|phosglycin,multiple,surface,2020,10,phosglycin,yes,n/a,n/a,,n/a
+pmid:36741419|Jammu & Kashmir|groundwater_other|dithianon,Jammu and Kashmir,groundwater_other,2020,,Dithianon,no,n/a,n/a,,0.01
+pmid:36741419|Jammu & Kashmir|groundwater_other|hexythiazox,Jammu and Kashmir,groundwater_other,2020,,Hexythiazox,no,n/a,n/a,,0.01
+pmid:36741419|Jammu & Kashmir|groundwater_other|tebuconazole,Jammu and Kashmir,groundwater_other,2020,,Tebuconazole,no,n/a,n/a,,0.01
+pmid:36741419|Jammu & Kashmir|handpump_borewell|hexaconazole,Jammu and Kashmir,handpump_borewell,2020,,Hexaconazole,yes,n/a,n/a,,0.01
+pmid:36741419|Jammu & Kashmir|handpump_borewell|metiram,Jammu and Kashmir,handpump_borewell,2020,,Metiram,no,n/a,n/a,,0.01
+pmid:36741419|Jammu & Kashmir|handpump_borewell|quinalphos,Jammu and Kashmir,handpump_borewell,2020,,Quinalphos,yes,n/a,n/a,,0.01
+pmid:36741419|Jammu & Kashmir|tap|carbofuran,Jammu and Kashmir,tap,2020,,Carbofuran,no,n/a,n/a,,0.01
+pmid:36741419|Jammu & Kashmir|tap|chlorothalonil,Jammu and Kashmir,tap,2020,,Chlorothalonil,no,n/a,n/a,,0.01
+pmid:36741419|Jammu & Kashmir|tap|metiram,Jammu and Kashmir,tap,2020,,Metiram,no,n/a,n/a,,0.01
+pmid:36741419|Jammu & Kashmir|tap|pyraclostrobin,Jammu and Kashmir,tap,2020,,Pyraclostrobin,no,n/a,n/a,,0.01
+pmid:36741419|Jammu & Kashmir|tap|spiromesifen,Jammu and Kashmir,tap,2020,,Spiromesifen,no,n/a,n/a,,0.01
+pmid:36741419|Jammu & Kashmir|tap|ziram,Jammu and Kashmir,tap,2020,,Ziram,no,n/a,n/a,,0.01

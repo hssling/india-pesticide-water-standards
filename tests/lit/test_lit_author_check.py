@@ -131,3 +131,22 @@ def test_extraction_unresolved_cells_reach_the_author(tmp_path):
     assert rows.loc[3, "row_id"] in text and "detection_frequency" in text
     assert "67% of 26 or of 29" in text
     assert "Table 2 unclear" in text  # verification points still listed
+
+
+def test_a_point_unresolved_twice_is_asked_once(tmp_path):
+    """Task 16: a cell left unresolved by the full-text adjudicator and again by the verification adjudicator is one
+    question for the author, carrying both notes."""
+    rows = big_rows()
+    rows.loc[3, "n_samples"] = "unresolved"
+    setup(tmp_path, rows)
+    pd.DataFrame({"id": ["V0001"], "key": [rows.loc[3, "key"]], "row_id": [rows.loc[3, "row_id"]],
+                  "field": ["n_samples"], "note": ["11 in abstract, 30 in tables"]}).to_csv(
+        tmp_path / "data/lit/verification/unresolved.csv", index=False)
+    pd.DataFrame({"key": [rows.loc[3, "key"]], "set": ["search"], "id": ["F0008"], "field": ["n_samples"],
+                  "row": ["x"], "note": ["count unclear"]}).to_csv(tmp_path / "data/lit/extraction/adjudication.csv",
+                                                                   index=False)
+    runner().main(["draw"], root=tmp_path)
+    un = pd.read_excel(tmp_path / "outputs/lit/author_check_workbook.xlsx", sheet_name="unresolved", dtype=str)
+    hit = un[(un["row_id"] == rows.loc[3, "row_id"]) & (un["field"] == "n_samples")]
+    assert len(hit) == 1
+    assert "11 in abstract" in hit.iloc[0]["note"] and "count unclear" in hit.iloc[0]["note"]
