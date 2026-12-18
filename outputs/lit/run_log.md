@@ -58,3 +58,10 @@ Prompts frozen at commit 2b0e5e5 (18 December 2026), before any record was retri
 - Title/abstract (C0001-C0021, sonnet + haiku): agreement 95.2%, kappa 0.877; routes full_text 16, chase 3 (reviews; not chased again, one level), exclude 2.
 - Retraction check of the 16: all not_retracted (16_retractions now checks records that reach full text later the same day).
 - Full text: 3 obtained openly (OpenAlex), 13 not obtained -> list for the author (outputs/lit/fulltext_needed_chase.csv).
+
+## Full-text round 3 and chase extraction (Task 10 close), 18 December 2026
+
+- Author PDFs round 3: 3 search papers (F0048-F0050) and 9 chased papers (G0004-G0012); with 3 open chased texts, 12 chased full texts (G0001-G0012). 20 records remain full text not retrieved (16 search, 4 chase).
+- Search set: F0048 and F0050 excluded by both readers (no_sampling_year_or_place); F0049 (Vadodara, 2008-09) included, 36 rows after adjudication.
+- Chase set: included G0002 (Yamuna, Delhi; 8 rows), G0004 (Gorakhpur; 11 rows), G0006 (Tapi, Surat; 6 rows), G0009 (Chhindwara; 18 rows). Excluded G0001, G0003, G0005, G0007, G0008, G0010, G0011 (no_sampling_year_or_place; G0007's study period applied to rainfall and modelling, not water collection) and G0012 (review).
+- Totals: 30 included papers, 667 rows; 48 cells unresolved for the author check (n_samples 18, max_value 9, appraisal_sampling 7, lod_value 4, detection_frequency 4, value_unit 4, detected 1, central_value 1).
