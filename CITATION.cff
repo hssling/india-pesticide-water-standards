@@ -3,7 +3,7 @@ message: "If you use this code, its outputs or its analysis plan, please cite it
 title: "Pesticides measured in India's drinking water and its sources against the limits its standards name: systematic review and regulatory census"
 type: software
 version: "2.0.0"
-doi: "10.5281/zenodo.25130029"
+doi: "10.5281/zenodo.25397878"
 authors:
   - family-names: "Siddalingaiah"
     given-names: "H S"
