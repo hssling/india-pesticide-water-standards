@@ -7,6 +7,7 @@ Every value field of every extraction row gets a second-model verification pass 
 """
 import datetime
 import random
+import re
 from decimal import Decimal, InvalidOperation
 
 import pandas as pd
@@ -240,3 +241,39 @@ def fields_to_redo(key: pd.DataFrame, answers: pd.DataFrame, threshold: float = 
 def needs_redo(rate: float, threshold: float = 0.05) -> bool:
     """True when the error rate is strictly above the threshold (5% exactly does not trigger a redo)."""
     return bool(rate > threshold)
+
+
+_DATE_FIELDS = ("sampling_start", "sampling_end")
+_UNIT_FIELDS = ("value_unit", "lod_unit")
+_GREEK = {"α": "alpha", "β": "beta", "γ": "gamma", "δ": "delta", "ε": "epsilon", "′": "'", "’": "'", "`": "'"}
+
+
+def _unit(text: str) -> str:
+    u = text.strip().lower().replace("µ", "u").replace("μ", "u").replace(" ", "")
+    u = re.sub(r"([a-z])l-1$", r"\1/l", u)                  # mgl-1, ngl-1, ugL-1 -> mg/l ...
+    return u
+
+
+def _analyte(text: str) -> str:
+    a = text.strip().lower()
+    for g, word in _GREEK.items():
+        a = a.replace(g, word)
+    return re.sub(r"[\s\-]", "", a)
+
+
+def formatting_only(field: str, primary: str, verifier: str) -> bool:
+    """True when the two readings differ only in how the same value is written: a verifier date that names one year,
+    the primary's (2003 vs 2003-10, April 2015); a unit spelled differently (ug/L, µg/L, μg L-1; mgl-1 vs mg/L) but
+    never a different unit (ppb is not ug/L: values are copied as printed); an analyte with Greek letters or primes
+    spelt differently. Any other field, and any blank, is never formatting."""
+    p, v = (primary or "").strip(), (verifier or "").strip()
+    if not p or not v:
+        return False
+    if field in _DATE_FIELDS:
+        years = set(re.findall(r"(?<!\d)(?:19|20)\d{2}(?!\d)", v))
+        return re.fullmatch(r"(?:19|20)\d{2}", p) is not None and years == {p}
+    if field in _UNIT_FIELDS:
+        return _unit(p) == _unit(v)
+    if field == "analyte_reported":
+        return _analyte(p) == _analyte(v)
+    return False

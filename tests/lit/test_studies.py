@@ -159,3 +159,33 @@ def test_studies_before_2000_and_duplicates(tmp_path):
     assert dec.loc["pmid:3", "final_reason"] == "before_2000"
     studies = pd.read_csv(tmp_path / "data/lit/extraction/studies.csv", dtype=str)
     assert studies["study_id"].tolist() == ["pmid:1"]
+
+
+def test_formatting_and_moot_units_need_no_adjudication(tmp_path):
+    """Task 12: a date with a month, a unit spelt differently, or a unit on a row with no value never reaches the
+    adjudicator; a unit missing beside a value does."""
+    r = verify_setup(tmp_path)
+    load("21_verify.py").main(["write"], root=tmp_path)
+    m = verifier_reply(tmp_path, r, sampling_start="2015-03", lod_unit="µg/L")
+    m.main(["collect"], root=tmp_path)
+    todo = pd.read_csv(tmp_path / "data/lit/verification/to_adjudicate.csv", dtype=str)
+    assert todo.empty
+
+
+def test_unit_beside_a_value_still_adjudicated_but_moot_unit_not(tmp_path):
+    r = verify_setup(tmp_path)
+    rows_path = tmp_path / "data/lit/extraction/rows.csv"
+    rows = pd.read_csv(rows_path, dtype=str, keep_default_na=False)
+    rows.loc[0, ["value_unit", "max_value", "detected"]] = ["", "", "no"]
+    rows.to_csv(rows_path, index=False)
+    load("21_verify.py").main(["write"], root=tmp_path)
+    m = verifier_reply(tmp_path, {**r, "value_unit": "", "max_value": "", "detected": "no"}, value_unit="µg/L")
+    m.main(["collect"], root=tmp_path)
+    assert pd.read_csv(tmp_path / "data/lit/verification/to_adjudicate.csv", dtype=str).empty
+    rows.loc[0, ["max_value", "detected"]] = ["0.2", "yes"]
+    rows.to_csv(rows_path, index=False)
+    load("21_verify.py").main(["write"], root=tmp_path)
+    m = verifier_reply(tmp_path, {**r, "value_unit": ""}, value_unit="µg/L")
+    m.main(["collect"], root=tmp_path)
+    todo = pd.read_csv(tmp_path / "data/lit/verification/to_adjudicate.csv", dtype=str)
+    assert todo["field"].tolist() == ["value_unit"]

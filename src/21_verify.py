@@ -12,7 +12,8 @@ when `summarise.panel_incomplete` finds fewer rows than analytes), the rows, the
 is the primary reading as sent.
 
 `collect` reads V0001.reply.csv... (row_id,field,value) strictly: every row sent needs every field; `NR` counts as blank.
-`pws.lit.check.verify_compare` compares numbers as numbers. A verifier line for a row that was not sent (`missing`, or an
+`pws.lit.check.verify_compare` compares numbers as numbers; points that differ only in spelling (`formatting_only`) or a unit
+left blank on a row with no value are dropped before adjudication. A verifier line for a row that was not sent (`missing`, or an
 unknown row_id) is never added: it goes to the adjudicator as a missing row. data/lit/verification/to_adjudicate.csv lists
 every item; one adjudication prompt per study is written to data_raw/lit/verification/adjudication/.
 
@@ -33,7 +34,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from pws.lit.check import verify_compare  # noqa: E402
+from pws.lit.check import formatting_only, verify_compare  # noqa: E402
 from pws.lit.extract_schema import EXTRACTION_FIELDS  # noqa: E402
 from pws.lit.ft import _block, norm_keys, row_ids, validate_rows  # noqa: E402
 from pws.lit.rules import verify_fields  # noqa: E402
@@ -107,6 +108,20 @@ def _reply(path):
     return lines
 
 
+_UNIT_OF = {"value_unit": ("max_value", "central_value"), "lod_unit": ("lod_value",)}
+
+
+def _no_consequence(d, primary):
+    """A point the adjudicator need not see: the readings differ only in spelling (`formatting_only`), or the primary
+    left a unit blank on a row with no value for it to qualify (a non-detect)."""
+    if formatting_only(d["field"], d["primary"], d["verifier"]):
+        return True
+    if d["field"] in _UNIT_OF and not str(d["primary"]).strip():
+        own = primary.loc[primary["record_id"] == d["record_id"]].iloc[0]
+        return all(not str(own[f]).strip() or str(own[f]).lower() == "nan" for f in _UNIT_OF[d["field"]])
+    return False
+
+
 def collect(root):
     p = _paths(root)
     ids = _csv(p["batches"] / "ids.csv")
@@ -133,6 +148,7 @@ def collect(root):
     verifier = pd.DataFrame([{"record_id": r, **v} for r, v in values.items()], columns=["record_id", *FIELDS])
     primary = sent.rename(columns={"row_id": "record_id"})[["record_id", *FIELDS]]
     differ = verify_compare(primary, verifier, fields=FIELDS)
+    differ = differ[[not _no_consequence(d, primary) for _, d in differ.iterrows()]]
     owner = sent.set_index("row_id")["key"]
     id_of = ids.set_index("key")["id"]
     for _, d in differ.iterrows():
