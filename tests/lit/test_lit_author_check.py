@@ -115,3 +115,19 @@ def test_score_end_to_end(tmp_path):
     assert m.main(["score", str(out)], root=tmp_path) == 0
     summary = pd.read_csv(tmp_path / "outputs/lit/author_check_summary.csv")
     assert summary.set_index("field").loc["EXCLUSIONS", "rate"] == 0
+
+
+def test_extraction_unresolved_cells_reach_the_author(tmp_path):
+    """A cell the full-text adjudicator left `unresolved` is listed for the author with the adjudicator's note."""
+    rows = big_rows()
+    rows.loc[3, "detection_frequency"] = "unresolved"
+    setup(tmp_path, rows)
+    pd.DataFrame({"key": [rows.loc[3, "key"]], "set": ["search"], "id": ["F0008"], "field": ["detection_frequency"],
+                  "row": ["chlorpyrifos"], "note": ["67% of 26 or of 29 samples?"]}).to_csv(
+        tmp_path / "data/lit/extraction/adjudication.csv", index=False)
+    runner().main(["draw"], root=tmp_path)
+    un = pd.read_excel(tmp_path / "outputs/lit/author_check_workbook.xlsx", sheet_name="unresolved", dtype=str)
+    text = " ".join(un.astype(str).to_numpy().ravel())
+    assert rows.loc[3, "row_id"] in text and "detection_frequency" in text
+    assert "67% of 26 or of 29" in text
+    assert "Table 2 unclear" in text  # verification points still listed

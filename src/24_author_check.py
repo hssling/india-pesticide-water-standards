@@ -90,7 +90,8 @@ def draw(root):
         blind[f] = ""
     ex = pd.DataFrame({"record_id": excl["record_id"], "paper": [link(k, reports) for k in excl["record_id"]],
                        "decision": "", "reason": ""})
-    unresolved = _csv(root / "data/lit/verification/unresolved.csv")
+    unresolved = pd.concat([_csv(root / "data/lit/verification/unresolved.csv"), extraction_unresolved(root)],
+                           ignore_index=True)
     if len(unresolved):
         unresolved = unresolved.assign(paper=[link(k, reports) for k in unresolved["key"]], answer="")
     with pd.ExcelWriter(p["book"]) as writer:
@@ -151,6 +152,20 @@ def score(root, answers_path):
     print(f"rows: {overall:.1%} of cells differ; exclusions: {ex_rate:.1%}")
     print("REDO: " + "; ".join(steps) if steps else "No redo: every rate is at or below 5%.")
     return 5 if steps else 0
+
+
+def extraction_unresolved(root):
+    """Cells the full-text adjudicator left `unresolved` in rows.csv, each with the adjudicator's notes on that field."""
+    rows = _csv(root / "data/lit/extraction/rows.csv")
+    adj_path = root / "data/lit/extraction/adjudication.csv"
+    notes = _csv(adj_path) if adj_path.exists() else pd.DataFrame(columns=["key", "field", "note"])
+    out = []
+    for _, r in rows.iterrows():
+        for field in rows.columns:
+            if str(r[field]).strip().lower() == "unresolved":
+                said = notes[(notes["key"] == r["key"]) & (notes["field"] == field)]["note"]
+                out.append({"key": r["key"], "row_id": r["row_id"], "field": field, "note": " | ".join(said)})
+    return pd.DataFrame(out, columns=["key", "row_id", "field", "note"])
 
 
 def main(argv=None, root=ROOT):
