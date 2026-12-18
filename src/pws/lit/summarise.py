@@ -97,6 +97,25 @@ def _to_ug(cell, unit, issues) -> tuple[float | None, float | None]:
         return None, None
 
 
+_RANGE = re.compile(r"\s*([0-9.]+)\s*[-\u2013]\s*([0-9.]+)\s*")
+
+
+def _lod_to_ug(cell, unit, issues) -> tuple[float | None, float | None]:
+    """The detection limit in ug/L. A range ('0.1-1', one limit for several analytes) stands for its upper end, the
+    limit the row can be sure of. An LOD that cannot be read is noted as `lod_unparsed`, never a value problem: it only
+    weakens a non-detect, it never blocks judging a measured maximum."""
+    m = None if _blank(cell) else _RANGE.fullmatch(str(cell))
+    if m:
+        cell = m.group(2)
+    try:
+        value, lt = parse_value(cell)
+        conv = lambda v: None if v is None else round(to_ugL(v, unit), 10)   # noqa: E731
+        return conv(value), conv(lt)
+    except ValueError:
+        issues.append("lod_unparsed")
+        return None, None
+
+
 def _flag_one(row: pd.Series) -> dict:
     issues: list[str] = []
     analyte = resolve_analyte(row["analyte_reported"])
@@ -117,8 +136,9 @@ def _flag_one(row: pd.Series) -> dict:
     n_issues = len(issues)
     max_ug, max_lt = _to_ug(row["max_value"], row["value_unit"], issues)
     lod_unit = row["lod_unit"] if not _blank(row["lod_unit"]) else row["value_unit"]
-    lod_ug, lod_lt = _to_ug(row["lod_value"], lod_unit, issues)
+    lod_ug, lod_lt = _lod_to_ug(row["lod_value"], lod_unit, issues)
     lod_ug = lod_ug if lod_ug is not None else (lod_lt if lod_lt is not None else max_lt)
+    value_problem = any(i in ("value_unparsed", "unit_refused") for i in issues[n_issues:])
     detected = parse_detected(row["detected"])
     if detected is None:
         if max_ug is not None:
@@ -127,7 +147,7 @@ def _flag_one(row: pd.Series) -> dict:
             detected = False
     if detected is False and max_ug is not None and max_ug > 0:
         issues.append("detected_no_with_value")
-    value_problem = len(issues) > n_issues
+    value_problem = value_problem or "detected_no_with_value" in issues[n_issues:]
     out["max_ugL"], out["lod_ugL"] = max_ug, lod_ug
     limits = benchmarks(parent, analyte.is10500_row)
     for b in BENCHMARKS:

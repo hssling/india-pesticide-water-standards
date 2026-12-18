@@ -1,0 +1,51 @@
+row_id,field,before,after,by
+doi:10.1080/15275922.2019.1693441|Gujarat|surface|a-endosulfan,value_unit,unresolved,µg/L,adjudicator
+doi:10.1080/15275922.2019.1693441|Gujarat|surface|b-endosulfan,value_unit,unresolved,µg/L,adjudicator
+doi:10.1080/15275922.2019.1693441|Gujarat|surface|chlorpyrifos,value_unit,unresolved,mg/L,adjudicator
+doi:10.1080/15275922.2019.1693441|Gujarat|surface|methyl parathion,value_unit,unresolved,µg/L,adjudicator
+pmid:12053256|Rajasthan|dug_well|chlorpyriphos,sampling_end,1999,2000,adjudicator
+pmid:12053256|Rajasthan|dug_well|chlorpyriphos,n_samples,20,60,adjudicator
+pmid:12053256|Rajasthan|dug_well|chlorpyriphos,max_value,unresolved,6.87,adjudicator
+pmid:12053256|Rajasthan|dug_well|ddt,max_value,unresolved,,adjudicator
+pmid:12053256|Rajasthan|dug_well|dicofol,max_value,unresolved,4.53,adjudicator
+pmid:12053256|Rajasthan|dug_well|dieldrin,max_value,unresolved,3.32,adjudicator
+pmid:12053256|Rajasthan|dug_well|endosulfan,detected,unresolved,yes,adjudicator
+pmid:12053256|Rajasthan|dug_well|endosulfan,max_value,unresolved,39.25,adjudicator
+pmid:12053256|Rajasthan|handpump_borewell|chlorpyriphos,sampling_end,1999,2000,adjudicator
+pmid:12053256|Rajasthan|handpump_borewell|chlorpyriphos,n_samples,18,52,adjudicator
+pmid:12053256|Rajasthan|handpump_borewell|chlorpyriphos,max_value,unresolved,3.73,adjudicator
+pmid:12053256|Rajasthan|handpump_borewell|ddt,max_value,unresolved,,adjudicator
+pmid:12053256|Rajasthan|handpump_borewell|dieldrin,max_value,unresolved,1.25,adjudicator
+"pmid:12053256|Rajasthan|handpump_borewell|o,p'-dde",row,,added,adjudicator
+"pmid:12053256|Rajasthan|handpump_borewell|p,p'-ddd",row,,added,adjudicator
+pmid:12053256|Rajasthan|handpump_borewell|dicofol,row,,added,adjudicator
+pmid:12053256|Rajasthan|handpump_borewell|alpha-endosulfan,row,,added,adjudicator
+"pmid:12053256|Rajasthan|dug_well|o,p'-dde",row,,added,adjudicator
+pmid:15768514|Uttar Pradesh|dug_well|pp-ddd,max_value,unresolved,240.8,adjudicator
+pmid:15922807|Delhi|surface|total ddt,row,,added,adjudicator
+pmid:20967504|Uttar Pradesh|handpump_borewell|sum hch (alpha+beta+gamma+delta),analyte_reported,sum HCH (alpha+beta+gamma+delta),"Σ-HCH (sum total of α-, β-, γ-, and δ-HCH)",adjudicator
+pmid:20967504|Uttar Pradesh|surface|sum hch (alpha+beta+gamma+delta),analyte_reported,sum HCH (alpha+beta+gamma+delta),"Σ-HCH (sum total of α-, β-, γ-, and δ-HCH)",adjudicator
+pmid:21800068|Tamil Nadu|surface|beta-hch,max_value,<0.05,,adjudicator
+pmid:21800068|Tamil Nadu|surface|dieldrin,lod_value,unresolved,0.01,adjudicator
+"pmid:21800068|Tamil Nadu|surface|o,p'-dde",lod_value,unresolved,0.01,adjudicator
+"pmid:21800068|Tamil Nadu|surface|p,p'-ddd",lod_value,unresolved,0.02,adjudicator
+"pmid:21800068|Tamil Nadu|surface|p,p'-dde",lod_value,unresolved,0.03,adjudicator
+pmid:21800068|Tamil Nadu|surface|total ddt,analyte_reported,total DDT,ΣDDT,adjudicator
+pmid:21800068|Tamil Nadu|surface|total hch (alpha+beta+gamma),analyte_reported,total HCH (alpha+beta+gamma),ΣHCH,adjudicator
+pmid:21800068|Tamil Nadu|surface|total ocp,analyte_reported,total OCP,ΣOCP,adjudicator
+pmid:21800068|Tamil Nadu|surface|total other ocp,analyte_reported,total other OCP,ΣOther OCP,adjudicator
+pmid:29949845|Uttar Pradesh|handpump_borewell|diuron,detected,unknown,yes,adjudicator
+pmid:32062276|West Bengal|groundwater_other|atrazine,detection_frequency,,>60,adjudicator
+pmid:32062276|West Bengal|groundwater_other|chlorpyrifos,detection_frequency,,>60,adjudicator
+pmid:32062276|West Bengal|groundwater_other|diazinon,detection_frequency,,>60,adjudicator
+pmid:32062276|West Bengal|groundwater_other|lindane,detection_frequency,,>60,adjudicator
+pmid:32062276|West Bengal|groundwater_other|malathion,detection_frequency,,>60,adjudicator
+pmid:32062276|West Bengal|groundwater_other|methyl parathion,detection_frequency,,>60,adjudicator
+pmid:32409992|Uttar Pradesh|surface|chloridazon-desphenyl-methyl,row,,added,adjudicator
+pmid:39892144|Karnataka|groundwater_other|profenofos,detection_frequency,0,,adjudicator
+pmid:32062276|West Bengal|groundwater_other|malathion,detection_frequency,>60,,controller
+pmid:32062276|West Bengal|groundwater_other|atrazine,detection_frequency,>60,,controller
+pmid:32062276|West Bengal|groundwater_other|chlorpyrifos,detection_frequency,>60,,controller
+pmid:32062276|West Bengal|groundwater_other|diazinon,detection_frequency,>60,,controller
+pmid:32062276|West Bengal|groundwater_other|methyl parathion,detection_frequency,>60,,controller
+pmid:32062276|West Bengal|groundwater_other|lindane,detection_frequency,>60,,controller

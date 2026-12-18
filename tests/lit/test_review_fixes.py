@@ -191,3 +191,19 @@ def test_i7_aldrin_plus_dieldrin_counts_dieldrin_as_tested():
 # P3: new exclusion reasons
 def test_p3_reasons():
     assert "no_sampling_year_or_place" in EXCLUSION_REASONS and EXCLUSION_REASONS[-1] == "full_text_not_retrieved"
+
+
+# Task 12 (real data): a detection limit printed as a range must not stop a measured maximum being judged
+def test_lod_range_uses_its_upper_end_and_does_not_block_judgement():
+    f = _flags(max_value="5", lod_value="0.1-1")
+    assert f["benchmark_0_1_flag"] == "above" and "value_unparsed" not in f["issue"]
+    assert f["lod_ugL"] == 1.0
+    nd = _flags(detected="no", max_value="", lod_value="0.009-0.01")
+    assert nd["detection_0_1"] == "not_detected" and nd["lod_ugL"] == 0.01
+    high = _flags(detected="no", max_value="", lod_value="0.05 - 0.5")
+    assert high["detection_0_1"] == "not_detected_lod_high"
+
+
+def test_unparseable_lod_is_an_issue_but_not_a_value_problem():
+    f = _flags(max_value="5", lod_value="see table S2")
+    assert "lod_unparsed" in f["issue"] and f["benchmark_0_1_flag"] == "above"

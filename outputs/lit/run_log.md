@@ -65,3 +65,11 @@ Prompts frozen at commit 2b0e5e5 (18 December 2026), before any record was retri
 - Search set: F0048 and F0050 excluded by both readers (no_sampling_year_or_place); F0049 (Vadodara, 2008-09) included, 36 rows after adjudication.
 - Chase set: included G0002 (Yamuna, Delhi; 8 rows), G0004 (Gorakhpur; 11 rows), G0006 (Tapi, Surat; 6 rows), G0009 (Chhindwara; 18 rows). Excluded G0001, G0003, G0005, G0007, G0008, G0010, G0011 (no_sampling_year_or_place; G0007's study period applied to rainfall and modelling, not water collection) and G0012 (review).
 - Totals: 30 included papers, 667 rows; 48 cells unresolved for the author check (n_samples 18, max_value 9, appraisal_sampling 7, lod_value 4, detection_frequency 4, value_unit 4, detected 1, central_value 1).
+
+## Studies, duplicate populations and verification (Task 12), 18 December 2026
+
+- Studies: 30 included; none sampled only before 2000. Two candidate duplicate pairs (Unnao 2003, two papers by one group; West Bengal 2014-16, two groups) were adjudicated (sonnet): neither reports the same samples. No study dropped.
+- Verification: all 667 rows re-read by six sonnet verifiers who did not extract them. 1,181 field differences; 979 differed only in spelling (a month written with the year, unit spelling, Greek letters in analyte names) or were a unit on a row with no value, and were dropped by code before adjudication. The other 202 points went to four fresh sonnet adjudicators.
+- Corrections applied (adjudicator): max_value 10, detection_frequency 7, analyte_reported 6, value_unit 4, lod_value 4, detected 2, n_samples 2, sampling_end 2; 7 rows added (missing analytes confirmed). Controller: 6 detection_frequency lower bounds (">60") blanked. Rows now 674.
+- Unresolved for the author: 24 verification points (n_samples 18 in one study, detection_frequency 4, max_value 1, central_value 1) plus the extraction's unresolved cells. Singh & Gupta 2002 (Jaipur, scanned) goes to the author whole.
+- Code: spelling-only filter (check.formatting_only); detection limits printed as a range now read as their upper end in the analysis.
