@@ -19,3 +19,10 @@ _VERIFY = ("sampling_start", "sampling_end", "water_type", "n_samples", "analyte
 
 def verify_fields() -> tuple[str, ...]:
     return _VERIFY
+
+
+def stop_rule(counts: dict[str, int], acknowledged: int | None) -> bool:
+    """True when screening must not start: the registered searches return more than STOP_RULE_RECORDS records combined
+    (before de-duplication) and the author has not acknowledged that exact total."""
+    total = sum(int(v) for v in counts.values())
+    return total > STOP_RULE_RECORDS and acknowledged != total
