@@ -74,10 +74,28 @@ def _file_name(key):
     return re.sub(r"[^A-Za-z0-9.-]+", "_", key)
 
 
+TESSDATA = Path("C:/Program Files/Tesseract-OCR/tessdata")
+SCAN_CHARS = 100  # a page with less text than this but with images is a scan
+
+
+def _ocr_page(page):
+    """The page's text by Tesseract OCR (300 dpi, English); empty if Tesseract is not installed."""
+    if not TESSDATA.exists():
+        return ""
+    return page.get_textpage_ocr(language="eng", dpi=300, full=True, tessdata=str(TESSDATA)).extractText()
+
+
 def _pdf_text(data):
+    """The PDF's text, page by page; a scanned page (little text, some image) is read by OCR."""
     import fitz
     with fitz.open(stream=data, filetype="pdf") as doc:
-        return "\n".join(page.get_text() for page in doc)
+        pages = []
+        for page in doc:
+            text = page.get_text()
+            if len(text.strip()) < SCAN_CHARS and page.get_images():
+                text = _ocr_page(page) or text
+            pages.append(text)
+        return "\n".join(pages)
 
 
 def _openalex_pdf(record, get, get_bytes, oa_dir):

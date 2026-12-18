@@ -78,3 +78,22 @@ def test_author_pdfs_used_only_when_given(tmp_path, monkeypatch):
     s = m.run(root=tmp_path, retracted=set(), author_dir=folder).set_index("key")
     assert seen == [folder]                                    # pmid:1 already obtained: not fetched again
     assert s.loc["pmid:2", "source"] == "author_pdf" and s.loc["pmid:1", "source"] == "epmc_oa"
+
+
+def test_scanned_pages_are_ocred(monkeypatch):
+    """A page with no text layer (a scan) is read by OCR; a page with text is not."""
+    import fitz
+    from pws.lit import fulltext
+    doc = fitz.open()
+    doc.new_page().insert_text((72, 72), "Organochlorine residues in Jaipur drinking water " * 4)
+    scan = doc.new_page()
+    pix = fitz.Pixmap(fitz.csRGB, fitz.IRect(0, 0, 50, 50), False)
+    pix.clear_with(200)
+    scan.insert_image(scan.rect, pixmap=pix)
+    data = doc.tobytes()
+    calls = []
+    monkeypatch.setattr(fulltext, "_ocr_page", lambda page: calls.append(page.number) or "OCR TEXT lindane 0.5 ug/L")
+    text = fulltext._pdf_text(data)
+    assert "Jaipur drinking water" in text
+    assert "OCR TEXT lindane" in text
+    assert calls == [1]
