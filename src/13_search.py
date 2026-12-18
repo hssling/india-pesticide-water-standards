@@ -32,7 +32,7 @@ from pws.lit.search import dedupe  # noqa: E402
 
 REGISTERED_HASHES = {"measured_pubmed": "241c7000d48eec6f", "measured_europepmc": "900a6b7f04739918"}
 SEARCHES = (("pubmed", "measured_pubmed"), ("europepmc", "measured_europepmc"))
-TABLE_COLUMNS = ["key", "origin", "pmid", "doi", "pmcid", "title", "year", "journal", "language", "pub_types", "sources"]
+TABLE_COLUMNS = ["key", "origin", "pmid", "doi", "pmcid", "title", "year", "journal", "language", "pub_types", "sources", "authors"]
 LOG_COLUMNS = ["search_date", "source", "query_key", "query_sha256", "hit_count", "retrieved", "after_dedupe"]
 
 
@@ -63,7 +63,8 @@ def _digest(text):
 def _row(record):
     return {"key": record.key, "origin": "search", "pmid": record.pmid, "doi": record.doi, "pmcid": record.pmcid,
             "title": record.title, "year": record.year, "journal": record.journal, "language": record.language,
-            "pub_types": ";".join(record.pub_types), "sources": ";".join(sorted(record.sources))}
+            "pub_types": ";".join(record.pub_types), "sources": ";".join(sorted(record.sources)),
+            "authors": record.authors}
 
 
 def _write_log(root, rows):
