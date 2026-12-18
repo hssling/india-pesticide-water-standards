@@ -148,3 +148,32 @@ def test_i4_headline_counts_only_the_analysed_eras(tmp_path):
     assert h["drinking_detected_rows_by_census_state"] == h0["drinking_detected_rows_by_census_state"]
     assert h["source_detected_rows_by_census_state"] == h0["source_detected_rows_by_census_state"]
     assert h["n_rows"] == h0["n_rows"] + 1 and h["n_rows_before_2000"] == h0["n_rows_before_2000"] + 1
+
+
+def test_i6_a_retraction_is_never_undone_by_a_later_check(tmp_path):
+    m = _load("16_retractions.py")
+    (tmp_path / "data/lit").mkdir(parents=True)
+    pd.DataFrame({"key": ["pmid:1", "pmid:1", "pmid:2"], "verdict": ["retracted", "unreachable", "not_retracted"],
+                  "checked_on": ["2026-12-18", "2026-12-19", "2026-12-18"]}).to_csv(
+        tmp_path / "data/lit/retractions.csv", index=False)
+    assert m.excluded_as_retracted(tmp_path) == {"pmid:1"}
+
+
+def test_i6_prisma_and_full_text_never_count_a_retracted_paper_twice():
+    from pws.lit.prisma import counts
+    t = _load_test("test_analysis.py")
+    rows, records, ta, retractions, status, dec, reports = t.inputs()
+    retractions = pd.DataFrame({"key": ["pmid:7", "pmid:7"], "verdict": ["retracted", "unreachable"],
+                                "checked_on": ["2026-12-18", "2026-12-19"]})
+    n = counts(records, ta, retractions, status, dec, reports, rows=rows).set_index("stage")["n"]
+    assert n["retracted"] == 1 and n["not_retrieved"] == 0
+    assert n["sought_full_text"] == n["not_retrieved"] + n["assessed"]
+
+
+def test_i6_full_text_candidates_leave_out_retracted_papers(tmp_path):
+    t = _ft()
+    t.setup(tmp_path)
+    (tmp_path / "data/lit").mkdir(parents=True, exist_ok=True)
+    pd.DataFrame({"key": ["pmid:4"], "verdict": ["retracted"], "checked_on": ["2026-12-18"]}).to_csv(
+        tmp_path / "data/lit/retractions.csv", index=False)
+    assert "pmid:4" not in t.runner()._candidates(tmp_path, "search")

@@ -53,13 +53,13 @@ def run(get, today, root=ROOT):
 
 
 def excluded_as_retracted(root=ROOT) -> set:
-    """Keys whose latest check says retracted."""
+    """Keys any check has found retracted: a later `unreachable` or `not_retracted` never undoes a retraction (final
+    review I6)."""
     path = _path(root)
     if not path.exists():
         return set()
-    table = pd.read_csv(path, dtype=str, keep_default_na=False).sort_values("checked_on")
-    latest = table.groupby("key").tail(1)
-    return set(latest.loc[latest["verdict"].eq("retracted"), "key"])
+    table = pd.read_csv(path, dtype=str, keep_default_na=False)
+    return set(table.loc[table["verdict"].eq("retracted"), "key"])
 
 
 if __name__ == "__main__":

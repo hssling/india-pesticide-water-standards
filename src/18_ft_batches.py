@@ -66,6 +66,10 @@ def _candidates(root, set_name):
     if set_name == "search" and reports.exists():
         rep = _csv(reports)
         keys += [k for k in rep[rep["decision"] == "full_text"]["key"] if k not in keys]
+    retractions = root / "data" / "lit" / "retractions.csv"
+    if retractions.exists():                       # a retracted paper is removed before full text (final review I6)
+        r = _csv(retractions)
+        keys = [k for k in keys if k not in set(r.loc[r["verdict"] == "retracted", "key"])]
     return keys
 
 

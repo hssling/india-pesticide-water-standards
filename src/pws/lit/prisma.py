@@ -45,8 +45,7 @@ def counts(records: pd.DataFrame, ta_routes: pd.DataFrame, retractions: pd.DataF
     add("reviews_for_chasing", (screened["route"] == "chase").sum(), "reviews: references chased, not extracted")
     retracted = set()
     if len(retractions):
-        latest = retractions.sort_values("checked_on").drop_duplicates("key", keep="last")
-        retracted = set(latest.loc[latest["verdict"] == "retracted", "key"])
+        retracted = set(retractions.loc[retractions["verdict"] == "retracted", "key"])   # sticky (final review I6)
     add("retracted", len(retracted))
     sought = set(screened.loc[screened["route"] == "full_text", "key"]) - retracted
     sought |= set(reports.loc[reports["decision"] == "full_text", "key"]) if len(reports) else set()
