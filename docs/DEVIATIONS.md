@@ -68,3 +68,16 @@ publishers whose papers are open, so on the author's decision the papers not obt
 downloads through institutional access (`17_fulltext.py --author-pdfs`, source `author_pdf`, files kept in the git-ignored
 `data_raw/lit/author_pdfs/`). The author could not guarantee every paper: any still missing stays `full_text_not_retrieved`.
 The PRISMA flow and the methods report how many full texts came from each route. The PDFs are not redistributed.
+
+## DEV-9 (18 December 2026): chased records are screened only if they carry the registered search concepts
+
+Results seen: no extraction results; the title-and-abstract routes were known. Plan v0.2 chases one level of references
+from included studies and reviews, and sends every chased record through both readers. A dry run on the 88 reviews routed
+`chase` returned 15,077 references, 13,965 of them new: about 40 times the registered search, roughly 13 million tokens to
+screen, and almost all off topic (283 titles mention water and pesticides). On the author's decision, `19_chase.py` still
+chases every source as registered but adds a chased record for screening only if it was published in 2000 or later and its
+title or abstract carries a term of each of the registered search's water, India and pesticide blocks
+(`data/search/measured_water.yaml`, matched by code as the search writes them; the measurement block is not required
+because many chased records have no abstract). The dry run kept about 20. `outputs/lit/chase_log.csv` gives, per source,
+the references, those without an identifier, the new records and those kept. Chasing still adds what the databases indexed
+differently or missed; a chased paper whose title and abstract carry none of these terms is not screened.

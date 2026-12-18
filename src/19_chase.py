@@ -7,7 +7,9 @@ Sources: every included study (ft_decisions.csv final_decision = include), every
 only. For each source, OpenAlex gives its `referenced_works`; each is mapped to a PMID or DOI key (PMID first, as
 `pws.lit.search.dedupe` keys records), keys already in data/lit/search/records.csv (by PMID or DOI) are dropped and the new
 records are appended to records.csv and data_raw/lit/search/records.jsonl (with the abstract, for screening) with
-origin = chase. Agency reports have no identifier and are logged with no references. outputs/lit/chase_log.csv: source,
+origin = chase, but only those from 2000 on whose title or abstract carries the registered search's water AND India AND
+pesticide terms (DEV-9, author's decision: the 88 reviews alone cite about 14,000 new records); the others are counted in
+the log (`new`) and not added (`kept`). Agency reports have no identifier and are logged with no references. outputs/lit/chase_log.csv: source,
 references, without_identifier, new. No contact address is sent to OpenAlex.
 """
 import json
@@ -24,7 +26,22 @@ sys.path.insert(0, str(ROOT / "src"))
 
 API = "https://api.openalex.org"
 FIELDS = "id,ids,doi,title,publication_year,language,abstract_inverted_index,authorships,primary_location,type"
-LOG_COLUMNS = ["source", "references", "without_identifier", "new"]
+LOG_COLUMNS = ["source", "references", "without_identifier", "new", "kept"]
+CONCEPTS = ("water", "india_terms", "pesticides")      # DEV-9: the registered blocks a chased record must carry
+
+
+def concept_filter(yaml_path=ROOT / "data" / "search" / "measured_water.yaml"):
+    """A function (title, abstract) -> bool: True when the text carries a term of every block in CONCEPTS, matched as
+    the registered search writes them (a trailing * is a prefix; whole words otherwise; case ignored)."""
+    import re
+    import yaml
+    terms = yaml.safe_load(Path(yaml_path).read_text(encoding="utf-8"))
+    blocks = []
+    for name in CONCEPTS:
+        parts = [r"\b" + re.escape(str(t)[:-1]) + r"\w*" if str(t).endswith("*") else r"\b" + re.escape(str(t)) + r"\b"
+                 for t in terms[name]]
+        blocks.append(re.compile("|".join(parts), re.I))
+    return lambda title, abstract: all(b.search(f"{title} {abstract}") for b in blocks)
 
 
 def live_get(url, tries=5):
@@ -80,9 +97,10 @@ def main(argv=None, root=ROOT, get=live_get):
     known_pmid = set(records["pmid"]) - {""}
     known_doi = {d.lower() for d in records["doi"]} - {""}
     log, new_rows = [], []
+    on_topic = concept_filter()
     for source in sources(root):
         if not source.startswith(("pmid:", "doi:")):
-            log.append([source, 0, 0, 0])
+            log.append([source, 0, 0, 0, 0])
             continue
         refs = get(f"{API}/works/{quote(source, safe=':/')}?select=referenced_works").get("referenced_works") or []
         ids = [r.rsplit("/", 1)[-1] for r in refs]
@@ -90,7 +108,7 @@ def main(argv=None, root=ROOT, get=live_get):
         for i in range(0, len(ids), 50):
             chunk = ids[i:i + 50]
             works += get(f"{API}/works?filter=openalex:{'|'.join(chunk)}&per-page=50&select={FIELDS}").get("results", [])
-        no_id, added = 0, 0
+        no_id, added, kept = 0, 0, 0
         for work in works:
             key, pmid, doi = _key(work)
             if not key:
@@ -100,15 +118,20 @@ def main(argv=None, root=ROOT, get=live_get):
                 continue
             known_pmid |= {pmid} - {""}
             known_doi |= {doi} - {""}
+            added += 1
+            abstract = _abstract(work.get("abstract_inverted_index"))
+            year = work.get("publication_year") or 0
+            if not (int(year) >= 2000 and on_topic(work.get("title") or "", abstract)):
+                continue
+            kept += 1
             venue = ((work.get("primary_location") or {}).get("source") or {}).get("display_name") or ""
             new_rows.append({"key": key, "origin": "chase", "pmid": pmid, "doi": doi, "pmcid": "",
                              "title": work.get("title") or "", "year": str(work.get("publication_year") or ""),
                              "journal": venue, "language": work.get("language") or "", "pub_types": work.get("type") or "",
                              "sources": "openalex", "authors": _surnames(work),
-                             "abstract": _abstract(work.get("abstract_inverted_index"))})
-            added += 1
+                             "abstract": abstract})
         no_id += len(ids) - len(works)            # references OpenAlex could not return are also without identifier
-        log.append([source, len(ids), no_id, added])
+        log.append([source, len(ids), no_id, added, kept])
     if new_rows:
         frame = pd.DataFrame(new_rows)
         pd.concat([records, frame.drop(columns="abstract")], ignore_index=True).fillna("").to_csv(
@@ -118,7 +141,7 @@ def main(argv=None, root=ROOT, get=live_get):
                 fh.write(json.dumps(r, ensure_ascii=False) + "\n")
     (root / "outputs/lit").mkdir(parents=True, exist_ok=True)
     pd.DataFrame(log, columns=LOG_COLUMNS).to_csv(root / "outputs/lit/chase_log.csv", index=False)
-    print(f"{len(log)} sources chased; {len(new_rows)} new records (origin chase)")
+    print(f"{len(log)} sources chased; {sum(r[3] for r in log)} new references, {len(new_rows)} kept for screening (DEV-9)")
     return 0
 
 
