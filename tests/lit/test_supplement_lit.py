@@ -53,3 +53,8 @@ def test_counts_tie_to_prisma(s):
 def test_every_listed_paper_has_an_author(s):
     for n in ("S2.2_included", "S2.5_ft_excluded", "S2.6_not_retrieved"):
         assert (s[n]["first_author"] != "").all(), n
+
+
+def test_record_corrections_applied(s):
+    inc = s["S2.2_included"].set_index("study_id")
+    assert inc.loc["doi:10.29369/ijrbat.2014.02.i.0020", "first_author"] == "Bhimte"

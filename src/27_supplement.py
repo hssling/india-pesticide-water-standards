@@ -24,7 +24,13 @@ def _first_author(authors):
 
 
 def _records(root):
+    """records.csv with the hand corrections in record_corrections.csv (authors, title) applied."""
     r = _csv(root, "data/lit/search/records.csv").drop_duplicates("key").set_index("key")
+    fix = root / "data/lit/search/record_corrections.csv"
+    if fix.exists():
+        for _, c in _csv(root, "data/lit/search/record_corrections.csv").iterrows():
+            if c.field in r.columns:
+                r.loc[c.key, c.field] = c.value
     return r
 
 
