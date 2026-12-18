@@ -33,7 +33,7 @@ from pws.lit.analytes import family_of  # noqa: E402
 from pws.lit.context import CANONICAL_UNITS, load_dppqs_state, load_nfhs5_water, state_ranks  # noqa: E402
 from pws.lit.prisma import counts  # noqa: E402
 from pws.lit.studies import study_table  # noqa: E402
-from pws.lit.summarise import BENCHMARKS, FLAGS, flag_rows, panel_incomplete, table2, table3  # noqa: E402
+from pws.lit.summarise import ERAS, BENCHMARKS, FLAGS, flag_rows, panel_incomplete, table2, table3  # noqa: E402
 
 TABLE1_REGIMES = ("is10500", "who", "overlap")
 APPRAISAL = ["appraisal_sampling", "appraisal_lod", "appraisal_qaqc", "appraisal_units"]
@@ -114,6 +114,8 @@ def main(argv=None, root=ROOT):
                     rows=rows, log=_csv(root / "outputs/lit/search_log.csv") if (lit / "search_log.csv").exists() else None)
     prisma.to_csv(lit / "prisma.csv", index=False)
 
+    every_row = flagged
+    flagged = flagged[flagged["era"].isin(ERAS)]   # final review I4: rows sampled before 2000 are supplement only
     source = flagged["source_water"] == True   # noqa: E712  (bool column; unknown water type is None)
     drinking = flagged["source_water"] == False   # noqa: E712
     detected = flagged["detection_0_1"] == "detected"
@@ -131,6 +133,8 @@ def main(argv=None, root=ROOT):
     before = _csv(lit / "before_2000.csv")
     headline = {
         "n_studies": int(rows["study_id"].nunique()), "n_rows": int(len(rows)),
+        "n_rows_analysed": int(len(flagged)), "n_rows_before_2000": int((every_row["era"] == "before_2000").sum()),
+        "n_rows_era_unknown": int((every_row["era"] == "unknown").sum()),
         "n_states_with_study": int((context["studies"] > 0).sum()),
         "n_families_measured": len(_families(flagged)), "n_families_detected": len(_families(flagged, detected)),
         "families_detected_by_census_state": dict(sorted(fam_detected.items())),

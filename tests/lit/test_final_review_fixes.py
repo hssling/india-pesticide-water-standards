@@ -128,3 +128,23 @@ def test_i3_collect_refuses_to_overwrite_verified_rows(tmp_path):
         tmp_path / "data/lit/verification/corrections.csv", index=False)
     with pytest.raises(ValueError, match="verification"):
         t.runner().main(["collect"], root=tmp_path)
+
+
+def test_i4_headline_counts_only_the_analysed_eras(tmp_path):
+    """Rows sampled before 2000 inside an included study appear in the supplement only, so the headline's flags and
+    detected counts must not count them (they would not reconcile with Tables 2 and 3)."""
+    import json
+    t = _load_test("test_analysis.py")
+    h0 = t.setup(tmp_path)
+    rows = pd.read_csv(tmp_path / "data/lit/extraction/rows.csv", dtype=str, keep_default_na=False)
+    old = rows.iloc[[0]].copy()
+    old["sampling_start"], old["sampling_end"], old["max_value"], old["detected"] = "1997", "1998", "50", "yes"
+    old["row_id"] = old["row_id"] + "|1990s"
+    pd.concat([rows, old]).to_csv(tmp_path / "data/lit/extraction/rows.csv", index=False)
+    t.runner().main([], root=tmp_path)
+    h = json.loads((tmp_path / "outputs/lit/headline.json").read_text(encoding="utf-8"))
+    for k in ("drinking_flags", "source_flags"):
+        assert h[k] == h0[k]
+    assert h["drinking_detected_rows_by_census_state"] == h0["drinking_detected_rows_by_census_state"]
+    assert h["source_detected_rows_by_census_state"] == h0["source_detected_rows_by_census_state"]
+    assert h["n_rows"] == h0["n_rows"] + 1 and h["n_rows_before_2000"] == h0["n_rows_before_2000"] + 1
