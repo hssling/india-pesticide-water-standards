@@ -81,3 +81,19 @@ title or abstract carries a term of each of the registered search's water, India
 because many chased records have no abstract). The dry run kept about 20. `outputs/lit/chase_log.csv` gives, per source,
 the references, those without an identifier, the new records and those kept. Chasing still adds what the databases indexed
 differently or missed; a chased paper whose title and abstract carry none of these terms is not screened.
+
+## DEV-10 (18 December 2026): measured-name spellings met in the extraction resolve by chemical identity
+
+Results seen: yes (the first analysis run listed 152 unmatched rows). Plan v0.2 resolves measured names through
+`data/lit/analyte_aliases.csv` (each entry with a reason), then v1's resolver, then a census key, and leaves a name no
+source knows unmatched. The first run on the 674 extracted rows left 152 rows unmatched, most of them spellings the
+frozen tables did not hold: "pp-DDT", "endosulphan", "Σ HCH", "ΣDDTs", a trailing gloss ("α-Endosulfan (Endo I)"), "T-BHC",
+"Hexaconazol", chlordane and heptachlor-epoxide isomers, and named transformation products of census actives (aldicarb
+sulfoxide, fipronil sulfide and sulfone, desethyl- and desisopropyl-atrazine, metribuzin metabolites, endrin aldehyde).
+The normaliser now reads `pp-`/`op-`/`4,4-`/`2,4-` before DDT, DDE and DDD as the isomer prefixes (never touching
+2,4-D), and "endosulphan" as "endosulfan"; an unknown name is retried without a trailing parenthetical gloss, without a
+plural s, and with a leading t- or Σ read as "total". 31 alias entries were added, each marked DEV-10 with its reason.
+Every mapping rests on chemical identity alone, decided name by name without reference to any value or flag. Actives in
+no census source (methoxychlor, hexachlorobenzene, mirex, strychnine, EPTC, DEET, monuron and others) stay unmatched and
+are reported as such. Tests: `tests/lit/test_analytes.py` (`test_measured_spellings_resolve`,
+`test_actives_in_no_census_source_stay_unmatched`, `test_existing_aliases_keep_their_meaning`).
