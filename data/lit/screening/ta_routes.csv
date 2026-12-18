@@ -1,0 +1,357 @@
+key,set,id,pass1,reason1,pass2,reason2,route
+pmid:43013332,search,T0001,exclude,no_field_samples: optical fibre sensor development with spiked recovery in river water,include,,full_text
+pmid:42575187,search,T0002,exclude,no_pesticide_measured: organophosphate flame retardants not pesticides,include,,full_text
+pmid:42162489,search,T0003,include,groundwater pesticides Greater Noida,include,,full_text
+pmid:41832708,search,T0004,exclude,review: review of heavy metals in water,exclude,review: review of heavy metals in water in India and other countries,chase
+pmid:41831395,search,T0005,exclude,review: review of persistent organic pollutants in India 2000-2025,exclude,review: PRISMA-guided review of persistent organic pollutants in Indian environmental compartments,chase
+pmid:41686313,search,T0006,exclude,review: review of river pollution in India,exclude,review: national review of river pollution in India,chase
+pmid:41411790,search,T0007,include,OCPs in river water Daman Ganga and Tapi,include,,full_text
+pmid:41177828,search,T0008,exclude,no_pesticide_measured: heavy metals only,exclude,no_pesticide_measured,exclude
+pmid:41073467,search,T0009,exclude,no_field_samples: mercury sensor development,exclude,no_pesticide_measured,exclude
+pmid:40990685,search,T0010,exclude,no_water_matrix: 2,exclude,no_water_matrix,exclude
+pmid:40839156,search,T0011,exclude,no_pesticide_measured: sulfate in acid mine drainage,exclude,no_pesticide_measured,exclude
+pmid:40781889,search,T0012,exclude,no_water_matrix: laboratory soil adsorption kinetics,exclude,no_water_matrix,exclude
+pmid:40760981,search,T0013,exclude,review: review of atrazine and ovarian insufficiency,exclude,review: review of atrazine and premature ovarian insufficiency,chase
+pmid:40748577,search,T0014,include,groundwater with OC and OP pesticides in five samples,include,,full_text
+pmid:40493280,search,T0015,exclude,not_india: Thailand study,exclude,not_india,exclude
+pmid:40327151,search,T0016,exclude,no_pesticide_measured: physicochemical parameters only,exclude,no_pesticide_measured,exclude
+pmid:40261457,search,T0017,include,stormwater runoff into Powai Lake with pesticides detected,include,,full_text
+pmid:40119213,search,T0018,exclude,no_water_matrix: vegetables only,exclude,no_water_matrix,exclude
+pmid:39994362,search,T0019,exclude,modelling_only: simulated pesticide dynamics in soil,exclude,modelling_only,exclude
+pmid:39892144,search,T0020,include,profenofos in groundwater by passive samplers (not detected) plus field plot,include,,full_text
+pmid:39824274,search,T0021,include,unsure whether pesticides measured in source and drinking water; full text check,include,,full_text
+pmid:39633962,search,T0022,exclude,review: review of pesticide pollution in India,exclude,review: review of pesticide pollution in India,chase
+pmid:39390883,search,T0023,exclude,review: review of heat stress nephropathy,exclude,review: review of heat stress nephropathy,chase
+pmid:39372611,search,T0024,include,soil and water pesticide residues in Bargarh Odisha,include,,full_text
+pmid:38987411,search,T0025,exclude,no_pesticide_measured: groundwater vulnerability mapping with nitrate validation,exclude,no_pesticide_measured,exclude
+pmid:38979725,search,T0026,exclude,no_field_samples: copper fluorescent probe development,exclude,no_pesticide_measured,exclude
+pmid:38886169,search,T0027,exclude,no_water_matrix: laboratory sorption and mobility in soils,exclude,no_water_matrix,exclude
+pmid:38726197,search,T0028,exclude,no_water_matrix: chilli fruit decontamination,exclude,no_water_matrix,exclude
+pmid:38244426,search,T0029,exclude,review: review of groundwater contamination in semi-arid and cold regions of India,exclude,review: review of groundwater contamination in semi-arid and cold regions of India,chase
+pmid:38022361,search,T0030,exclude,review: narrative review of healthy drinking water in India,exclude,review: narrative review of healthy drinking water in India,chase
+pmid:37581825,search,T0031,include,GC-MS pesticides in groundwater Tirupati,include,,full_text
+pmid:37523098,search,T0032,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:37406633,search,T0033,exclude,no_water_matrix,exclude,no_water_matrix: chilli fruit only,exclude
+pmid:37184800,search,T0034,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:37183216,search,T0035,exclude,review: review of pesticides in the hydrogeo-environment of India,exclude,review: review of pesticides in the hydrogeo-environment of India,chase
+pmid:37054870,search,T0036,include,agrochemicals in Ganga surface water,include,,full_text
+pmid:37043144,search,T0037,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:36873476,search,T0038,exclude,not_india,exclude,"not_india: documentary comparison of regulations, no samples",exclude
+pmid:36871947,search,T0039,exclude,review: review of global pesticide distribution in freshwater and remediation,exclude,review: global review of pesticides in freshwater,chase
+pmid:36822433,search,T0040,include,OCPs in surface water and groundwater Krishna basin,include,,full_text
+pmid:36741419,search,T0041,include,,include,,full_text
+pmid:36629624,search,T0042,exclude,not_india,exclude,not_india: samples from Pakistan,exclude
+pmid:36622007,search,T0043,exclude,no_water_matrix,exclude,no_water_matrix: betel leaf only,exclude
+pmid:36609971,search,T0044,exclude,not_india,exclude,not_india: samples from Pakistan,exclude
+pmid:36501242,search,T0045,exclude,no_water_matrix,exclude,no_water_matrix: okra and chilli only,exclude
+pmid:36460110,search,T0046,include,OCPs in surface and groundwater West Bengal,include,,full_text
+pmid:35944685,search,T0047,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:35917068,search,T0048,include,pesticides among POPs in Ganga,include,,full_text
+pmid:35782814,search,T0049,exclude,no_water_matrix,exclude,no_water_matrix: clinical case series without water samples,exclude
+pmid:35672610,search,T0050,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:35609655,search,T0051,include,HCH isomers isolated from water samples in Odisha; check full text,include,lab zebrafish toxicity of HCH isomers from field soil and water; water measurement unclear,full_text
+pmid:35290586,search,T0052,include,pesticides in Gomti river real samples,include,,full_text
+pmid:35273628,search,T0053,exclude,review: review of rice-wheat cropping system in north-western India,exclude,review: review of rice-wheat cropping system in NW India,chase
+pmid:35151754,search,T0054,include,agricultural chemicals in groundwater and surface water Yamuna,include,,full_text
+pmid:34796443,search,T0055,include,correction notice for T0056; no abstract,exclude,"review: erratum to T0056, no new measurements",full_text
+pmid:34661836,search,T0056,include,,include,,full_text
+pmid:34472029,search,T0057,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:34273825,search,T0058,exclude,review: global systematic review and meta-analysis of POPs in water,exclude,review: global systematic review and meta-analysis of POPs in water,chase
+pmid:33877372,search,T0059,include,neonicotinoids in water Cauvery delta,include,,full_text
+pmid:33690007,search,T0060,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:33665550,search,T0061,exclude,review: systematic review of organic contaminants in Ganga basin,exclude,review: systematic literature review of organic pollutants in Ganga basin,chase
+pmid:33647625,search,T0062,include,suspect screening including India surface water and pesticides,include,,full_text
+pmid:33621901,search,T0063,include,,include,,full_text
+pmid:33388674,search,T0064,include,,include,,full_text
+pmid:33038633,search,T0065,include,,include,,full_text
+pmid:32593818,search,T0066,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:32409992,search,T0067,include,,include,insecticides identified in water by non-target analysis,full_text
+pmid:32167062,search,T0068,exclude,no_water_matrix,exclude,no_pesticide_measured,exclude
+pmid:32062276,search,T0069,include,,include,,full_text
+pmid:31828711,search,T0070,exclude,no_water_matrix,exclude,no_water_matrix,exclude
+pmid:31545539,search,T0071,exclude,review: review of organic micropollutants in Indian groundwater,exclude,review: review of organic micropollutants in Indian groundwater,chase
+pmid:31544100,search,T0072,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:31382184,search,T0073,include,,include,,full_text
+pmid:31340424,search,T0074,include,,include,,full_text
+pmid:31044329,search,T0075,exclude,not_india,exclude,not_india,exclude
+pmid:30905039,search,T0076,exclude,not_india,exclude,not_india,exclude
+pmid:30849587,search,T0077,exclude,review: overview of HCH and lindane contaminated sites,exclude,review: review of HCH and lindane contaminated sites,chase
+pmid:30639811,search,T0078,exclude,no_water_matrix,exclude,no_water_matrix,exclude
+pmid:30109197,search,T0079,include,,include,,full_text
+pmid:29949845,search,T0080,include,,include,,full_text
+pmid:29783191,search,T0081,exclude,review: review of Ganga water pollution,exclude,review: review of Ganga water pollution,chase
+pmid:29751247,search,T0082,include,,include,,full_text
+pmid:29676565,search,T0083,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:29372658,search,T0084,exclude,no_field_samples,exclude,no_field_samples,exclude
+pmid:28695304,search,T0085,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:27797216,search,T0086,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:27503054,search,T0087,include,,include,,full_text
+pmid:28330116,search,T0088,exclude,no_water_matrix,exclude,no_field_samples,exclude
+pmid:26312740,search,T0089,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:25910721,search,T0090,include,unsure: modelling of lindane transport; may use measured data,exclude,modelling_only,full_text
+pmid:25638058,search,T0091,exclude,review: review of pesticide residues in water in India,exclude,review: review of pesticide residues in Indian water,chase
+pmid:25577693,search,T0092,exclude,no_water_matrix,exclude,no_water_matrix,exclude
+pmid:25297711,search,T0093,exclude,modelling_only,exclude,no_pesticide_measured,exclude
+pmid:26563078,search,T0094,exclude,no_pesticide_measured,exclude,no_pesticide_measured,exclude
+pmid:24875347,search,T0095,exclude,no_water_matrix,exclude,no_water_matrix,exclude
+pmid:26563062,search,T0096,include,,include,,full_text
+pmid:24659603,search,T0097,include,OCPs in Ganga and Brahmaputra surface water,include,,full_text
+pmid:24617105,search,T0098,exclude,not_india: River Ravi Pakistan,exclude,not_india,exclude
+pmid:24277434,search,T0099,exclude,no_pesticide_measured: heavy metals only,exclude,no_pesticide_measured,exclude
+pmid:24086836,search,T0100,exclude,no_field_samples: rabbit nitrate feeding experiment,exclude,no_field_samples,exclude
+pmid:22382205,search,T0101,exclude,no_field_samples: mosquito larvicidal bioassay,exclude,no_water_matrix,exclude
+pmid:22002178,search,T0102,exclude,no_field_samples: laboratory soil column leaching,exclude,no_field_samples,exclude
+pmid:21800068,search,T0103,include,OCPs in Tamiraparani river water 2008-2009,include,,full_text
+pmid:21755428,search,T0104,exclude,no_water_matrix: soil mutagenicity only,exclude,no_water_matrix,exclude
+pmid:21748350,search,T0105,exclude,no_field_samples: mosquito larvicidal bioassay,exclude,no_water_matrix,exclude
+pmid:21409364,search,T0106,include,OCPs in rural drinking water Haryana,include,,full_text
+pmid:21409358,search,T0107,include,OCPs in piped and groundwater Lucknow,include,,full_text
+pmid:20967504,search,T0108,include,HCH in groundwater and river water near lindane plant,include,,full_text
+pmid:20584817,search,T0109,exclude,no_pesticide_measured: bacterial taxonomy,exclude,no_water_matrix,exclude
+pmid:20139496,search,T0110,exclude,review: review of toxic neuropathies in India,exclude,review: narrative review of toxic neuropathies,chase
+pmid:20120480,search,T0111,include,OCPs in Kuano river water 2004-2006,include,,full_text
+pmid:20120453,search,T0112,exclude,review: review of adsorbents for drinking water purification,exclude,review: review of adsorbents for drinking water purification,chase
+pmid:19731685,search,T0113,exclude,no_pesticide_measured: nitrate in groundwater,exclude,no_pesticide_measured,exclude
+pmid:21117431,search,T0114,include,OCPs in irrigation well water Jaipur,include,,full_text
+pmid:19452444,search,T0115,exclude,no_field_samples: laboratory soil column leaching,exclude,no_field_samples,exclude
+pmid:19195681,search,T0116,exclude,no_pesticide_measured: nitrate and fluoride only,exclude,no_pesticide_measured,exclude
+pmid:18982996,search,T0117,exclude,review: review of arsenic pollution sources,exclude,review: review of arsenic pollution sources,chase
+pmid:18548324,search,T0118,exclude,no_field_samples: laboratory soil column leaching,exclude,no_field_samples,exclude
+pmid:18484187,search,T0119,exclude,no_pesticide_measured: fluoride and nitrate only,exclude,no_pesticide_measured,exclude
+pmid:18472552,search,T0120,include,OCPs in Pondicherry surface and groundwater,include,,full_text
+pmid:18288582,search,T0121,include,OCPs in Gomti river water and sediment,include,,full_text
+pmid:18094912,search,T0122,exclude,not_india: South Florida,exclude,not_india,exclude
+pmid:17765971,search,T0123,exclude,not_india: Pakistan review,exclude,not_india,exclude
+pmid:17713205,search,T0124,exclude,not_india: Florida citrus runoff,exclude,not_india,exclude
+pmid:17562212,search,T0125,exclude,no_water_matrix: rice and soil residues only,exclude,no_water_matrix,exclude
+pmid:17530432,search,T0126,include,OCPs in Delhi treated drinking water 2000-2005,include,,full_text
+pmid:17406996,search,T0127,include,insecticides in tube well water Haryana 2002-2003,include,,full_text
+pmid:17365315,search,T0128,exclude,no_pesticide_measured: arsenic adsorption study,exclude,no_field_samples,exclude
+pmid:17016752,search,T0129,include,OCPs in groundwater Thiruvallur,include,,full_text
+pmid:16957856,search,T0130,include,OCPs in soil and surface water Unnao,include,,full_text
+pmid:16705819,search,T0131,exclude,not_india: Bangladesh arsenic assessment,exclude,not_india,exclude
+pmid:16649621,search,T0132,include,water quality assessment; parameters unclear so kept for full text,include,,full_text
+pmid:16418908,search,T0133,exclude,before_2000: groundwater sampled 1998-1999 only,exclude,before_2000,exclude
+pmid:16183122,search,T0134,include,,include,,full_text
+pmid:15922807,search,T0135,include,,include,,full_text
+pmid:15768514,search,T0136,include,no abstract,include,,full_text
+pmid:15607785,search,T0137,include,,include,,full_text
+pmid:15473547,search,T0138,include,,include,,full_text
+pmid:15031006,search,T0139,exclude,not_india: Pakistan,exclude,not_india,exclude
+pmid:12896856,search,T0140,exclude,review: commentary on environmental threats to children's health in Southeast Asia and Western Pacific,exclude,review: review of environmental threats to children's health in Southeast Asia and Western Pacific,chase
+pmid:12477001,search,T0141,exclude,no_water_matrix: laboratory soil persistence and leaching,exclude,no_water_matrix: laboratory soil persistence and column leaching study; leachate is not a drinking water or source,exclude
+pmid:12403267,search,T0142,exclude,no_water_matrix: laboratory soil adsorption and persistence,exclude,no_water_matrix: laboratory soil adsorption and leaching study; leachate is not a drinking water or source,exclude
+pmid:12108591,search,T0143,include,,include,,full_text
+pmid:12053256,search,T0144,include,no abstract,include,,full_text
+pmid:11574106,search,T0145,exclude,no_water_matrix: case-control risk factors in patients,exclude,no_water_matrix: human case-control study with no water measurements,exclude
+pmid:11548308,search,T0146,exclude,not_india: Kazakhstan malaria,exclude,not_india,exclude
+pmid:11534957,search,T0147,exclude,no_field_samples: spiked canal water laboratory study,exclude,no_field_samples: laboratory study with canal water spiked with triazophos,exclude
+pmid:11344043,search,T0148,exclude,review: review of genetic toxicology of arsenic,exclude,review: genetic toxicology review of arsenic,chase
+pmid:11330456,search,T0149,exclude,no_water_matrix: bile and blood samples only,exclude,no_water_matrix: biliary pesticide levels in patients; no water measured,exclude
+pmid:43068841,search,T0150,exclude,review: review of organochlorine and organophosphate pesticide exposure and female reproductive disorder,exclude,review: review of organochlorine and organophosphate pesticide exposure and female reproductive disorders,chase
+pmid:43113912,search,T0151,exclude,not_india: Brazil,exclude,not_india,exclude
+pmid:41969540,search,T0152,exclude,review: systematic review of water pollution and childhood leukaemia,exclude,review: systematic review of water pollution and childhood leukaemia,chase
+pmid:43029286,search,T0153,exclude,not_india: European canal,exclude,no_pesticide_measured: microplastics and plastic additives only; no pesticides reported,exclude
+pmid:42117850,search,T0154,exclude,not_india: Kazakhstan soil,exclude,not_india,exclude
+pmid:42196987,search,T0155,exclude,review: review of toxic metals in human milk,exclude,review: review of heavy metals in human milk,chase
+pmid:42173998,search,T0156,exclude,no_pesticide_measured: microplastics only,exclude,no_pesticide_measured: microplastics and metals only in lake water,exclude
+pmid:41893498,search,T0157,exclude,not_india: China,exclude,not_india,exclude
+pmid:39026035,search,T0158,exclude,modelling_only: groundwater contaminant modelling for TDS nitrate fluoride,exclude,modelling_only: predicted groundwater TDS nitrate and fluoride concentrations; no pesticides,exclude
+pmid:37809706,search,T0159,exclude,not_india: Nigeria,exclude,not_india,exclude
+pmid:39771074,search,T0160,exclude,not_india: China,exclude,not_india,exclude
+pmid:37188938,search,T0161,exclude,not_india: Mexico,exclude,not_india,exclude
+pmid:40104587,search,T0162,include,India river water emerging contaminants by LC-HRMS; pesticides unclear,include,,full_text
+doi:10.21203/rs.3.rs-11153114/v1,search,T0163,exclude,no_pesticide_measured: trace elements only,exclude,no_pesticide_measured: trace elements only (ICP-MS) in soil drinking water greens and rice,exclude
+pmid:42567985,search,T0164,exclude,not_india: Brazil,exclude,not_india,exclude
+pmid:41028445,search,T0165,exclude,no_pesticide_measured: heavy metals and zooplankton only,exclude,no_pesticide_measured,exclude
+pmid:41840653,search,T0166,exclude,review: systematic review of kerosene and jet fuel health effects,exclude,review: systematic review of human health effects of kerosene-based jet fuels,chase
+pmid:42653872,search,T0167,exclude,review: scoping review of micro- and nanoplastics,exclude,review: scoping review of micro- and nanoplastics in the environment,chase
+pmid:42627598,search,T0168,exclude,review: next-generation remediation materials,exclude,review: review of next-generation materials for environmental remediation,chase
+pmid:42449897,search,T0169,exclude,review: narrative review of endocrine disruptors and gynecological cancers,exclude,review: narrative review of endocrine disruptors and gynecological malignancies,chase
+pmid:42365554,search,T0170,exclude,no_water_matrix: soil and microcosm chlorpyrifos remediation (spiked),exclude,no_water_matrix,exclude
+pmid:41562760,search,T0171,exclude,review: environmental xenobiotics and cancer,exclude,review: review of environmental xenobiotics and cancer,chase
+doi:10.21203/rs.3.rs-11345910/v1,search,T0172,exclude,review: AI and mechanistic models for pesticide fate and transport,exclude,review: review of mechanistic and AI models for pesticide fate in soil and water,chase
+doi:10.20944/preprints202606.1684.v1,search,T0173,exclude,review: metal organic frameworks for wastewater treatment,exclude,review: review of metal-organic frameworks for wastewater treatment,chase
+pmid:42665786,search,T0174,exclude,review: fibrous microplastic pollution,exclude,review: systematic review and bibliometric analysis of fibrous microplastics,chase
+pmid:40156724,search,T0175,exclude,no_water_matrix: soil elemental analysis Punjab,exclude,no_water_matrix,exclude
+pmid:42168352,search,T0176,exclude,no_field_samples: laboratory char adsorbent for nitrate,exclude,no_pesticide_measured,exclude
+pmid:41315366,search,T0177,exclude,no_water_matrix: fish DNA barcoding,exclude,no_water_matrix,exclude
+pmid:41953278,search,T0178,exclude,review: systematic review of antifungals in the environment and PNECs,exclude,review: systematic review of antifungals in wastewater and PNEC derivation,chase
+pmid:40241953,search,T0179,exclude,not_india: Africa food DDT review,exclude,review: systematic review and meta-analysis of DDT metabolites in African food,chase
+pmid:41333134,search,T0180,exclude,review: review of microplastic pollution in Himalayan lakes,exclude,review: review of microplastics in Himalayan lakes,chase
+pmid:30158973,search,T0181,exclude,not_india: milk in Egypt,exclude,not_india,exclude
+pmid:39853028,search,T0182,exclude,no_water_matrix: soil atrazine degradation experiment,exclude,no_water_matrix,exclude
+pmid:34555072,search,T0183,exclude,not_india: Ethiopian serum study,exclude,not_india,exclude
+pmid:42797709,search,T0184,exclude,review: systematic review and meta-analysis of contaminants and osteoporosis,exclude,review: systematic review and meta-analysis of environmental contaminants and osteoporosis,chase
+pmid:40346423,search,T0185,exclude,not_india: Egyptian watercourses,exclude,not_india,exclude
+doi:10.21203/rs.3.rs-620759/v1,search,T0186,include,pesticides in river pond and tube well water in eastern India,include,,full_text
+pmid:42395773,search,T0187,exclude,no_field_samples: laboratory plasma treatment of chromium,exclude,no_pesticide_measured,exclude
+pmid:40849536,search,T0188,exclude,not_india: Iran river phthalates,exclude,not_india,exclude
+pmid:43094727,search,T0189,exclude,not_india: Saudi Arabia nematode biocontrol,exclude,not_india,exclude
+pmid:36498365,search,T0190,exclude,no_field_samples: laboratory arsenic sorption,exclude,no_pesticide_measured,exclude
+pmid:41103612,search,T0191,exclude,not_india: Bangladesh river microplastics,exclude,not_india,exclude
+pmid:41710533,search,T0192,exclude,review: systematic review of petroleum compound exposure and childhood leukemia,exclude,review: systematic review of petroleum compound exposure and childhood leukemia,chase
+pmid:36138113,search,T0193,exclude,no_water_matrix: sediments only and metals,exclude,no_water_matrix,exclude
+doi:10.21203/rs.3.rs-1728037/v1,search,T0194,exclude,no_water_matrix: fish tissue only,exclude,no_water_matrix,exclude
+pmid:40557127,search,T0195,exclude,no_water_matrix: rice tissue Raman study of metals,exclude,no_water_matrix,exclude
+pmid:43087161,search,T0196,exclude,no_field_samples: laboratory adsorption of diclofenac,exclude,no_field_samples,exclude
+pmid:41463684,search,T0197,exclude,review: narrative review of tetracyclines,exclude,review: narrative review of tetracyclines in the modern era,chase
+doi:10.21203/rs.3.rs-2509299/v1,search,T0198,exclude,modelling_only: dissolved oxygen prediction model,exclude,no_pesticide_measured,exclude
+pmid:40734939,search,T0199,exclude,no_field_samples: laboratory photocatalyst degradation,exclude,no_field_samples,exclude
+pmid:43061117,search,T0200,exclude,no_field_samples: laboratory dye adsorption,exclude,no_field_samples,exclude
+pmid:36756521,search,T0201,exclude,no_field_samples: electrochemical sensor method development,exclude,no_field_samples,exclude
+pmid:42043133,search,T0202,exclude,not_india: Thessaloniki Greece indoor dust,exclude,not_india,exclude
+pmid:37664201,search,T0203,exclude,no_field_samples: chemosensor development for metal ions,exclude,no_field_samples,exclude
+pmid:40076225,search,T0204,exclude,review: review of analytical methods for phosphorus,exclude,review: review of phosphorus analytical methods for environmental samples,chase
+pmid:38794044,search,T0205,exclude,review: review of wireless sensing of pesticides in water,exclude,review: review of pesticide detection methods and wireless sensing in water,chase
+pmid:42386794,search,T0206,exclude,not_india: Gorai River Bangladesh sediments,exclude,not_india,exclude
+pmid:41290864,search,T0207,exclude,no_field_samples: laboratory bioassay of essential oil nanoemulsion,exclude,no_field_samples,exclude
+pmid:36355933,search,T0208,exclude,no_water_matrix: waterbird and prey tissue metals,exclude,no_pesticide_measured,exclude
+pmid:42797736,search,T0209,exclude,review: scoping review of exposome biomarkers in neurotoxicity,exclude,review: scoping review of exposome biomarkers in environmental neurotoxicity,chase
+pmid:35538333,search,T0210,exclude,not_india: Australian urban soils,exclude,not_india,exclude
+pmid:34648156,search,T0211,exclude,review: review of microplastics in the Indian environment,exclude,review: review of microplastics in Indian environment,chase
+pmid:41545393,search,T0212,exclude,no_field_samples: laboratory carbofuran bioremediation,exclude,no_field_samples,exclude
+pmid:39511017,search,T0213,exclude,not_india: Polish soils adsorption study,exclude,not_india,exclude
+pmid:42131256,search,T0214,exclude,no_field_samples: laboratory sand column sorption,exclude,no_field_samples,exclude
+pmid:41057400,search,T0215,exclude,not_india: Khushab Pakistan cadmium,exclude,not_india,exclude
+pmid:40823219,search,T0216,exclude,not_india: Chongqing China soil-crop metals,exclude,not_india,exclude
+pmid:41507271,search,T0217,exclude,no_water_matrix: soil carbon and microbiology,exclude,no_water_matrix,exclude
+pmid:41318635,search,T0218,exclude,no_field_samples: rat experiment with arsenic and ZnO nanoparticles,exclude,no_water_matrix,exclude
+pmid:36981898,search,T0219,exclude,no_pesticide_measured: arsenic in irrigation water rice and hair only,exclude,no_pesticide_measured,exclude
+pmid:38549581,search,T0220,exclude,not_india: Egyptian milk and cheese,exclude,not_india,exclude
+pmid:41469425,search,T0221,exclude,no_water_matrix: rice nitrogen field experiment,exclude,no_water_matrix,exclude
+doi:10.21203/rs.3.rs-4615510/v1,search,T0222,exclude,no_pesticide_measured: groundwater measured for metal ions only,exclude,no_pesticide_measured,exclude
+pmid:42232528,search,T0223,exclude,review: review of silver nanoparticle environmental applications,exclude,review: review of silver nanoparticle environmental applications,chase
+pmid:40863952,search,T0224,exclude,not_india: Hainan China rice fields,exclude,not_india: heavy metals in waterbird eggs and feathers from Hainan China; no pesticide,exclude
+pmid:39347409,search,T0225,exclude,no_water_matrix: pymetrozine detection in vegetable samples,exclude,no_water_matrix: pymetrozine in vegetable samples only,exclude
+pmid:41692857,search,T0226,exclude,no_field_samples: bacterial strain genomics and lab degradation,exclude,no_field_samples: laboratory bacterial strain genomics and heavy-metal tolerance,exclude
+pmid:33572719,search,T0227,exclude,no_water_matrix: human forensic case report,exclude,no_water_matrix: human case report of phorate ingestion (gastric contents),exclude
+pmid:33312671,search,T0228,exclude,review: dose-response meta-analysis of arsenic in drinking water and IQ,exclude,review: dose-response meta-analysis of arsenic in drinking water and intelligence quotient,chase
+pmid:39869147,search,T0229,exclude,not_india: Nigeria quarry soils,exclude,not_india: soil quarry sites in Nigeria,exclude
+pmid:37391457,search,T0230,exclude,no_water_matrix: topsoil heavy metals only,exclude,no_water_matrix: topsoil around drilling sites Andhra Pradesh (soil only; metals not pesticides),exclude
+pmid:33767189,search,T0231,exclude,no_pesticide_measured: xylem filter microbes only,exclude,no_pesticide_measured: water filtration by xylem; microbes only,exclude
+pmid:40866480,search,T0232,exclude,not_india: Jiangmen China soil,exclude,not_india: soil heavy metals Jiangmen China,exclude
+pmid:41868514,search,T0233,exclude,not_india: Turkiye moss and soil radionuclides,exclude,no_water_matrix: radionuclides in soil and moss Turkiye,exclude
+pmid:33279026,search,T0234,exclude,no_field_samples: lab sorbent study on AMPA in soil and corn,exclude,no_field_samples: laboratory and soil microcosm AMPA sorption with GM corn; no water sampling,exclude
+pmid:38483701,search,T0235,exclude,no_field_samples: lab sorption of herbicides in soils,exclude,no_water_matrix: herbicide sorption and fate in laboratory soils,exclude
+pmid:40001969,search,T0236,exclude,not_india: Jingpo Lake China microplastics,exclude,not_india: microplastics in Jingpo Lake China; no pesticide,exclude
+pmid:34603916,search,T0237,exclude,no_field_samples: laboratory microcosm degradation of chlorpyrifos,exclude,no_field_samples: laboratory soil microcosm chlorpyrifos degradation,exclude
+pmid:28384970,search,T0238,exclude,no_pesticide_measured: fluoride only,exclude,no_pesticide_measured: fluoride in soil grain and water Jalgaon India,exclude
+pmid:42323742,search,T0239,exclude,review: review of graphene cellulose sensing devices,exclude,review: review of graphene-cellulose sensing devices,chase
+pmid:31886021,search,T0240,exclude,not_india: Ethiopia fluoride removal,exclude,not_india: fluoride removal adsorbent tested on Ethiopian groundwater,exclude
+pmid:32162775,search,T0241,exclude,not_india: Tanzania defluoridator,exclude,not_india: defluoridator prototype in Tanzania; fluoride only,exclude
+pmid:30555889,search,T0242,exclude,not_india: review of karst aquifers Puerto Rico,exclude,review: review of karst groundwater quality and remediation,chase
+pmid:37498651,search,T0243,exclude,review: review of microbial engineering for wastewater treatment,exclude,review: review of microbial engineering for wastewater treatment,chase
+pmid:36518423,search,T0244,exclude,no_pesticide_measured: heavy metals only,exclude,no_pesticide_measured: heavy metals in irrigation water soil and crops northern India,exclude
+pmid:40188163,search,T0245,exclude,no_pesticide_measured: river dissolved chemistry weathering,exclude,no_pesticide_measured: dissolved solutes and weathering in Western Ghats rivers,exclude
+pmid:40520524,search,T0246,exclude,not_india: Ethiopia heavy metals,exclude,not_india: heavy metals in water soil and vegetables Ethiopia,exclude
+pmid:42683444,search,T0247,exclude,review: review of photoelectrocatalytic treatment of pharmaceutical wastewater,exclude,review: review of hybrid photoelectrocatalytic advanced oxidation for pharmaceutical wastewater,chase
+pmid:32920409,search,T0248,exclude,not_india: Kinshasa DR Congo,exclude,not_india: persistent organic pollutants in water soil and vegetables Kinshasa DRC,exclude
+pmid:41342042,search,T0249,exclude,no_pesticide_measured: desalination filter lab study,exclude,no_pesticide_measured: graphene-MXene seawater pretreatment filters; salinity only,exclude
+pmid:41064896,search,T0250,exclude,no_pesticide_measured: metal ion sensor,exclude,no_pesticide_measured: silver nanoparticle metal-ion sensor; no pesticide,exclude
+pmid:35018167,search,T0251,exclude,review: review of invasive plants as biosorbents,exclude,review: review of invasive plants as biosorbents,chase
+pmid:41902293,search,T0252,exclude,review: systematic review of wastewater surveillance for livestock viruses,exclude,review: systematic review of livestock wastewater surveillance for viruses,chase
+pmid:39416814,search,T0253,exclude,no_pesticide_measured: Cu and Fe sensor,exclude,no_pesticide_measured: fluorescent sensor for copper and iron ions,exclude
+pmid:41969375,search,T0254,exclude,review: review of lignin-based carbon materials,exclude,review: review of lignin-based carbon materials for pollutant removal,chase
+pmid:40927482,search,T0255,exclude,no_pesticide_measured: methylene blue adsorbent,exclude,no_field_samples: laboratory methylene blue dye adsorption,exclude
+pmid:39854360,search,T0256,exclude,not_india: Punjnad headworks Pakistan fish metals,exclude,no_water_matrix: trace elements in fish organs from Punjnad headworks; fish only,exclude
+pmid:39852095,search,T0257,exclude,review: biosensing techniques for micro- and nanoplastics,exclude,review: review of biosensing methods for micro- and nanoplastics,chase
+pmid:31227917,search,T0258,exclude,not_india,exclude,not_india: river metal study in Ethiopia,exclude
+doi:10.21203/rs.3.rs-3407002/v1,search,T0259,exclude,no_field_samples,exclude,no_field_samples: zineb spectrophotometric method validation on spiked samples,exclude
+pmid:34070523,search,T0260,exclude,no_field_samples,exclude,no_field_samples: laboratory adsorption of pharmaceuticals onto pigeon pea husk,exclude
+pmid:38668493,search,T0261,exclude,review: systematic scoping review of comet assay in human biomonitoring,exclude,review: PRISMA-ScR scoping review of the comet assay in biomonitoring,chase
+pmid:33426336,search,T0262,exclude,not_india,exclude,not_india: vegetables and irrigation water study in Ghana,exclude
+pmid:36969097,search,T0263,exclude,review: Minderoo-Monaco Commission on plastics and human health,exclude,review: Minderoo-Monaco Commission report on plastics and human health (commentary),chase
+pmid:38926816,search,T0264,exclude,review: systematic review of heat stress in outdoor workers,exclude,review: systematic literature review of heat stress in outdoor workers,chase
+pmid:34504393,search,T0265,exclude,review: micro- and nanoplastics identification and removal methods,exclude,review: review of micro- and nanoplastic identification and removal methods,chase
+pmid:37822755,search,T0266,exclude,no_water_matrix,exclude,no_water_matrix: insecticide-treated nets and malaria in Thar Desert villages (no water sampled),exclude
+pmid:40371017,search,T0267,exclude,review: molecularly imprinted polymer paper-based devices,exclude,review: review of molecularly imprinted paper-based devices,chase
+pmid:38202484,search,T0268,exclude,no_water_matrix,exclude,no_water_matrix: silver nanoparticle distribution in rats,exclude
+pmid:42682649,search,T0269,exclude,review: meta-analysis of invasive plant essential oils,exclude,review: systematic review and meta-analysis of invasive plant essential oils,chase
+pmid:34719434,search,T0270,exclude,review: Parkinson's disease prevention agenda (commentary),exclude,review: Parkinson's disease environmental prevention agenda (commentary),chase
+pmid:39220594,search,T0271,exclude,review: bioelectrochemical biosensors for water quality,exclude,review: overview of bioelectrochemical biosensors with no new measurements,chase
+pmid:31336632,search,T0272,exclude,no_water_matrix,exclude,no_water_matrix: PAHs in treatment plant sludge only,exclude
+pmid:39157372,search,T0273,exclude,review: IoT and AI in vertical farming,exclude,review: review of IoT and AI in vertical farming,chase
+pmid:41907747,search,T0274,exclude,no_water_matrix,exclude,no_water_matrix: ZnO nanoparticle and biochar pot experiment in saline soil,exclude
+pmid:36648838,search,T0275,exclude,no_water_matrix,exclude,no_water_matrix: spinetoram residues in soybean cotton and soil,exclude
+pmid:33025617,search,T0276,exclude,not_india,exclude,not_india: sediment and fecal bacteria in a Georgia USA watershed,exclude
+pmid:32206502,search,T0277,exclude,review: nanotechnology in agriculture,exclude,review: review of nanotechnology in plant health and agriculture,chase
+pmid:40874155,search,T0278,exclude,no_field_samples,exclude,no_pesticide_measured: Cd and Pb adsorption onto a biochar composite,exclude
+pmid:40365086,search,T0279,exclude,no_water_matrix,exclude,no_water_matrix: pharmaceutical effects on carp tissues,exclude
+pmid:40137554,search,T0280,exclude,review: global review of mesoplastics,exclude,review: review of mesoplastic contamination status and analytical methods,chase
+pmid:40475907,search,T0281,exclude,no_water_matrix,exclude,no_water_matrix: maize grain and plant samples only,exclude
+pmid:34835492,search,T0282,exclude,no_field_samples,exclude,no_pesticide_measured: pathogens only in tap water,exclude
+pmid:39954352,search,T0283,exclude,review: systematic review and meta-analysis of urinary phthalate biomonitoring,exclude,no_water_matrix: human urine biomonitoring only,chase
+pmid:34900271,search,T0284,exclude,no_field_samples,exclude,no_pesticide_measured: arsenic removal only,exclude
+pmid:38434320,search,T0285,exclude,no_water_matrix,exclude,no_water_matrix: soil and crop samples only,exclude
+pmid:40641879,search,T0286,exclude,no_water_matrix,exclude,no_water_matrix: soil aggregates and pakchoi only,exclude
+pmid:41526785,search,T0287,exclude,not_india,exclude,not_india: Lake Anna Virginia USA,exclude
+pmid:23130650,search,T0288,exclude,not_india,exclude,not_india: Cameron Highlands Malaysia,exclude
+pmid:41180880,search,T0289,exclude,not_india,exclude,no_pesticide_measured: metal ions only,exclude
+pmid:39530024,search,T0290,exclude,no_field_samples,exclude,no_pesticide_measured: metal ions and 4-nitrophenol only,exclude
+pmid:35140281,search,T0291,exclude,no_field_samples,exclude,no_field_samples: laboratory Allium bioassay only,exclude
+pmid:37360561,search,T0292,exclude,review: bibliometric analysis of microplastics research,exclude,review: bibliometric review of microplastics research,chase
+pmid:24711991,search,T0293,exclude,not_india,exclude,not_india: eggplant samples from Dhaka Bangladesh,exclude
+pmid:34336793,search,T0294,exclude,no_field_samples,exclude,no_pesticide_measured: erythromycin antibiotic only,exclude
+pmid:37856511,search,T0295,exclude,not_india,exclude,not_india: Puget Sound lakes Washington USA,exclude
+pmid:34537943,search,T0296,exclude,no_pesticide_measured,exclude,no_pesticide_measured: water quality and heavy metals only,exclude
+pmid:33976253,search,T0297,exclude,no_field_samples,exclude,no_field_samples: laboratory batch biosorption only,exclude
+pmid:35521583,search,T0298,exclude,no_field_samples,exclude,no_field_samples: laboratory adsorption experiments only,exclude
+pmid:35991606,search,T0299,exclude,no_field_samples,exclude,no_pesticide_measured: p-nitrophenol sensor only,exclude
+pmid:32530915,search,T0300,exclude,review: systematic review of pyriproxyfen in Aedes control,exclude,review: systematic review of pyriproxyfen for Aedes control,chase
+pmid:40255478,search,T0301,exclude,review: review of SERS substrates and sensing,exclude,review: review of SERS substrates for sensing,chase
+pmid:35103051,search,T0302,exclude,review: review of micro/nano-plastics,exclude,review: review of micro and nanoplastics,chase
+pmid:35669809,search,T0303,exclude,no_water_matrix,exclude,no_water_matrix: soil samples only,exclude
+pmid:36211057,search,T0304,include,method paper; country unclear and spiking not certain,include,,full_text
+pmid:34923615,search,T0305,exclude,not_india,exclude,not_india: Hashilan wetland Iran,exclude
+pmid:37888660,search,T0306,exclude,not_india,exclude,not_india: raw cow milk in Peru,exclude
+pmid:36149869,search,T0307,exclude,not_india,exclude,not_india: Salish Sea seaweed US and Canada,exclude
+doi:10.20944/preprints201801.0126.v1,search,T0308,exclude,no_pesticide_measured,exclude,no_pesticide_measured: groundwater physico-chemical parameters only,exclude
+pmid:37533827,search,T0309,exclude,no_water_matrix,exclude,no_water_matrix: crayfish feed and gut microbiota only,exclude
+pmid:36551029,search,T0310,exclude,review: review of metallic dendrite biosensors,exclude,review: review of nanodendrite biosensors,chase
+pmid:35746030,search,T0311,exclude,not_india: Vietnam microplastics and PAHs,exclude,not_india,exclude
+pmid:39796419,search,T0312,exclude,review: scoping review of cultured meat production and hazards,exclude,review: scoping review of cultured meat production hazards and regulation,chase
+pmid:38774477,search,T0313,exclude,not_india: Ethiopia wastewater,exclude,not_india,exclude
+pmid:31457274,search,T0314,exclude,no_field_samples: material synthesis with laboratory solutions,exclude,no_pesticide_measured,exclude
+pmid:27250820,search,T0315,exclude,not_india: cold temperate agro-system soil and sediment cadmium,exclude,no_water_matrix,exclude
+pmid:35125975,search,T0316,exclude,no_field_samples: laboratory adsorption of Cr(VI),exclude,no_field_samples,exclude
+pmid:34334104,search,T0317,exclude,review: review of electrochemical industrial wastewater technologies,exclude,review: review of electrochemical technologies for industrial wastewater resource recovery,chase
+pmid:36287848,search,T0318,exclude,not_india: China agricultural soils,exclude,not_india,exclude
+pmid:35621561,search,T0319,exclude,review: review of hydrogel adsorbents for heavy metals,exclude,review: review of hydrogel adsorbents for heavy metal removal from wastewater,chase
+pmid:36582703,search,T0320,exclude,review: review of microbial fuel cells,exclude,review: review of microbial fuel cells using wastewater substrates,chase
+pmid:31263187,search,T0321,exclude,no_water_matrix: lentil arsenic uptake in soil and plants,exclude,no_water_matrix,exclude
+pmid:35531022,search,T0322,exclude,no_field_samples: laboratory carbofuran biochar sorption,exclude,no_field_samples,exclude
+pmid:31095573,search,T0323,exclude,no_water_matrix: lentil arsenic and mycorrhiza,exclude,no_water_matrix,exclude
+pmid:32288249,search,T0324,exclude,review: review of water contaminant monitoring technologies,exclude,review: review of water quality monitoring technologies,chase
+pmid:34803553,search,T0325,exclude,review: review of lab-on-a-chip technologies for food safety,exclude,review: review of lab-on-a-chip technologies for food safety,chase
+pmid:34947879,search,T0326,exclude,review: review of microplastics in the food chain,exclude,review: review of microplastics in the food chain,chase
+pmid:24302716,search,T0327,exclude,no_water_matrix: atrazine degrading bacteria from soil,exclude,no_field_samples,exclude
+pmid:35666392,search,T0328,exclude,review: review of 2D materials,exclude,review: review of 2D materials applications,chase
+pmid:33436823,search,T0329,exclude,no_water_matrix: in vitro mercury exposure of goat sperm,exclude,no_water_matrix,exclude
+pmid:29020961,search,T0330,exclude,review: systematic review of hazardous waste and health,exclude,review: systematic review of hazardous waste and health impact,chase
+pmid:31668519,search,T0331,exclude,review: clinical practice guidelines for water disinfection,exclude,review: clinical practice guidelines on water disinfection,chase
+pmid:30025551,search,T0332,exclude,review: review of plastic pollution,exclude,review: review of plastic pollution and potential solutions,chase
+pmid:33751840,search,T0333,exclude,review: commentary on soil health crisis,exclude,review: commentary on the global soil health crisis,chase
+pmid:34948556,search,T0334,exclude,no_water_matrix: metals in soil and Sinapis alba plants,exclude,no_water_matrix,exclude
+pmid:37301454,search,T0335,exclude,no_water_matrix: sugarcane ash and kidney cell line,exclude,no_water_matrix,exclude
+pmid:36449447,search,T0336,exclude,review: review of sustainable wearable e-textiles,exclude,review: review of sustainable wearable e-textiles,chase
+pmid:32997670,search,T0337,exclude,no_water_matrix: laboratory soil and sediment metal remediation,exclude,no_field_samples,exclude
+pmid:30563143,search,T0338,exclude,not_india: Wuhan China soil PAHs,exclude,not_india,exclude
+pmid:30879120,search,T0339,exclude,not_india: South Africa estuary PAHs,exclude,not_india,exclude
+pmid:32201784,search,T0340,exclude,no_pesticide_measured: mercury sensor only,exclude,no_pesticide_measured,exclude
+pmid:24995308,search,T0341,exclude,no_water_matrix: heavy metals in paddy soil and plants only,exclude,no_water_matrix: paddy soil plants and grains only,exclude
+pmid:32788943,search,T0342,exclude,not_india: EFSA glycoalkaloid risk assessment,exclude,not_india: EFSA opinion on glycoalkaloids in food,exclude
+pmid:31945061,search,T0343,exclude,review: history of vector control,exclude,review: history of vector control programmes worldwide,chase
+pmid:25183943,search,T0344,exclude,no_water_matrix: dye phytoremediation in soil,exclude,no_water_matrix: dye-contaminated soil phytoremediation,exclude
+pmid:33012991,search,T0345,exclude,review: overview of molecularly imprinted polymers in sensors,exclude,review: overview of MIP commercialisation in sensors and assays,chase
+pmid:28330244,search,T0346,exclude,no_water_matrix: soil metals and bacteria,exclude,no_water_matrix: metal-contaminated soil and bacteria,exclude
+pmid:29616363,search,T0347,exclude,no_water_matrix: nanoparticle toxicity in rats,exclude,no_water_matrix: rat tissues after nanoparticle dosing,exclude
+pmid:30194341,search,T0348,exclude,no_field_samples: laboratory Pb biosorption,exclude,no_field_samples: laboratory biosorption of Pb from aqueous solutions,exclude
+pmid:37763611,search,T0349,exclude,review: polymers for detection of nitro-explosives,exclude,review: polymer-based materials for nitro-explosive detection,chase
+pmid:31457524,search,T0350,exclude,no_field_samples: chemosensor development,exclude,no_field_samples: laboratory chemosensor for picric acid,exclude
+pmid:34206669,search,T0351,exclude,review: synthetic dyes and laccases,exclude,review: history of colour and synthetic dye removal by laccases,chase
+pmid:29342877,search,T0352,exclude,not_india: tea leaves in China,exclude,not_india: China survey of tea leaves and soil,exclude
+pmid:30524766,search,T0353,exclude,not_india: Lake Rukwa Tanzania,exclude,not_india: Tanzania Lake Rukwa fish and sediment,exclude
+pmid:32874256,search,T0354,exclude,not_india: EFSA aflatoxin risk assessment,exclude,not_india: EFSA opinion on aflatoxins in food,exclude
+pmid:12571726,search,T0355,exclude,review: commentary on international environmental law and public health,exclude,review: commentary on international environmental law and public health,chase
+doi:10.1016/s0167-8809(00)00219-x,search,T0356,exclude,no_pesticide_measured: Haryana environmental overview; nitrate and phosphate only,include,possible discussion review of Haryana soil and water constraints; pesticide measurement unclear,full_text

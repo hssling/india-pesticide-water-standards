@@ -11,3 +11,11 @@ Prompts frozen at commit 2b0e5e5 (18 December 2026), before any record was retri
   900a6b7f04739918, as registered in plan v0.2.
 - Agency report register: 10 candidates; 6 CGWB reports go to full text; 4 CPCB pages served HTML, not a PDF
   (not_retrieved).
+
+## Title-and-abstract screening (Task 7), 18 December 2026
+
+- 356 records in 12 batches per pass; pass 1 sonnet (12 agents), pass 2 haiku (12 agents), run in parallel, each pass
+  blind to the other. No agent was stopped by the safety filter; no batch was re-split.
+- Agreement 98.6%, Cohen's kappa 0.948 (n = 356); 5 include/exclude disagreements, all routed to full text (DEV-4).
+- Routes: full_text 60, chase (reviews) 88, exclude 208 (not_india 65, no_water_matrix 56, no_field_samples 42,
+  no_pesticide_measured 40, modelling_only 4, before_2000 1).
