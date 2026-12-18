@@ -75,6 +75,11 @@ def assess(register: pd.DataFrame, pdf_dir, yaml_path) -> pd.DataFrame:
                 ["", "", "", "", "not_retrieved"]
             continue
         data = path.read_bytes()
+        if not data.lstrip().startswith(b"%PDF"):
+            out.loc[i, ["sha256", "pages", "text_pages", "pesticide_terms_found", "decision"]] = \
+                ["", "", "", "", "not_retrieved"]
+            out.loc[i, "note"] = (str(out.loc[i, "note"]) + " the address served a file that is not a PDF").strip()
+            continue
         pages, text_pages, digital = has_text_layer(data)
         out.loc[i, "sha256"] = hashlib.sha256(data).hexdigest()
         out.loc[i, ["pages", "text_pages"]] = [str(pages), str(text_pages)]

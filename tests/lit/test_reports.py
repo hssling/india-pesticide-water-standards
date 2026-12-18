@@ -73,3 +73,20 @@ def test_assess_decides_by_code(tmp_path):
     assert out.loc["report:metals", "decision"] == "no_pesticide_results"
     assert out.loc["report:gone", "decision"] == "not_retrieved"
     reports.validate_register(out.reset_index())
+
+
+def test_a_file_that_is_not_a_pdf_is_not_retrieved(tmp_path):
+    # an agency address that now serves a web page instead of the report (seen on cpcb.nic.in, 18 Dec 2026)
+    (tmp_path / "page.pdf").write_bytes(b"<!DOCTYPE html><html><body>moved</body></html>")
+    (tmp_path / "empty.pdf").write_bytes(b"")
+    reg = pd.DataFrame([{**_row("report:page"), "sha256": ""}, {**_row("report:empty"), "sha256": ""}])
+    out = reports.assess(reg, tmp_path, YAML).set_index("key")
+    assert out.loc["report:page", "decision"] == "not_retrieved" and "not a PDF" in out.loc["report:page", "note"]
+    assert out.loc["report:empty", "decision"] == "not_retrieved"
+
+
+def test_a_pdf_with_leading_whitespace_is_read(tmp_path):
+    words = "groundwater pesticide residues of lindane " * 10
+    (tmp_path / "lead.pdf").write_bytes(b"\r\n" + pdf([words, words]))
+    reg = pd.DataFrame([{**_row("report:lead"), "sha256": ""}])
+    assert reports.assess(reg, tmp_path, YAML).iloc[0]["decision"] == "full_text"
