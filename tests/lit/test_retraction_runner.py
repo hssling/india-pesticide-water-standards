@@ -51,3 +51,28 @@ def test_retracted_is_excluded(tmp_path, monkeypatch):
         verdict=["retracted", "not_retracted"]))
     m.run(get=None, today="2026-12-19", root=tmp_path)
     assert m.excluded_as_retracted(tmp_path) == {"pmid:1"}
+
+
+def test_records_added_later_the_same_day_are_checked(tmp_path, monkeypatch):
+    """Chased records reach full text after the day's first check: a second run that day checks only the new keys."""
+    setup(tmp_path)
+    m = runner()
+    seen = []
+
+    def check(records, get, today):
+        seen.append(sorted(r["key"] for r in records))
+        return pd.DataFrame([{"key": r["key"], "pmid": r["pmid"], "doi": r["doi"], "verdict": "not_retracted",
+                              "checked_on": today, "source": "pubmed", "signal": ""} for r in records])
+    monkeypatch.setattr(m, "check_all", check)
+    m.run(get=None, today="2026-12-19", root=tmp_path)
+    routes = pd.read_csv(tmp_path / "data/lit/screening/ta_routes.csv", dtype=str)
+    pd.concat([routes, pd.DataFrame({"key": ["pmid:4"], "set": "chase", "id": ["C1"], "route": ["full_text"]})]).to_csv(
+        tmp_path / "data/lit/screening/ta_routes.csv", index=False)
+    recs = pd.read_csv(tmp_path / "data/lit/search/records.csv", dtype=str, keep_default_na=False)
+    pd.concat([recs, pd.DataFrame({"key": ["pmid:4"], "origin": ["chase"], "pmid": ["4"], "doi": [""]})]).to_csv(
+        tmp_path / "data/lit/search/records.csv", index=False)
+    block = m.run(get=None, today="2026-12-19", root=tmp_path)
+    assert list(block["key"]) == ["pmid:4"] and seen[-1] == ["pmid:4"]
+    assert m.run(get=None, today="2026-12-19", root=tmp_path) is None
+    table = pd.read_csv(tmp_path / "data/lit/retractions.csv", dtype=str)
+    assert sorted(table["key"]) == ["pmid:1", "pmid:2", "pmid:4"]

@@ -38,9 +38,14 @@ def run(get, today, root=ROOT):
     datetime.date.fromisoformat(today)
     path = _path(root)
     existing = pd.read_csv(path, dtype=str, keep_default_na=False) if path.exists() else None
-    if existing is not None and today in set(existing["checked_on"]):
-        return None
-    block = check_all(to_check(root), get, today)[COLUMNS]
+    records = to_check(root)
+    if existing is not None:
+        done_today = set(existing.loc[existing["checked_on"] == today, "key"])
+        if done_today:  # a later run the same day checks only records that reached full text since (chasing)
+            records = [r for r in records if r["key"] not in done_today]
+            if not records:
+                return None
+    block = check_all(records, get, today)[COLUMNS]
     path.parent.mkdir(parents=True, exist_ok=True)
     out = block if existing is None else pd.concat([existing, block], ignore_index=True)
     out.to_csv(path, index=False)

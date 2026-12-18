@@ -355,3 +355,24 @@ pmid:30524766,search,T0353,exclude,not_india: Lake Rukwa Tanzania,exclude,not_in
 pmid:32874256,search,T0354,exclude,not_india: EFSA aflatoxin risk assessment,exclude,not_india: EFSA opinion on aflatoxins in food,exclude
 pmid:12571726,search,T0355,exclude,review: commentary on international environmental law and public health,exclude,review: commentary on international environmental law and public health,chase
 doi:10.1016/s0167-8809(00)00219-x,search,T0356,exclude,no_pesticide_measured: Haryana environmental overview; nitrate and phosphate only,include,possible discussion review of Haryana soil and water constraints; pesticide measurement unclear,full_text
+doi:10.4236/jwarp.2010.25050,chase,C0001,exclude,review: review of pesticide contamination of water in India,exclude,review: review of pesticide contamination of water in India,chase
+doi:10.5194/dwes-4-51-2011,chase,C0002,include,,include,,full_text
+doi:10.1016/j.chemer.2020.125601,chase,C0003,include,no abstract; vulnerability assessment may include measurements,include,,full_text
+doi:10.4081/xeno.2012.e6,chase,C0004,include,,include,,full_text
+pmid:11381322,chase,C0005,include,no abstract,include,,full_text
+doi:10.1007/s12403-014-0126-6,chase,C0006,include,no abstract,include,,full_text
+doi:10.4236/jwarp.2009.14036,chase,C0007,include,,include,,full_text
+doi:10.1080/15275922.2019.1693441,chase,C0008,include,,include,,full_text
+doi:10.2166/wpt.2020.017,chase,C0009,include,,include,,full_text
+doi:10.1080/03067319.2020.1818735,chase,C0010,include,,include,,full_text
+doi:10.13005/bbra/2893,chase,C0011,exclude,review: review of riverine pollution in India,exclude,review: review of riverine pollution in India,chase
+doi:10.29369/ijrbat.2014.02.i.0020,chase,C0012,include,,include,,full_text
+doi:10.30954/2277-9396.01.2019.5,chase,C0013,include,,include,,full_text
+doi:10.1149/10701.3845ecst,chase,C0014,include,,include,,full_text
+doi:10.1007/s13201-016-0476-2,chase,C0015,exclude,no_pesticide_measured: groundwater hydrochemistry only (ions; fluoride; arsenic),exclude,"no_pesticide_measured: groundwater measured for ions, fluoride and arsenic only",exclude
+pmid:16855898,chase,C0016,include,no abstract,include,,full_text
+pmid:24251554,chase,C0017,exclude,not_india: equatorial Indian Ocean cruise from Malaysia to south of Bay of Bengal near Sri Lanka,exclude,"not_india: cruise samples from the equatorial Indian Ocean, not Indian waters",exclude
+doi:10.1016/j.aqpro.2015.02.150,chase,C0018,include,,include,pesticides tested but not detected; MIC and DBP detected,full_text
+doi:10.12944/cwe.8.2.21,chase,C0019,include,,include,,full_text
+doi:10.1061/(asce)hz.2153-5515.0000348,chase,C0020,exclude,review: first review of emerging contaminants in Indian aquatic sources,exclude,review: first review of emerging contaminants in Indian aquatic sources,chase
+doi:10.1080/14634988.2010.530139,chase,C0021,exclude,review: overview of environment and fishery status of the River Ganges,include,may be a status review; full text to check,full_text

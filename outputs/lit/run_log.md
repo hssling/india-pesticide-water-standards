@@ -51,3 +51,10 @@ Prompts frozen at commit 2b0e5e5 (18 December 2026), before any record was retri
 - Two scans (F0040, F0044) re-read after the OCR fix; F0044's table is badly scrambled, so only unambiguous values were kept and 9 cells are unresolved.
 - Final (rounds 1+2): 47 texts read; 25 included, 588 rows (36 agreed by both readers, 552 settled by the adjudicator); excluded 21 read texts (no_pesticide_measured 7, no_sampling_year_or_place 9, no_quantitative_result 2, before_2000 1, no_water_matrix 1, not_india 1) plus the correction notice; 19 papers not obtained.
 - 30 cells unresolved (max_value 9, appraisal_sampling 7, lod_value 4, detection_frequency 4, detected 1, central_value 1) -> author check.
+
+## Reference chasing, one level (Task 10, DEV-6, DEV-9), 18 December 2026
+
+- 113 sources (25 included studies, 88 title/abstract reviews; no full-text review exclusions): 16,316 references, 375 without PMID/DOI, 14,896 new to records.csv; 21 kept by the DEV-9 concept filter (2000+, water AND India AND pesticide terms).
+- Title/abstract (C0001-C0021, sonnet + haiku): agreement 95.2%, kappa 0.877; routes full_text 16, chase 3 (reviews; not chased again, one level), exclude 2.
+- Retraction check of the 16: all not_retracted (16_retractions now checks records that reach full text later the same day).
+- Full text: 3 obtained openly (OpenAlex), 13 not obtained -> list for the author (outputs/lit/fulltext_needed_chase.csv).
