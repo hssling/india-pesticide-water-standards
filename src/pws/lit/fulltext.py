@@ -113,7 +113,8 @@ def _openalex_pdf(record, get, get_bytes, oa_dir):
 def fetch(record, get, author_dir=None, get_bytes=None, oa_dir=None):
     """(text, source): source author_pdf, epmc_oa, pmc, openalex_oa or not_obtained (text None).
 
-    Study 32 reads open sources only (plan v0.2), so `author_dir` is None in the pipeline and no author PDF is read.
+    Study 32 reads open sources first; a paper not obtained there is read from `author_dir`, the PDFs the author obtained
+    through institutional access (DEV-8), when that folder is given.
     `get_bytes` should be `pws.lit.safeget.get_bytes`, which refuses non-public addresses."""
     if author_dir is not None:
         pdf = Path(author_dir) / f"{_file_name(record['key'])}.pdf"

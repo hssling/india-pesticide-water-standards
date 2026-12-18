@@ -19,3 +19,11 @@ Prompts frozen at commit 2b0e5e5 (18 December 2026), before any record was retri
 - Agreement 98.6%, Cohen's kappa 0.948 (n = 356); 5 include/exclude disagreements, all routed to full text (DEV-4).
 - Routes: full_text 60, chase (reviews) 88, exclude 208 (not_india 65, no_water_matrix 56, no_field_samples 42,
   no_pesticide_measured 40, modelling_only 4, before_2000 1).
+
+## Retraction check and full-text retrieval, round 1 (Task 8), 18 December 2026
+
+- Retraction check (PubMed, Crossref): 60 records, none retracted.
+- Open sources: 11 of 60 papers obtained (OpenAlex OA PDF 5, PMC 4, Europe PMC OA 2) plus 6 CGWB agency reports; 49 not
+  obtained. OpenAlex: 43 of the 49 closed access, 6 open access on sites that refused the automated download.
+- DEV-8 (author's decision): the author downloads what institutional access allows into data_raw/lit/author_pdfs/, named as
+  in outputs/lit/fulltext_needed.csv; round 2 is run with --author-pdfs.

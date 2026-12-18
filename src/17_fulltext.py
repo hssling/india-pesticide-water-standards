@@ -1,11 +1,13 @@
 """Phase 2, step 17: full text for every record routed to full text, and the qualifying agency reports (plan v0.2).
 
-Run: PYTHONPATH=src C:/Python314/python.exe src/17_fulltext.py   (live: Europe PMC, PMC, OpenAlex)
-Open sources only: `pws.lit.fulltext.fetch` with no author folder (Europe PMC XML, PMC, then an open PDF listed by OpenAlex,
+Run: PYTHONPATH=src C:/Python314/python.exe src/17_fulltext.py [--author-pdfs data_raw/lit/author_pdfs]
+     (live: Europe PMC, PMC, OpenAlex)
+Open sources (Europe PMC XML, PMC, then an open PDF listed by OpenAlex,
 downloaded through `pws.lit.safeget.get_bytes`, which refuses non-public addresses). An agency report is read from its saved
 PDF (source agency_pdf). Retracted papers (`16_retractions.excluded_as_retracted`) are skipped. Writes the text to
 data_raw/lit/fulltext/<key>.txt (git-ignored) and data/lit/fulltext/status.csv (key, source, chars). A record already
-obtained in an earlier run is not fetched again. Adapted from study 27's src/06_fulltext.py at commit 5e8a479.
+obtained in an earlier run is not fetched again. DEV-8: with --author-pdfs, a paper not obtained from an open source is
+read from the PDF the author obtained through institutional access (source author_pdf). Adapted from study 27's src/06_fulltext.py at commit 5e8a479.
 """
 import importlib.util
 import re
@@ -38,7 +40,7 @@ def _retracted(root):
     return m.excluded_as_retracted(root)
 
 
-def run(root=ROOT, retracted=None, get=None, get_bytes=None):
+def run(root=ROOT, retracted=None, get=None, get_bytes=None, author_dir=None):
     if get is None:
         from pws.lit.fetch import http_get as get
     if get_bytes is None:
@@ -68,7 +70,7 @@ def run(root=ROOT, retracted=None, get=None, get_bytes=None):
             text, source = _pdf_text(root / "data_raw" / "lit" / "reports" / f"{key.removeprefix('report:')}.pdf"), "agency_pdf"
         else:
             record = {"key": key, **{c: pool.at[key, c] for c in ("pmid", "doi", "pmcid") if c in pool.columns}}
-            text, source = fetch(record, get, author_dir=None, get_bytes=get_bytes,
+            text, source = fetch(record, get, author_dir=author_dir, get_bytes=get_bytes,
                                  oa_dir=root / "data_raw" / "lit" / "fulltext" / "oa")
         if text:
             path = text_path(root, key)
@@ -82,4 +84,10 @@ def run(root=ROOT, retracted=None, get=None, get_bytes=None):
 
 
 if __name__ == "__main__":
-    print(run()["source"].value_counts().to_string())
+    import argparse
+    parser = argparse.ArgumentParser(description="full text for the records routed to full text")
+    parser.add_argument("--author-pdfs", default=None,
+                        help="DEV-8: a folder of PDFs the author obtained through institutional access, named <key>.pdf "
+                             "as in outputs/lit/fulltext_needed.csv (git-ignored: data_raw/lit/author_pdfs)")
+    args = parser.parse_args()
+    print(run(author_dir=Path(args.author_pdfs) if args.author_pdfs else None)["source"].value_counts().to_string())

@@ -57,3 +57,14 @@ Results seen: no. Plan v0.2 has every value field re-read by a separate verifier
 between the verifier and the reconciled extraction. A fresh adjudicator (`claude-sonnet-5-5`) reads the paper and settles each
 disagreeing field; every change is logged with its before and after values in `data/lit/verification/corrections.csv`. A row
 the verifier finds missing is added only by the adjudicator. A point the adjudicator cannot settle goes to the author check.
+
+## DEV-8 (18 December 2026): full texts the author obtains through institutional access are read
+
+Results seen: no extraction results; the title-and-abstract routes and which full texts the open sources returned were
+known. Plan v0.2 reads open sources only. Of the 60 records routed to full text, the open sources returned text for 11; 43
+of the other 49 are closed access (OpenAlex: Springer 21, Elsevier 15, others 7) and 6 are open access on sites that refused
+the automated download. Reporting about 72% of the eligible papers as not retrieved would bias the evidence towards the few
+publishers whose papers are open, so on the author's decision the papers not obtained openly are read from PDFs the author
+downloads through institutional access (`17_fulltext.py --author-pdfs`, source `author_pdf`, files kept in the git-ignored
+`data_raw/lit/author_pdfs/`). The author could not guarantee every paper: any still missing stays `full_text_not_retrieved`.
+The PRISMA flow and the methods report how many full texts came from each route. The PDFs are not redistributed.

@@ -56,3 +56,25 @@ def test_retracted_not_fetched(tmp_path, monkeypatch):
     monkeypatch.setattr(m, "fetch", fake_fetch)
     status = m.run(root=tmp_path, retracted={"pmid:1"})
     assert "pmid:1" not in set(status["key"])
+
+
+def test_author_pdfs_used_only_when_given(tmp_path, monkeypatch):
+    """DEV-8: the author's PDFs are read only when the folder is passed; open sources stay first."""
+    setup(tmp_path)
+    m = runner()
+    seen = []
+
+    def fetch(record, get, author_dir=None, get_bytes=None, oa_dir=None):
+        seen.append(author_dir)
+        if author_dir is not None and record["key"] == "pmid:2":
+            return "author text " * 50, "author_pdf"
+        return ("full text of 1 " * 50, "epmc_oa") if record["key"] == "pmid:1" else (None, "not_obtained")
+    monkeypatch.setattr(m, "fetch", fetch)
+    m.run(root=tmp_path, retracted=set())
+    assert seen == [None, None]
+    folder = tmp_path / "data_raw/lit/author_pdfs"
+    folder.mkdir(parents=True)
+    seen.clear()
+    s = m.run(root=tmp_path, retracted=set(), author_dir=folder).set_index("key")
+    assert seen == [folder]                                    # pmid:1 already obtained: not fetched again
+    assert s.loc["pmid:2", "source"] == "author_pdf" and s.loc["pmid:1", "source"] == "epmc_oa"
