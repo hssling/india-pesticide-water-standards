@@ -73,3 +73,10 @@ Prompts frozen at commit 2b0e5e5 (18 December 2026), before any record was retri
 - Corrections applied (adjudicator): max_value 10, detection_frequency 7, analyte_reported 6, value_unit 4, lod_value 4, detected 2, n_samples 2, sampling_end 2; 7 rows added (missing analytes confirmed). Controller: 6 detection_frequency lower bounds (">60") blanked. Rows now 674.
 - Unresolved for the author: 24 verification points (n_samples 18 in one study, detection_frequency 4, max_value 1, central_value 1) plus the extraction's unresolved cells. Singh & Gupta 2002 (Jaipur, scanned) goes to the author whole.
 - Code: spelling-only filter (check.formatting_only); detection limits printed as a range now read as their upper end in the analysis.
+
+## Author check settled (DEV-11), 18 December 2026
+
+- Scored: 41.2% of row cells and 15/20 exclusions differed. 129 cells and 15 exclusions adjudicated blind (4 sonnet adjudicators).
+- Adjudicated error rate 5.5%; sampling year 11.7%, sample count 17.9% -> both re-read blind in all 30 studies (140/153 agree; 7 points
+  to a fresh adjudicator; one count blanked).
+- pmid:33038633 added from its supplement (two readers, 27 rows): 31 studies, 701 rows. Tables, figures and headline rebuilt.

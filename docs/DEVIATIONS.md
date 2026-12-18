@@ -97,3 +97,32 @@ Every mapping rests on chemical identity alone, decided name by name without ref
 no census source (methoxychlor, hexachlorobenzene, mirex, strychnine, EPTC, DEET, monuron and others) stay unmatched and
 are reported as such. Tests: `tests/lit/test_analytes.py` (`test_measured_spellings_resolve`,
 `test_actives_in_no_census_source_stay_unmatched`, `test_existing_aliases_keep_their_meaning`).
+
+## DEV-11 (18 December 2026): the author check was settled by blind adjudication, and two fields were re-read in every study
+
+Results seen: yes (tables, figures and headline numbers had been built). Plan v0.2 re-runs a step when the author check
+differs from the extraction in more than 5% of cells. The author completed the check of 60 rows and 20 exclusions
+(`outputs/author-check-*/`, kept as received). Before any settling, 41.2% of row cells and 15 of 20 exclusion decisions
+differed (`outputs/lit/author_check_summary.csv`). Of the 173 differing cells, 20 were the same value written another way and
+24 were a unit on a row that reports no value. On the author's decision the other 129 cells and the 15 exclusions went to fresh
+adjudicators (`claude-sonnet-5-5`), who read the papers and saw both readings as A and B in random order
+(`docs/prompts/adjudicate_author_check.md`; `src/25_author_adjudication.py`; results in
+`outputs/lit/author_adjudication.csv`).
+
+- Error rate of the extraction after adjudication: 5.5% of applicable cells; sampling year 11.7% (7 of 60), sample count 17.9%
+  (7 of 39), detected 1.7% (1 of 60), and none in maximum, unit, detection limit or detection frequency
+  (`author_adjudication_rates.csv`). All 14 year and count errors were in one scanned paper (pmid:12053256), whose rows
+  counted only the campaigns in which a pesticide was found.
+- Three rulings of the controller replace an adjudicated value (`data/lit/verification/author_check_rulings.csv`): a sample
+  count the paper does not print but that can be calculated stays blank (two papers), and "> 60% of sites" is not a detection
+  frequency (one paper). Without them the sample-count rate is 38.5% (20 of 52) and the overall rate 10.1%; the same two
+  fields are above 5% either way.
+- Sampling years and sample counts were therefore re-read in all 30 studies by readers who did not see the extraction
+  (`docs/prompts/reread_dates_counts.md`, `outputs/lit/reread_dates_counts.csv`): 140 of 153 group values agreed, and after
+  adjudication one more value changed (a count blanked, pmid:39892144).
+- Exclusions: 14 of the 15 were upheld as exclusions, including all 12 papers the author had marked include that state no sampling year.
+  One (pmid:33038633, Patna and Ballia, 2019) was overturned: the author and both readers had excluded it, but its supplementary Table S1, which
+  the full-text step had not retrieved, gives frequency and maximum for 27 pesticides. Two readers extracted it with the
+  supplement and agreed on every value (`src/26_late_study.py`), and the values were matched to Table S1.
+- The author's answers to the 31 open questions were applied. Every change is in `data/lit/verification/corrections.csv`
+  (`author_check`, `author`, `controller`, `reread_adjudicator`).

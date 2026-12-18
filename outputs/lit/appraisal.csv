@@ -1,7 +1,7 @@
 study_id,appraisal_sampling,appraisal_lod,appraisal_qaqc,appraisal_units
 doi:10.1007/s12403-014-0126-6,yes: nine stations (three roadside; three residential; three agricultural) in Gorakhpur; 8 samples per station (72 samples); 2010-2011; not described as a drinking supply; PAHs excluded; no per-sample values,yes,no,no
 doi:10.1080/15275922.2019.1693441,yes; 10 sites on Tapi River; once per season (Apr 2013; Sep 2013; Jan 2014); 20 water samples per season; seasons pooled; Table 1 gives site-season means only,yes,yes,no
-doi:10.29369/ijrbat.2014.02.i.0020,yes; groundwater from tubewells and handpumps (discussion and abstract also list open wells; sources not separated) near agricultural fields; three monthly tables (Jan; Feb; Mar 2011) with 10 numbered samples each pooled; Bhandara sample 12 alpha-HCH 0.42 ppb is in the text only and not tabulated so not used,no,yes,yes
+doi:10.29369/ijrbat.2014.02.i.0020,yes; groundwater from tubewells and handpumps (discussion and abstract also list open wells; sources not separated) near agricultural fields; three monthly tables (Jan; Feb; Mar 2011) with 10 numbered samples each pooled; Bhandara sample 12 alpha-HCH 0.42 ppb is in the text only and not tabulated so not used; n = 11 is the abstract's total over 10 groundwater sites and 1 river site; the monthly tables print 33 entries (paper inconsistent),no,yes,yes
 doi:10.4081/xeno.2012.e6,yes: 12 pre-determined stations on the Yamuna between Palla and Okhla; surface grab samples in duplicate in amber glass bottles; January 2012; n_samples = 12 stations; sums (ΣHCH; ΣDDT; ΣOCPs) not given rows; PCBs excluded (not pesticides),yes,yes,yes
 pmid:12053256,yes; pooled tube-well groups: 1997 n=46 + 1999 n=18 + 2000 n=34,yes,yes,yes
 pmid:15607785,"yes; detected in 1 of 6 river locations, Table 4",yes,yes,yes
@@ -21,7 +21,8 @@ pmid:30109197,"yes; 11 village ponds, 4 seasons, July 2015-May 2017",yes; LOD un
 pmid:31340424,"yes; surface water March 2015; 5 L from five locations over 100 m composited per site; pooled groups: urban transect, sub-urban transect and discharge points",no; LOD/LOQ method described but no values given,yes,yes
 pmid:31382184,"yes; creek water at C1 (effluent discharge behind the IPL factory) and C2 and pond water at C4, Chinhat, Feb 2014, Feb 2015 and Feb 2016 (7 water samples listed in Table 2); contaminated-site study of an HCH production unit; pooled over sampling sites and dates",no,yes,yes
 pmid:32062276,yes; pooled shallow wells and electric public supply wells (10-50 m); Oct-Dec 2014-2016,yes,yes,yes
-pmid:32409992,unresolved,no,no,no
+pmid:32409992,"yes; raw Yamuna inlets (Agra, Mathura) pooled with plant process and outlet samples, 7 in all: not isolated to raw source water",no,no,no
+pmid:33038633,yes,yes; LOI,yes,yes
 pmid:33388674,yes; East Delhi and surrounding area,no,no,no
 pmid:33621901,"yes; 3 tidal creeks of Sagar Island, surface water sampled in triplicate at 3 locations per creek, first week Oct 2019; Table 1 pools all creeks","yes; range 0.1-0.5 ng g-1 printed in QA/QC section, not water-specific",yes,yes
 pmid:35151754,"yes; 10 surface sites sampled Feb 2020 (8 Yamuna sites at Delhi, Mathura, Agra, Etawah plus Hindon river and Hindon canal, whose State is not stated); HRMS suspect screening (identification by fragment matching), not quantified; frequency is of sites; list of pesticides tested not given (450-compound suspect list incl. non-pesticides)",no,yes,no

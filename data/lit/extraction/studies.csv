@@ -1,9 +1,9 @@
 study_id,key,pub_year,authors,states,districts,sampling_start,sampling_end,n_samples,analytes_tested,era
 doi:10.1007/s12403-014-0126-6,doi:10.1007/s12403-014-0126-6,2014,Masih;Lal;Patel,Uttar Pradesh,Gorakhpur,2010,2011,72.0,11.0,2000-2014
 doi:10.1080/15275922.2019.1693441,doi:10.1080/15275922.2019.1693441,2019,Hashmi;Qureshi;Tipre;Menon,Gujarat,Surat,2013,2014,60.0,5.0,2000-2014
-doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020,2014,Meshram;ijrbat,Madhya Pradesh,Chhindwara,2011,2011,,9.0,2000-2014
+doi:10.29369/ijrbat.2014.02.i.0020,doi:10.29369/ijrbat.2014.02.i.0020,2014,Meshram;ijrbat,Madhya Pradesh,Chhindwara,2011,2011,22.0,9.0,2000-2014
 doi:10.4081/xeno.2012.e6,doi:10.4081/xeno.2012.e6,2012,Kumar;Singh;Mishra;Kumar;Sharma,Delhi,,2012,2012,12.0,8.0,2000-2014
-pmid:12053256,pmid:12053256,2002,Singh;Gupta,Rajasthan,Jaipur,1997,2000,234.0,,
+pmid:12053256,pmid:12053256,2002,Singh;Gupta,Rajasthan,Jaipur,1997,2000,258.0,,
 pmid:15607785,pmid:15607785,2005,Sankararamakrishnan;Kumar Sharma;Sanghi,Uttar Pradesh,Kanpur,2003,2003,24.0,13.0,2000-2014
 pmid:15768514,pmid:15768514,2005,Singh;Malik;Mohan;Sinha,Uttar Pradesh,Unnao,2003,2003,96.0,21.0,2000-2014
 pmid:15922807,pmid:15922807,2005,Aleem;Malik,Delhi,,1999,2001,20.0,12.0,
@@ -22,10 +22,11 @@ pmid:31340424,pmid:31340424,2019,Khuman;Chakraborty,West Bengal,Hooghly;Howrah;K
 pmid:31382184,pmid:31382184,2019,Wu;Liu;Liu;Bajaj;Sharma;Lal;Richnow,Uttar Pradesh,Lucknow,2014,2016,11.0,2.0,2000-2014
 pmid:32062276,pmid:32062276,2020,Duttagupta;Mukherjee;Bhattacharya;Bhattacharya,West Bengal,Murshidabad;Nadia;North-24 Parganas;South 24 Parganas,2014,2016,267.0,50.0,2000-2014
 pmid:32409992,pmid:32409992,2020,Tak;Tiwari;Vellanki,Uttar Pradesh,Agra;Mathura,2017,2018,7.0,,2015-
+pmid:33038633,pmid:33038633,2021,Richards;Kumari;White;Parashar;Kumar;Ghosh;Kumar;Chakravorty;Lu;Civil;Lapworth;Krause;Polya;Gooddy,Bihar;Uttar Pradesh,Ballia;Patna,2019,2019,51.0,,2015-
 pmid:33388674,pmid:33388674,2021,Tyagi;Siddarth;Mishra;Banerjee;Urfi;Madhu,Delhi,East Delhi,2016,2019,297.0,8.0,2015-
 pmid:33621901,pmid:33621901,2021,Basu;Chanda;Gogoi;Bhattacharyya,West Bengal,,2019,2019,,16.0,2015-
 pmid:35151754,pmid:35151754,2022,Biswas;Vellanki;Kazmi,Delhi;Uttar Pradesh,Agra;Delhi;Etawah;Mathura,2020,2020,22.0,,2015-
 pmid:36741419,pmid:36741419,2023,Ganaie;Jan;Mayer;Dar;Mayer;Ahmed;Sofi,Jammu & Kashmir,Anantnag;Kulgam;Pulwama;Shopian,2020,2021,,26.0,2015-
 pmid:37054870,pmid:37054870,2023,Richards;Guo;Lapworth;White;Civil;Wilson;Lu;Kumar;Ghosh;Khamis;Krause;Polya;Gooddy,Bihar;Uttar Pradesh,Begusarai;Varanasi,2019,2019,11.0,,2015-
-pmid:39892144,pmid:39892144,2025,Masbou;Grail;Payraudeau;Ruiz;Sekhar;Riotte;Imfeld,Karnataka,,2022,2022,6.0,1.0,2015-
+pmid:39892144,pmid:39892144,2025,Masbou;Grail;Payraudeau;Ruiz;Sekhar;Riotte;Imfeld,Karnataka,,2022,2022,,1.0,2015-
 pmid:40748577,pmid:40748577,2025,Mondal;Bharat;Singh,Uttar Pradesh,Bagpat,2015,2015,5.0,16.0,2015-

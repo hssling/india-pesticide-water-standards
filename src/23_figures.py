@@ -93,7 +93,9 @@ def fig1(root):
     tab.set_xlim(0, len(RANK_COLS))
     tab.axis("off")
     fig.text(0.01, -0.01, "Ranks among 36 States/UTs (1 = highest). NFHS-5 2019-21 households; DPPQS 2024-25 consumption. "
-             "NR = not reported; ? = reported value doubtful.", fontsize=5.8, color=GREY)
+             "NR = not reported; ? = reported value doubtful.\nA result pooled over several States counts as a study in each "
+             "State but not as a detection in any one (Arunachal Pradesh, Assam, Bihar, Uttar Pradesh, Delhi).",
+             fontsize=5.8, color=GREY, va="top")
     fig.tight_layout(w_pad=0.6)
     save(fig, Path(root) / "outputs/lit/figures", "Fig1_states")
 

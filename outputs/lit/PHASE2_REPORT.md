@@ -11,24 +11,23 @@ files named beside them; nothing here is typed by hand.
 - Title-and-abstract agreement, chase set: 95.2% of 21 records, kappa 0.877.
 - Excluded at title and abstract: 210; reviews kept only for reference chasing: 91; retracted: 0.
 - Sought for full text: 82; not retrieved: 21; assessed: 61.
-- Excluded at full text: 31 (not india 1, no water matrix 1, review 1, no pesticide measured 7, no quantitative result 2, no sampling year or place 18, before 2000 1).
-- Duplicate populations: 2 candidate pairs adjudicated, none the same samples. Sampled only before 2000: 0.
-- Included: 30 studies, 674 result rows (State x pesticide as reported x water type).
+- Excluded at full text: 30 (not india 1, no water matrix 1, review 1, no pesticide measured 7, no quantitative result 1, no sampling year or place 18, before 2000 1).
+- Duplicate populations: 3 candidate pairs settled, none the same samples. Sampled only before 2000: 0.
+- Included: 31 studies, 701 result rows (State x pesticide as reported x water type); 700 analysed, 1 sampled before 2000.
 - Verification: every row re-read by a verifier who did not extract it; 1,181 field differences, 979 spelling only (dropped by code),
   202 adjudicated: 44 corrections, 7 rows added, 6 lower-bound frequencies blanked (`data/lit/verification/corrections.csv`).
 
 ## 2. Headline numbers (`outputs/lit/headline.json`; tables in `outputs/lit/`)
 
-- 30 studies from 14 States/UTs (Fig. 1; `context_states.csv`). Pesticide families measured: 75; detected at least once: 48.
-- Detected families by census state: named IS 10500 limit 7, WHO value only 5, registered with neither 22, not registered 14.
-- Detected rows in drinking water (tap, handpump/borewell, dug well): named IS 10500 39, WHO only 2, neither 12, not registered 80, class totals 2, unmatched 8.
-- Drinking-water rows vs the IS 10500 limit: above 43, not above 22, cannot judge 145 (source water: above 59, not above 63, cannot judge 342).
-- Drinking-water rows vs the 0.1 ug/L benchmark: above 59, not above 49, cannot judge 102 (source water: above 101, not above 167, cannot judge 196).
-- Drinking-water rows vs the WHO guideline value: above 17, not above 17, cannot judge 176 (source water: above 15, not above 35, cannot judge 414).
-- Of the 30 highest-tonnage families (DPPQS 2024-25), 9 were never measured in any included study, and 13 not since 2015 (Table 3, Fig. 2).
-- Studies that tested a pesticide with a named IS 10500 limit: 26; studies that tested a top-30 pesticide without a named limit: 8.
+- 31 studies from 14 States/UTs (Fig. 1; `context_states.csv`). Pesticide families measured: 78; detected at least once: 53.
+- Detected families by census state: named IS 10500 limit 7, WHO value only 6, registered with neither 25, not registered 15.
+- Detected rows in drinking water (tap, handpump/borewell, dug well): named IS 10500 41, WHO only 4, neither 26, not registered 82, class totals 2, unmatched 16.
+- Drinking-water rows vs the IS 10500 limit: above 43, not above 23, cannot judge 171 (source water: above 59, not above 63, cannot judge 341).
+- Drinking-water rows vs the 0.1 ug/L benchmark: above 59, not above 68, cannot judge 110 (source water: above 101, not above 167, cannot judge 195).
+- Drinking-water rows vs the WHO guideline value: above 17, not above 18, cannot judge 202 (source water: above 15, not above 35, cannot judge 413).
+- Of the 30 highest-tonnage families (DPPQS 2024-25), 7 were never measured in any included study, and 11 not since 2015 (Table 3, Fig. 2).
+- Studies that tested a pesticide with a named IS 10500 limit: 27; studies that tested a top-30 pesticide without a named limit: 9.
 - Panel incomplete after verification (fewer rows than analytes the paper says it tested): 1 study.
-- These are provisional until the author check below is scored.
 
 ## 3. Deviations used (`docs/DEVIATIONS.md`)
 
@@ -36,6 +35,7 @@ files named beside them; nothing here is typed by hand.
 - DEV-7: verification disagreements are settled by the adjudicator. DEV-8: full texts obtained by the author through institutional access are read (author PDFs).
 - DEV-9: chased records screened only if they carry the registered search concepts (21 of 14,896 new references).
 - DEV-10 (results seen: yes): measured-name spellings resolve by chemical identity; unmatched rows 152 -> 42.
+- DEV-11 (results seen: yes): the author check was settled by blind adjudication; sampling years and sample counts were re-read in every study.
 
 ## 4. Rulings (from the execution ledger, in order)
 
@@ -85,18 +85,34 @@ files named beside them; nothing here is typed by hand.
 - Task 16: Ruling: 152 rows unmatched on the first real run, mostly spellings; DEV-10 (results seen: yes) adds normaliser rules, retry variants and 31 identity aliases, test-first; 42 rows stay unmatched (actives in no census source; 'total aldrin' ambiguous) — cost if wrong: a wrong alias would move rows between census states; every alias is chemical identity only
 - Task 16: Ruling: a retrieved text the readers find is not the paper (F0018, a correction notice) counts as not retrieved, not assessed (prisma.counts, test-first); the paper added to fulltext_still_missing.csv — PRISMA showed 62 assessed but only 61 accounted for — none
 - Task 16: Ruling: unresolved points listed by both the full-text and the verification adjudicator are one question with both notes (test-first); two scanned papers (Jaipur F0044, Unnao F0040) get one whole-table question each, written to verification/unresolved.csv with id 'controller' — OCR errors would be shared by extractor and verifier — cost if wrong: the author spends time on two tables
+- Task 16: Ruling (DEV-11): a sample count the paper does not print but that could be calculated stays blank (pmid:36741419, pmid:18288582), and "> 60% of sites" is not a detection frequency (pmid:35151754) — the registered rule is "do not calculate" — cost if wrong: descriptive fields blank; no flag depends on them
+- Task 16: Ruling (DEV-11): Jaipur rows (pmid:12053256) span every campaign (1997-2000) for sampling_end as for sampling_start — the pooling rule — cost if wrong: six pesticides found only in 1999 read as 1997-2000
+- Task 16: Ruling (DEV-11): the author's count of 11 is used for both water types of doi:10.29369/ijrbat.2014.02.i.0020, flagged in appraisal_sampling; the blind re-reader summed the monthly tables to 30 and 3 — the author's answer settles an unresolved cell — cost if wrong: a descriptive count
+- Task 16: Ruling (DEV-11): duplicate pair D003 (Patna wells vs Ganga river samples, same group) settled as different samples by the controller — one is groundwater, the other river water — none
+- Task 16: Ruling (DEV-11): the added study's 27 rows were verified against supplementary Table S1 by code (26) and by eye (1), not by a verifier agent — its two readers agreed on every value — none
 
-## 5. The author check (the single author hold)
+## 5. The author check (done 18 December 2026; DEV-11)
 
-Workbook: `outputs/lit/author_check_workbook.xlsx` (blind: it shows no extracted value). Papers are opened from the link in each row;
-PDFs you saved are in `data_raw/lit/author_pdfs/`.
-
-- Sheet `rows` (60 rows, seed 32, stratified by water type): for the State, water type and analyte shown, write what the paper reports in
-  each blank column. Copy numbers as printed; write n/a where the paper gives none.
-- Sheet `exclusions` (20 papers excluded at full text): write include or exclude, and the reason code if exclude.
-- Sheet `unresolved` (34 questions): write your reading in `answer`. 18 of them are one question about one paper (Chhindwara sample count);
-  two ask you to check a scanned table against its PDF (Jaipur 2002, Unnao 2005).
-- Save the filled workbook under a new name and say where it is. Scoring: `24_author_check.py score <file>`; an overall cell error
-  rate above 5%, or a field above 5% with at least 20 applicable cells, re-runs only that step, logged as a DEV entry.
+- The author completed 60 rows, 20 exclusions and 31 open questions (`outputs/author-check-*/`).
+- Before settling: 41.2% of row cells and 15 of 20 exclusion decisions differed (`author_check_summary.csv`).
+- After blind adjudication: our error rate is 5.5% of applicable cells; sampling year 11.7%, sample count 17.9%, detected 1.7%, the other
+  four fields 0% (`author_adjudication_rates.csv`). All year and count errors were in one scanned paper (Jaipur).
+- Both fields were re-read blind in all 30 studies: 140 of 153 values agreed and one more value changed (`reread_dates_counts.csv`).
+- One exclusion was overturned (pmid:33038633, Patna and Ballia 2019; 27 rows added from its supplement); 14 stand.
+- No cell is left unresolved. Every change is in `data/lit/verification/corrections.csv`.
 
 Still missing full texts (optional, `outputs/lit/fulltext_still_missing.csv`): 21 papers, including the real paper behind a correction notice.
+
+## 6. Minor review findings not fixed
+
+- M1 _variants drops any trailing parenthetical ("Fipronil (sulfone)" -> parent); live matches checked correct
+- M2 row_ids persisted before DEV-10 differ from recomputed keys for 52 rows; harmless unless 18 collect re-runs (now guarded by I3)
+- M3 study_id == key never checked; analytes_tested, district and appraisal fields not compared between readers
+- M4 extraction_unresolved scans all rows.csv, not only included studies
+- M5 13_search overwrites records.csv on re-run (accepted at Task 4)
+- M6 OCR silently returns "" without Tesseract
+- M7 oversize/IncompleteRead not caught in _openalex_pdf (fails loudly)
+- M8 table2 samples total drops unresolved n_samples silently
+- M9 PRISMA figure has no de-duplication box; agency reports bypass screening
+- M10 canon("1,200") reads 1.2 (same for both readers)
+- M11 a repeated verifier (row, field) line keeps the last silently
