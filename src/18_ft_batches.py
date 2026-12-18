@@ -75,15 +75,22 @@ def write(root, set_name):
     keys = [k for k in _candidates(root, set_name) if k in status.index and int(status.loc[k, "chars"] or 0) > 0]
     base = _base(root, set_name)
     base.mkdir(parents=True, exist_ok=True)
-    ids = pd.DataFrame({"id": [f"{PREFIX[set_name]}{i:04d}" for i in range(1, len(keys) + 1)], "key": keys})
+    # Append-only (DEV-8): papers already numbered keep their id and replies; a text that arrives later gets the next id.
+    old = _csv(base / "ids.csv") if (base / "ids.csv").exists() else pd.DataFrame(columns=["id", "key"])
+    new = [k for k in keys if k not in set(old["key"])]
+    start = len(old) + 1
+    ids = pd.concat([old, pd.DataFrame({"id": [f"{PREFIX[set_name]}{i:04d}" for i in range(start, start + len(new))],
+                                        "key": new})], ignore_index=True)
     ids.to_csv(base / "ids.csv", index=False)
     for pass_name in ("pass1", "pass2"):
         folder = base / pass_name
         folder.mkdir(exist_ok=True)
         for rid, key in zip(ids["id"], ids["key"]):
+            if (folder / f"{rid}.md").exists():
+                continue
             text = _text_path(root, key).read_text(encoding="utf-8")
             (folder / f"{rid}.md").write_text(f"{prompt}\n\n## Paper\n\nkey: {key}\n\n{text}\n", encoding="utf-8")
-    print(f"{set_name}: {len(ids)} papers written to pass1/ and pass2/")
+    print(f"{set_name}: {len(new)} new paper(s) written to pass1/ and pass2/; {len(ids)} in all")
     return 0
 
 

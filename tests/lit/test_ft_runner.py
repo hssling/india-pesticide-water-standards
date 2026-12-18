@@ -129,3 +129,25 @@ def test_agency_reports_join_the_search_set(tmp_path):
     runner().main(["write"], root=tmp_path)
     ids = pd.read_csv(tmp_path / "data_raw/lit/extraction/batches/search/ids.csv", dtype=str)
     assert ids["key"].tolist() == ["pmid:1", "pmid:2", "pmid:3", "report:cgwb1"]
+
+
+def test_write_is_append_only(tmp_path):
+    """A paper whose text arrives later (DEV-8) gets the next id; earlier ids and replies are kept, even when the late
+    paper comes earlier in the candidate order."""
+    setup(tmp_path)
+    status = pd.read_csv(tmp_path / "data/lit/fulltext/status.csv", dtype=str)
+    status.loc[status["key"] == "pmid:2", ["source", "chars"]] = ["not_obtained", "0"]
+    status.to_csv(tmp_path / "data/lit/fulltext/status.csv", index=False)
+    m = runner()
+    m.main(["write"], root=tmp_path)
+    p1 = tmp_path / "data_raw/lit/extraction/batches/search/pass1"
+    (p1 / "F0002.reply.md").write_text("kept", encoding="utf-8")         # pmid:3's reply
+    status.loc[status["key"] == "pmid:2", ["source", "chars"]] = ["author_pdf", "700"]
+    status.to_csv(tmp_path / "data/lit/fulltext/status.csv", index=False)
+    (tmp_path / "data_raw/lit/fulltext/pmid_2.txt").write_text("late text", encoding="utf-8")
+    m.main(["write"], root=tmp_path)
+    ids = pd.read_csv(tmp_path / "data_raw/lit/extraction/batches/search/ids.csv", dtype=str)
+    assert ids.values.tolist() == [["F0001", "pmid:1"], ["F0002", "pmid:3"], ["F0003", "pmid:2"]]
+    assert (p1 / "F0002.reply.md").read_text(encoding="utf-8") == "kept"
+    assert "late text" in (p1 / "F0003.md").read_text(encoding="utf-8")
+    assert "text of pmid:3" in (p1 / "F0002.md").read_text(encoding="utf-8")
