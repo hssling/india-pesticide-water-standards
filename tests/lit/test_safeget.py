@@ -86,3 +86,36 @@ def test_get_bytes_refuses_before_any_request():
     with pytest.raises(urllib.error.URLError):
         safeget.get_bytes("http://169.254.169.254/latest", opener=opener, resolve=resolver("169.254.169.254"))
     assert called == []
+
+
+# Security review (18 Dec 2026): a host can resolve to a public address when checked and a private one when connected
+# (DNS rebinding). The address actually connected to is checked as well.
+@pytest.mark.parametrize("peer", ["10.0.0.7", "127.0.0.1", "169.254.169.254", "::1"])
+def test_connected_peer_must_be_public(peer):
+    class Sock:
+        closed = False
+
+        def getpeername(self):
+            return (peer, 443)
+
+        def close(self):
+            self.closed = True
+
+    sock = Sock()
+    with pytest.raises(urllib.error.URLError):
+        safeget.assert_public_peer(sock)
+    assert sock.closed
+
+
+def test_connected_public_peer_passes():
+    class Sock:
+        def getpeername(self):
+            return ("93.184.216.34", 443)
+
+    safeget.assert_public_peer(Sock())
+
+
+def test_default_opener_checks_the_peer():
+    opener = safeget.build_opener()
+    kinds = {type(h).__name__ for h in opener.handlers}
+    assert {"PublicHTTPHandler", "PublicHTTPSHandler", "PublicRedirectHandler"} <= kinds
