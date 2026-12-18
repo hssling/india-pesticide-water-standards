@@ -1,11 +1,14 @@
 import pandas as pd
 import pytest
 
-from pws.lit.check import (AUTHOR_CHECK_FIELDS, AUTHOR_FIELD_COLUMNS, MIN_APPLICABLE, NOT_APPLICABLE, OPTIONAL_FIELDS, author_key,
+from pws.lit.check import (AUTHOR_CHECK_FIELDS, MIN_APPLICABLE, OPTIONAL_FIELDS,
                        draw_excluded, draw_sample, error_rate, error_rate_by_field, fields_to_redo, needs_redo,
-                       verify_compare, write_sample)
+                       write_sample)
+from pws.lit.check import verify_compare as _verify_compare
 
 FIELDS = ["estimate", "ci_low", "ci_high", "direction", "effect_measure"]
+# these tests exercise the comparison itself on a fixed field list; study 32's own fields are pinned in test_phase2_rules
+verify_compare = lambda a, b, fields=FIELDS: _verify_compare(a, b, fields=fields)  # noqa: E731
 
 
 def _frame(**row):
@@ -53,7 +56,7 @@ def test_a_missing_column_or_a_duplicated_record_is_refused():
 
 def _records(sizes):
     rows = [(f"{layer[:2]}{i:03d}", layer) for layer, n in sizes.items() for i in range(n)]
-    return pd.DataFrame(rows, columns=["record_id", "layer"])
+    return pd.DataFrame(rows, columns=["record_id", "water_type"])
 
 
 def test_draw_sample_is_exactly_n_repeatable_and_order_independent():
@@ -68,19 +71,19 @@ def test_draw_sample_is_exactly_n_repeatable_and_order_independent():
 def test_draw_sample_holds_at_least_ten_of_a_small_layer_and_is_otherwise_proportional():
     recs = _records({"main": 400, "biomarker": 20})        # proportional would give biomarker 2 or 3
     out = draw_sample(recs)
-    assert out["layer"].value_counts().to_dict() == {"main": 50, "biomarker": 10}
+    assert out["water_type"].value_counts().to_dict() == {"main": 50, "biomarker": 10}
     recs = _records({"main": 300, "biomarker": 100})       # proportional: 45 and 15
-    assert draw_sample(recs)["layer"].value_counts().to_dict() == {"main": 45, "biomarker": 15}
+    assert draw_sample(recs)["water_type"].value_counts().to_dict() == {"main": 45, "biomarker": 15}
 
 
 def test_draw_sample_takes_a_whole_stratum_smaller_than_ten_and_still_returns_n():
     out = draw_sample(_records({"main": 200, "biomarker": 6}))
-    assert len(out) == 60 and (out["layer"] == "biomarker").sum() == 6
+    assert len(out) == 60 and (out["water_type"] == "biomarker").sum() == 6
 
 
 def test_draw_sample_with_three_strata_sums_to_n_and_respects_the_floor():
     out = draw_sample(_records({"main": 500, "biomarker": 40, "unclassified": 12}))
-    counts = out["layer"].value_counts()
+    counts = out["water_type"].value_counts()
     assert len(out) == 60 and counts.min() >= 10 and counts["main"] > counts["biomarker"]
 
 
@@ -113,9 +116,9 @@ def test_the_drawn_ids_are_written_to_the_workbook_at_draw_time(tmp_path):
     sheets = pd.read_excel(path, sheet_name=None)
     assert set(sheets) == {"sample", "draw"}
     assert sorted(sheets["sample"]["record_id"]) == sorted(inc["record_id"].tolist() + exc["record_id"].tolist())
-    assert sheets["sample"]["check_set"].value_counts().to_dict() == {"association_record": 60, "full_text_exclusion": 20}
+    assert sheets["sample"]["check_set"].value_counts().to_dict() == {"extraction_row": 60, "full_text_exclusion": 20}
     draw = dict(zip(sheets["draw"]["item"], sheets["draw"]["value"]))
-    assert draw["seed"] == 27 and draw["n_association_records_drawn"] == 60 and draw["n_full_text_exclusions_drawn"] == 20
+    assert draw["seed"] == 32 and draw["n_extraction_rows_drawn"] == 60 and draw["n_full_text_exclusions_drawn"] == 20
 
 
 def test_needs_redo_is_strictly_above_the_threshold():
@@ -155,135 +158,78 @@ def test_error_rate_with_no_disagreement_is_zero_and_unanswered_or_extra_records
         error_rate(_key(), _key().drop(columns="direction"), fields=F2, optional=())
 
 
-def test_the_fixed_author_check_fields_are_named_in_the_ruling_and_optional_ones_are_the_three_that_may_be_empty():
-    assert AUTHOR_CHECK_FIELDS == ("molecule", "class", "outcome", "outcome_group", "design", "comparison",
-                                   "effect_measure", "effect_estimate", "ci_low", "ci_high", "direction", "rob_tier")
-    assert OPTIONAL_FIELDS == ("effect_estimate", "ci_low", "ci_high")
-
-
 def _full(n):
-    row = dict(molecule="ddt", cls_="organochlorine", outcome="breast cancer", outcome_group="breast_cancer",
-               design="case_control", comparison="yes", effect_measure="OR", effect_estimate=1.8, ci_low=1.1,
-               ci_high=2.9, direction="positive", rob_tier="2")
-    frame = pd.DataFrame([{**row, "record_id": f"R{i}"} for i in range(n)]).rename(columns={"cls_": "class"})
-    return frame[["record_id", *AUTHOR_CHECK_FIELDS]]
+    row = dict(state="Punjab", water_type="tap", sampling_start=2015, n_samples=20, analyte_reported="chlorpyrifos",
+               detected="yes", detection_frequency=40.0, max_value=0.42, value_unit="ug/L", lod_value=0.01)
+    frame = pd.DataFrame([{**row, "record_id": f"R{i}"} for i in range(n)])
+    return frame[["record_id", *AUTHOR_CHECK_FIELDS]].astype(object)
 
 
 def test_a_blank_in_both_is_an_agreement_only_for_the_optional_fields_and_the_denominators_show_it():
-    key = _full(10).assign(ci_low=None, ci_high=None)
+    key = _full(10).assign(lod_value=None, max_value=None)
     ans = key.copy()
     assert error_rate(key, ans)[0] == 0.0
-    ans2 = key.assign(molecule=None)             # the key has a molecule, the answer is blank: a disagreement
-    assert error_rate(key, ans2)[1]["field"].unique().tolist() == ["molecule"]
-    both_blank = key.assign(molecule=None)       # blank in both for a required field: not an agreement
+    ans2 = key.assign(analyte_reported=None)     # the key has an analyte, the answer is blank: a disagreement
+    assert error_rate(key, ans2)[1]["field"].unique().tolist() == ["analyte_reported"]
+    both_blank = key.assign(analyte_reported=None)   # blank in both for a required field: not an agreement
     rate, bad = error_rate(both_blank, both_blank)
-    assert rate == pytest.approx(10 / (10 * 12)) and bad["field"].unique().tolist() == ["molecule"]
+    assert rate == pytest.approx(10 / (10 * 10)) and bad["field"].unique().tolist() == ["analyte_reported"]
     table = error_rate_by_field(key, ans)
-    assert table.loc["ci_low", "n_blank_both"] == 10 and table.loc["ci_low", "n_applicable"] == 0
-    assert table.loc["direction", "n_applicable"] == 10 and list(table.columns[:3]) == ["n_checked", "n_blank_both", "n_disagree"]
+    assert table.loc["lod_value", "n_blank_both"] == 10 and table.loc["lod_value", "n_applicable"] == 0
+    assert table.loc["state", "n_applicable"] == 10 and list(table.columns[:3]) == ["n_checked", "n_blank_both", "n_disagree"]
 
 
 def test_the_redo_is_aimed_at_the_field_over_the_threshold_judged_on_records_where_it_applies():
-    key = _full(60).assign(ci_low=[None] * 30 + [1.1] * 30)      # ci_low applies to 30 records
+    key = _full(60).assign(lod_value=[None] * 30 + [0.01] * 30)  # lod_value applies to 30 rows
     ans = key.copy()
-    ans.loc[30:32, "ci_low"] = 9.9                                  # 3 of 30 applicable = 10%, but 3/60 = 5% over all records
-    assert fields_to_redo(key, ans) == ["ci_low"]
+    ans.loc[30:32, "lod_value"] = 9.9                               # 3 of 30 applicable = 10%, but 3/60 = 5% over all rows
+    assert fields_to_redo(key, ans) == ["lod_value"]
     ans = key.copy()
-    ans.loc[0:2, "direction"] = "null"                              # 3 of 60 = exactly 5%: no redo
+    ans.loc[0:2, "state"] = "Haryana"                               # 3 of 60 = exactly 5%: no redo
     assert fields_to_redo(key, ans) == []
-    ans.loc[3, "direction"] = "null"                                # 4 of 60: over
-    assert fields_to_redo(key, ans) == ["direction"]
+    ans.loc[3, "state"] = "Haryana"                                 # 4 of 60: over
+    assert fields_to_redo(key, ans) == ["state"]
 
 
 def test_a_field_that_applies_to_fewer_than_twenty_records_cannot_trigger_a_redo_on_its_own():
-    key = _full(60).assign(ci_low=[None] * 41 + [1.1] * 19)      # ci_low applies to 19 records
+    key = _full(60).assign(lod_value=[None] * 41 + [0.01] * 19)  # applies to 19 rows
     ans = key.copy()
-    ans.loc[41, "ci_low"] = 9.9                                     # 1 of 19 = 5.3%: reported, but below the floor
+    ans.loc[41, "lod_value"] = 9.9                                  # 1 of 19 = 5.3%: reported, but below the floor
     table = error_rate_by_field(key, ans)
-    assert table.loc["ci_low", "n_applicable"] == 19 and table.loc["ci_low", "rate_applicable"] > 0.05
+    assert table.loc["lod_value", "n_applicable"] == 19 and table.loc["lod_value", "rate_applicable"] > 0.05
     assert fields_to_redo(key, ans) == []
-    key20 = _full(60).assign(ci_low=[None] * 40 + [1.1] * 20)
+    key20 = _full(60).assign(lod_value=[None] * 40 + [0.01] * 20)
     ans20 = key20.copy()
-    ans20.loc[40:41, "ci_low"] = 9.9                                # 2 of 20 = 10%, at the floor
-    assert fields_to_redo(key20, ans20) == ["ci_low"]
+    ans20.loc[40:41, "lod_value"] = 9.9                             # 2 of 20 = 10%, at the floor
+    assert fields_to_redo(key20, ans20) == ["lod_value"]
     assert MIN_APPLICABLE == 20
 
 
-def test_a_class_only_majority_does_not_dilute_the_molecule_field_and_the_floor_counts_applicable_records():
-    molecule_level = _full(20)
-    class_only = pd.concat([author_key(_assoc("class", "", "organochlorine")).assign(record_id=f"C{i}") for i in range(40)],
-                           ignore_index=True)
-    key = pd.concat([class_only, molecule_level], ignore_index=True)
-    ans = key.copy()
-    ans.loc[40:41, "molecule"] = "endosulfan"                        # 2 of the 20 molecule-level records are wrong
-    table = error_rate_by_field(key, ans)
-    assert table.loc["molecule", "n_na_both"] == 40 and table.loc["molecule", "n_applicable"] == 20
-    assert table.loc["molecule", "rate_applicable"] == pytest.approx(0.10)       # true 10%, not 2/60 = 3.3%
-    assert fields_to_redo(key, ans) == ["molecule"]
-    few = pd.concat([class_only, _full(19)], ignore_index=True)                  # 19 applicable: below the floor
-    wrong = few.copy()
-    wrong.loc[40, "molecule"] = "endosulfan"
-    assert error_rate_by_field(few, wrong).loc["molecule", "n_applicable"] == 19
-    assert fields_to_redo(few, wrong) == []
-
-
-def test_the_word_none_is_a_value_not_a_blank_so_a_none_effect_measure_is_an_agreement():
+def test_the_word_none_is_a_value_not_a_blank():
     key = _full(60)
-    key.loc[:7, "effect_measure"] = "none"                            # 8 of 60 records report no estimate
+    key.loc[:7, "value_unit"] = "none"
     ans = key.copy()
     assert error_rate(key, ans)[0] == 0.0 and fields_to_redo(key, ans) == []
-    assert error_rate_by_field(key, ans).loc["effect_measure", "n_disagree"] == 0
-    ans.loc[0, "effect_measure"] = "OR"                               # but "none" against "OR" is a disagreement
-    assert error_rate(key, ans)[1]["field"].tolist() == ["effect_measure"]
-    assert error_rate_by_field(key, ans).loc["effect_measure", "n_applicable"] == 60
+    assert error_rate_by_field(key, ans).loc["value_unit", "n_disagree"] == 0
+    ans.loc[0, "value_unit"] = "ug/L"                                 # but "none" against "ug/L" is a disagreement
+    assert error_rate(key, ans)[1]["field"].tolist() == ["value_unit"]
+    assert error_rate_by_field(key, ans).loc["value_unit", "n_applicable"] == 60
 
 
 def test_the_overall_rate_still_applies_when_no_field_qualifies_for_a_redo_on_its_own():
     optional = list(OPTIONAL_FIELDS)
-    key = _full(60).assign(ci_low=[None] * 41 + [1.1] * 19, ci_high=[None] * 41 + [2.9] * 19,
-                           effect_estimate=[None] * 41 + [1.8] * 19)   # each applies to 19 records: below the floor
+    key = _full(60).assign(detection_frequency=[None] * 41 + [40.0] * 19, max_value=[None] * 41 + [0.42] * 19,
+                           lod_value=[None] * 41 + [0.01] * 19)   # each applies to 19 rows: below the floor
     ans = key.copy()
     ans.loc[41:59, optional] = 9.9                                     # every applicable optional cell wrong
     for name in AUTHOR_CHECK_FIELDS:
         if name not in optional:
-            ans.loc[0:2, name] = "zzz"                                 # exactly 3 of 60 = 5%: not over, in each of 9 fields
+            ans.loc[0:2, name] = "zzz"                                 # exactly 3 of 60 = 5%: not over, in each of 7 fields
     rate, _ = error_rate(key, ans)
-    assert rate == pytest.approx((9 * 3 + 3 * 19) / 720) and needs_redo(rate)
+    assert rate == pytest.approx((7 * 3 + 3 * 19) / 600) and needs_redo(rate)
     table = error_rate_by_field(key, ans)
     assert (table.loc[optional, "rate_applicable"] == 1.0).all() and (table.loc[optional, "n_applicable"] == 19).all()
-    redo = fields_to_redo(key, ans)
-    assert set(redo) == set(AUTHOR_CHECK_FIELDS)                       # the overall rate sends every erring field back
-
-
-def _assoc(level, active, cls):
-    return pd.DataFrame([dict(record_id="R1", level=level, active=active, cls=cls, outcome_text="breast cancer",
-                              outcome_group="breast_cancer", design_group="ecological", comparison="yes",
-                              effect_measure="OR", estimate=1.8, ci_low=1.1, ci_high=2.9, direction="positive",
-                              rob_tier="2")])
-
-
-def test_the_key_maps_each_field_to_its_extraction_column_and_design_is_the_design_group():
-    key = author_key(_assoc("molecule", "ddt", "organochlorine"))
-    assert key.columns.tolist() == ["record_id", *AUTHOR_CHECK_FIELDS]
-    row = key.iloc[0].to_dict()
-    assert row["molecule"] == "ddt" and row["class"] == "organochlorine" and row["design"] == "ecological"
-    assert row["effect_estimate"] == 1.8 and row["outcome"] == "breast cancer"
-    assert set(AUTHOR_FIELD_COLUMNS) == set(AUTHOR_CHECK_FIELDS)
-    assert AUTHOR_FIELD_COLUMNS["design"] == "design_group" and AUTHOR_FIELD_COLUMNS["effect_estimate"] == "estimate"
-
-
-def test_a_class_only_or_unspecified_record_is_an_agreement_with_n_a_and_not_a_spurious_molecule_redo():
-    class_only = author_key(_assoc("class", "", "organochlorine"))
-    unspecified = author_key(_assoc("unspecified", "", ""))
-    assert class_only.at[0, "molecule"] == NOT_APPLICABLE and class_only.at[0, "class"] == "organochlorine"
-    assert unspecified.at[0, "molecule"] == NOT_APPLICABLE and unspecified.at[0, "class"] == NOT_APPLICABLE
-    rows = pd.concat([class_only.assign(record_id=f"C{i}") for i in range(30)] +
-                     [unspecified.assign(record_id=f"U{i}") for i in range(30)], ignore_index=True)
-    assert error_rate(rows, rows)[0] == 0.0 and fields_to_redo(rows, rows) == []
-    left_blank = rows.assign(molecule="", **{"class": ""})        # a blank in both is not "n/a": a disagreement
-    assert set(error_rate(left_blank, left_blank)[1]["field"]) == {"molecule", "class"}
-    with pytest.raises(ValueError, match="level"):
-        author_key(_assoc("molecule", "ddt", "organochlorine").drop(columns="level"))
+    assert set(fields_to_redo(key, ans)) == set(AUTHOR_CHECK_FIELDS)   # the overall rate sends every erring field back
 
 
 def test_one_error_in_every_field_is_over_a_one_percent_threshold_in_every_field():
@@ -291,6 +237,6 @@ def test_one_error_in_every_field_is_over_a_one_percent_threshold_in_every_field
     ans = key.copy()
     for i, name in enumerate(AUTHOR_CHECK_FIELDS):
         ans.loc[i, name] = "zzz" if name not in OPTIONAL_FIELDS else 99.0
-    assert error_rate(key, ans)[0] == pytest.approx(12 / 720)
+    assert error_rate(key, ans)[0] == pytest.approx(10 / 600)
     assert fields_to_redo(key, ans, threshold=0.01) == list(AUTHOR_CHECK_FIELDS)
     assert fields_to_redo(key, ans) == []                      # 1 of 60 in each field is under 5%

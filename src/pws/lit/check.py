@@ -1,8 +1,9 @@
-"""Verification and author-check rules (spec 6.3).
+"""Verification and author-check rules (ported from study 27 v0.1.0; study 32 fields, Phase 2; plan v0.2).
 
-Every extracted effect estimate and direction gets a second-model verification pass (`verify_compare`). The author then
-checks a seeded random sample of records, stratified by layer (`draw_sample`); an error rate strictly above 5%
-(`needs_redo`) sends the affected field back for a targeted redo.
+Every value field of every extraction row gets a second-model verification pass (`verify_compare`, fields
+`pws.lit.rules.verify_fields()`). The author then checks a seeded sample of extraction rows, stratified by water type
+(`draw_sample`), plus a sample of full-text exclusions (`draw_excluded`); an error rate strictly above 5%
+(`needs_redo`), overall or in a field with at least `MIN_APPLICABLE` applicable rows, sends the affected step back.
 """
 import datetime
 import random
@@ -10,22 +11,21 @@ from decimal import Decimal, InvalidOperation
 
 import pandas as pd
 
-VERIFY_FIELDS = ("estimate", "ci_low", "ci_high", "direction", "effect_measure")
-# The author check: the unit is the association record, the key is the value after verification, and these are the
-# fields compared. `effect_estimate` is the extraction column `estimate`. A blank in both key and answer is an agreement
-# only for the fields that can legitimately be empty (a paper may give no interval or no estimate); anywhere else a
-# blank in both is a disagreement, because a required field was never filled.
-AUTHOR_CHECK_FIELDS = ("molecule", "class", "outcome", "outcome_group", "design", "comparison", "effect_measure",
-                       "effect_estimate", "ci_low", "ci_high", "direction", "rob_tier")
-OPTIONAL_FIELDS = ("effect_estimate", "ci_low", "ci_high")
-NOT_APPLICABLE = "n/a"     # written by the key (and by the author) where a field does not apply to the record
-MIN_APPLICABLE = 20        # a field can trigger a redo on its own only if this many sampled records have it
-# each checked field and the extraction column it is read from (docs/EXTRACTION_FORM.md); `design` is the design GROUP,
-# so that the ecological label, which removes a study from every count, is what the author checks
-AUTHOR_FIELD_COLUMNS = {"molecule": "active", "class": "cls", "outcome": "outcome_text", "outcome_group": "outcome_group",
-                        "design": "design_group", "comparison": "comparison", "effect_measure": "effect_measure",
-                        "effect_estimate": "estimate", "ci_low": "ci_low", "ci_high": "ci_high",
-                        "direction": "direction", "rob_tier": "rob_tier"}
+from pws.lit.rules import verify_fields
+
+VERIFY_FIELDS = verify_fields()
+# The author check: the unit is the extraction row (study x State x pesticide x water type), the key is the value after
+# verification, and these are the fields compared. A blank in both key and answer is an agreement only for the fields a
+# paper may legitimately not report (no detection frequency, no maximum, no LOD); anywhere else a blank in both is a
+# disagreement, because a required field was never filled.
+AUTHOR_CHECK_FIELDS = ("state", "water_type", "sampling_start", "n_samples", "analyte_reported", "detected",
+                       "detection_frequency", "max_value", "value_unit", "lod_value")
+OPTIONAL_FIELDS = ("detection_frequency", "max_value", "lod_value")
+EXCLUSION_CHECK_FIELDS = ("decision", "reason")   # the full-text exclusions the author re-decides
+NOT_APPLICABLE = "n/a"     # written by the key (and by the author) where a field does not apply to the row
+MIN_APPLICABLE = 20        # a field can trigger a redo on its own only if this many sampled rows have it
+# each checked field and the extraction column it is read from (`pws.lit.extract_schema.EXTRACTION_FIELDS`): the same name
+AUTHOR_FIELD_COLUMNS = {field: field for field in AUTHOR_CHECK_FIELDS}
 # the literal text "none" is a value, not a blank: `effect_measure` is `none` for a paper that reports no estimate
 _BLANK = ("", "nan", "nat", "<na>")
 
@@ -97,8 +97,8 @@ def _allocate(sizes: dict[str, int], n: int, floor: int) -> dict[str, int]:
     return alloc
 
 
-def draw_sample(records: pd.DataFrame, n: int = 60, seed: int = 27, strata: str = "layer") -> pd.DataFrame:
-    """The association records the author checks, seeded and independent of row order: proportional to stratum size, at
+def draw_sample(records: pd.DataFrame, n: int = 60, seed: int = 32, strata: str = "water_type") -> pd.DataFrame:
+    """The extraction rows the author checks, seeded and independent of row order: proportional to stratum size, at
     least 10 from every non-empty stratum (a stratum with fewer than 10 gives all it has). With fewer than n records in
     all, the author checks all of them."""
     for col in ("record_id", strata):
@@ -119,7 +119,7 @@ def draw_sample(records: pd.DataFrame, n: int = 60, seed: int = 27, strata: str 
     return ordered[ordered["record_id"].isin(picked)].reset_index(drop=True)
 
 
-def draw_excluded(records: pd.DataFrame, n: int = 20, seed: int = 27) -> pd.DataFrame:
+def draw_excluded(records: pd.DataFrame, n: int = 20, seed: int = 32) -> pd.DataFrame:
     """A random sample of the papers excluded at full text, so that a wrong exclusion can be caught: every exclusion the
     rules make is otherwise final once both readers agree. All of them if there are n or fewer."""
     if "record_id" not in records.columns:
@@ -134,13 +134,13 @@ def draw_excluded(records: pd.DataFrame, n: int = 20, seed: int = 27) -> pd.Data
 
 
 def write_sample(included: pd.DataFrame, excluded: pd.DataFrame, path, n: int = 60, n_excluded: int = 20,
-                 seed: int = 27) -> None:
+                 seed: int = 32) -> None:
     """Writes the drawn ids to the workbook that goes to the author, at draw time, so the draw is a deposited fact and
-    never depends on a later run of `random.sample` on another Python version. Sheets: `sample` (the association
-    records, then the excluded papers, with a `check_set` column) and `draw` (seed, sizes asked and drawn, date)."""
-    sample = pd.concat([included.assign(check_set="association_record"), excluded.assign(check_set="full_text_exclusion")],
+    never depends on a later run of `random.sample` on another Python version. Sheets: `sample` (the extraction
+    rows, then the excluded papers, with a `check_set` column) and `draw` (seed, sizes asked and drawn, date)."""
+    sample = pd.concat([included.assign(check_set="extraction_row"), excluded.assign(check_set="full_text_exclusion")],
                        ignore_index=True)
-    draw = pd.DataFrame({"item": ["seed", "n_association_records_asked", "n_association_records_drawn",
+    draw = pd.DataFrame({"item": ["seed", "n_extraction_rows_asked", "n_extraction_rows_drawn",
                                   "n_full_text_exclusions_asked", "n_full_text_exclusions_drawn", "date_drawn"],
                          "value": [seed, n, len(included), n_excluded, len(excluded),
                                    datetime.date.today().isoformat()]})
@@ -149,22 +149,21 @@ def write_sample(included: pd.DataFrame, excluded: pd.DataFrame, path, n: int = 
         draw.to_excel(writer, sheet_name="draw", index=False)
 
 
-def author_key(records: pd.DataFrame) -> pd.DataFrame:
-    """The key for the author check, from association records that carry the extraction columns (`level` and the
-    columns of AUTHOR_FIELD_COLUMNS) after verification: record_id plus the twelve fields. A field that cannot apply is
-    written `n/a`, not left blank: `molecule` for a class-only or unspecified record (no active), `class` for an
-    unspecified record. `n/a` in both key and answer is an agreement, so these records do not force a spurious redo of
-    `molecule` or `class`; a blank there is still a disagreement."""
-    needed = ["record_id", "level", *AUTHOR_FIELD_COLUMNS.values()]
-    missing = [c for c in needed if c not in records.columns]
+def author_key(rows: pd.DataFrame) -> pd.DataFrame:
+    """The key for the author check, from verified extraction rows: `record_id` (the row's `row_id`; every scorer here
+    matches on record_id) plus AUTHOR_CHECK_FIELDS. An optional field the row leaves blank is written `n/a`, so that a
+    paper that reports no maximum or no LOD is an agreement when the author also writes `n/a`; a required field left
+    blank stays blank and is a disagreement."""
+    needed = ["row_id", *AUTHOR_FIELD_COLUMNS.values()]
+    missing = [c for c in needed if c not in rows.columns]
     if missing:
-        raise ValueError(f"records lack columns {missing}")
-    out = pd.DataFrame({"record_id": records["record_id"].to_numpy()})
+        raise ValueError(f"rows lack columns {missing}")
+    out = pd.DataFrame({"record_id": rows["row_id"].to_numpy()})
     for field, column in AUTHOR_FIELD_COLUMNS.items():
-        out[field] = records[column].to_numpy()
-    level = records["level"].to_numpy()
-    out["molecule"] = [m if lv == "molecule" else NOT_APPLICABLE for m, lv in zip(out["molecule"], level)]
-    out["class"] = [NOT_APPLICABLE if lv == "unspecified" else c for c, lv in zip(out["class"], level)]
+        values = rows[column].to_numpy()
+        if field in OPTIONAL_FIELDS:
+            values = [NOT_APPLICABLE if _cell(v) is None else v for v in values]
+        out[field] = values
     return out[["record_id", *AUTHOR_CHECK_FIELDS]]
 
 

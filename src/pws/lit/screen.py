@@ -1,14 +1,15 @@
-"""Screening batches and strict reading of decisions (ported from study 31 v1.0.2)."""
+"""Screening batches and strict reading of decisions (ported from study 27 v0.1.0; study 32 codes, Phase 2)."""
 import csv
 import re
 from pathlib import Path
 
 DECISIONS = ("include", "exclude")
-# The nine title-and-abstract exclusion codes of docs/prompts/ta_screen.md (a test compares the two). An exclusion reason is
-# one of these and never free text: a misspelt poisoning reason would otherwise escape the poisoning route in
-# `pws.lit.review.ta_route` and the record would be dropped without adjudication.
-TA_REASONS = ("not_india", "diaspora", "acute_poisoning", "poisoning_sequelae", "out_of_scope_outcome", "review",
-              "animal_or_in_vitro", "no_comparison", "duplicate_text")
+# The nine title-and-abstract exclusion codes of docs/prompts/ta_screen.md (a test compares the two): the full-text codes of
+# `pws.lit.eligibility.EXCLUSION_REASONS` that a title and abstract can settle, plus duplicate_text. A reason is one of
+# these and never free text: a misspelt `review` would otherwise escape the chase route of `pws.lit.review.ta_route` and
+# the review's reference list would be lost.
+TA_REASONS = ("not_india", "no_water_matrix", "no_field_samples", "modelling_only", "review", "no_pesticide_measured",
+              "before_2000", "not_english", "duplicate_text")
 
 
 def make_batches(records, prefix, max_chars):
@@ -28,8 +29,9 @@ def collect(folder, expected):
     """id -> (decision, reason) from every CSV in a pass folder; every expected record exactly once, nothing else.
 
     The reason is what the reader wrote for an exclusion (one of `TA_REASONS`; anything else is refused) and a free note,
-    or empty, for an inclusion. It is returned, and an exclusion without a code is refused, because `pws.lit.review.ta_route` sends a double exclusion to the adjudicator only when a reason
-    names poisoning: a reader that dropped the reason would otherwise drop the record without adjudication."""
+    or empty, for an inclusion. It is returned, and an exclusion without a code is refused, because `pws.lit.review.ta_route`
+    sends a double exclusion to reference chasing only when a reason is `review`: a reader that dropped the reason would
+    otherwise lose the review's reference list."""
     found = {}
     for path in sorted(Path(folder).glob("*.csv")):
         with open(path, encoding="utf-8-sig", newline="") as fh:
@@ -62,8 +64,8 @@ collect_with_reasons = collect  # the name the fix round used; `collect` itself 
 
 
 def routes(folder1, folder2, expected):
-    """id -> where each title-and-abstract record goes ("full_text", "adjudicate" or "exclude"), from the two pass
-    folders and the reasons the readers wrote. No poisoning-worded exclusion is dropped silently."""
+    """id -> where each title-and-abstract record goes ("full_text", "chase" or "exclude"), from the two pass folders and
+    the reasons the readers wrote."""
     from pws.lit.review import ta_route
     one, two = collect_with_reasons(folder1, expected), collect_with_reasons(folder2, expected)
     return {key: ta_route(one[key][0], two[key][0], one[key][1], two[key][1]) for key in expected}
